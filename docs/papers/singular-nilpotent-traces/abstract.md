@@ -6,6 +6,6 @@ A function on a transverse slice of the exterior reflection scheme restricts to 
 
 证明任意剩余维数下，逐层最高迹幂的有序乘积是非零的中心平方零元。将整个中心乘积级数置零后该结论仍成立。
 
-[PDF](https://fresent2.github.io/papers/singular-nilpotent-traces/singular-nilpotent-traces.pdf) · [TeX zip](https://fresent2.github.io/papers/singular-nilpotent-traces/singular-nilpotent-traces-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-nilpotent-traces) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/singular-nilpotent-traces/citation.bib)
+[PDF](https://fresent2.github.io/papers/singular-nilpotent-traces/singular-nilpotent-traces.pdf) · [TeX zip](https://fresent2.github.io/papers/singular-nilpotent-traces/singular-nilpotent-traces-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-nilpotent-traces) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/singular-nilpotent-traces/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

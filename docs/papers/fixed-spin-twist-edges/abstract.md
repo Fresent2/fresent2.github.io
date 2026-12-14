@@ -6,6 +6,6 @@ We study the lower edge of the twist support in the identical-scalar conformal b
 
 在所列外场维数窗口内，证明任一不小于二的偶自旋处扭量间隙达到外场维数的两倍，就能确定整个 Wick 四点函数及其块权重。
 
-[PDF](https://fresent2.github.io/papers/fixed-spin-twist-edges/fixed-spin-twist-edges.pdf) · [TeX zip](https://fresent2.github.io/papers/fixed-spin-twist-edges/fixed-spin-twist-edges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fixed-spin-twist-edges) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/fixed-spin-twist-edges/citation.bib)
+[PDF](https://fresent2.github.io/papers/fixed-spin-twist-edges/fixed-spin-twist-edges.pdf) · [TeX zip](https://fresent2.github.io/papers/fixed-spin-twist-edges/fixed-spin-twist-edges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fixed-spin-twist-edges) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/fixed-spin-twist-edges/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

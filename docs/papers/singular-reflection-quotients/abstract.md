@@ -6,6 +6,6 @@ Does a singular exterior boundary define a quotient of a reflection algebra befo
 
 证明平方零种子的混合理想等于线性支撑理想，构造低维反射代数同构，并给出逐次中心商的 PBW 基。
 
-[PDF](https://fresent2.github.io/papers/singular-reflection-quotients/singular-reflection-quotients.pdf) · [TeX zip](https://fresent2.github.io/papers/singular-reflection-quotients/singular-reflection-quotients-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-reflection-quotients) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-reflection-quotients#checks) · [BibTeX](https://fresent2.github.io/papers/singular-reflection-quotients/citation.bib)
+[PDF](https://fresent2.github.io/papers/singular-reflection-quotients/singular-reflection-quotients.pdf) · [TeX zip](https://fresent2.github.io/papers/singular-reflection-quotients/singular-reflection-quotients-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-reflection-quotients) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-reflection-quotients#checks) · [BibTeX](https://fresent2.github.io/papers/singular-reflection-quotients/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

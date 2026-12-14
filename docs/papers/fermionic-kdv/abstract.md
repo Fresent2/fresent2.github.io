@@ -8,6 +8,6 @@ We study the first-Poisson-structure quantum KdV hierarchy of Buryak and Rossi a
 
 Earlier methods paper. The subsequent elliptic trace argument establishes shifted homogeneity and gives stronger bounds for the same hierarchy.
 
-[PDF](https://fresent2.github.io/papers/fermionic-kdv/fermionic-kdv.pdf) · [TeX zip](https://fresent2.github.io/papers/fermionic-kdv/fermionic-kdv-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fermionic-kdv) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fermionic-kdv#checks) · [BibTeX](https://fresent2.github.io/papers/fermionic-kdv/citation.bib)
+[PDF](https://fresent2.github.io/papers/fermionic-kdv/fermionic-kdv.pdf) · [TeX zip](https://fresent2.github.io/papers/fermionic-kdv/fermionic-kdv-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fermionic-kdv) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fermionic-kdv#checks) · [BibTeX](https://fresent2.github.io/papers/fermionic-kdv/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

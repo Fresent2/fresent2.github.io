@@ -6,6 +6,6 @@ We compute the leading coincident response of two Wilson length variations and a
 
 比较两种 Wilson 融合方向，求出有限接触项与左右切向混合时的对数系数。
 
-[PDF](https://fresent2.github.io/papers/wilson-frame-contact/wilson-frame-contact.pdf) · [TeX zip](https://fresent2.github.io/papers/wilson-frame-contact/wilson-frame-contact-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wilson-frame-contact) · [BibTeX](https://fresent2.github.io/papers/wilson-frame-contact/citation.bib)
+[PDF](https://fresent2.github.io/papers/wilson-frame-contact/wilson-frame-contact.pdf) · [TeX zip](https://fresent2.github.io/papers/wilson-frame-contact/wilson-frame-contact-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wilson-frame-contact) · [BibTeX](https://fresent2.github.io/papers/wilson-frame-contact/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

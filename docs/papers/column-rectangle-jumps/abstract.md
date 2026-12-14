@@ -6,6 +6,6 @@ For the rational mixed reflection equation with a square-zero vector boundary, w
 
 确定两列图与任意矩形图的全部奇异纤维，分别用二项式系数的平方和小矩形表示的维数平方计算重数。
 
-[PDF](https://fresent2.github.io/papers/column-rectangle-jumps/column-rectangle-jumps.pdf) · [TeX zip](https://fresent2.github.io/papers/column-rectangle-jumps/column-rectangle-jumps-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/column-rectangle-jumps) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-reflection-forests#checks) · [BibTeX](https://fresent2.github.io/papers/column-rectangle-jumps/citation.bib)
+[PDF](https://fresent2.github.io/papers/column-rectangle-jumps/column-rectangle-jumps.pdf) · [TeX zip](https://fresent2.github.io/papers/column-rectangle-jumps/column-rectangle-jumps-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/column-rectangle-jumps) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-reflection-forests#checks) · [BibTeX](https://fresent2.github.io/papers/column-rectangle-jumps/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

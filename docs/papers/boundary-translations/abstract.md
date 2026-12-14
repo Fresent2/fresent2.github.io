@@ -6,6 +6,6 @@ We examine the quantum meaning of real-circle translations, spectral generating 
 
 计算实圆平移在相对边界复形上的作用，并用秩一 oper 的预解算子检验首个量子轮廓对易子。
 
-[PDF](https://fresent2.github.io/papers/boundary-translations/boundary-translations.pdf) · [TeX zip](https://fresent2.github.io/papers/boundary-translations/boundary-translations-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/boundary-translations) · [BibTeX](https://fresent2.github.io/papers/boundary-translations/citation.bib)
+[PDF](https://fresent2.github.io/papers/boundary-translations/boundary-translations.pdf) · [TeX zip](https://fresent2.github.io/papers/boundary-translations/boundary-translations-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/boundary-translations) · [BibTeX](https://fresent2.github.io/papers/boundary-translations/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

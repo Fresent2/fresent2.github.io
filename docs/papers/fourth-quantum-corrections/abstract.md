@@ -6,6 +6,6 @@ We study the remaining neutral existence problem for quantum local integrals in 
 
 构造各偶权重的第四次电流长度修正，并刻画选定参数除子上的多项式下降。
 
-[PDF](https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections.pdf) · [TeX zip](https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fourth-quantum-corrections) · [BibTeX](https://fresent2.github.io/papers/fourth-quantum-corrections/citation.bib)
+[PDF](https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections.pdf) · [TeX zip](https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fourth-quantum-corrections) · [BibTeX](https://fresent2.github.io/papers/fourth-quantum-corrections/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

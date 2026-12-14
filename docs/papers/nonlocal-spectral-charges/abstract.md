@@ -6,6 +6,6 @@ Spectral invariants of a classical boundary oper need not remain in involution a
 
 在精确可解的阿贝尔模型中计算 Wick 谱荷的首个对易缺陷。二次与四次修正使轮廓荷在量子二阶、输出场次数不超过四的范围内对易。
 
-[PDF](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges.pdf) · [TeX zip](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nonlocal-spectral-charges) · [BibTeX](https://fresent2.github.io/papers/nonlocal-spectral-charges/citation.bib)
+[PDF](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges.pdf) · [TeX zip](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nonlocal-spectral-charges) · [BibTeX](https://fresent2.github.io/papers/nonlocal-spectral-charges/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

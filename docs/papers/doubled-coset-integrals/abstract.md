@@ -6,6 +6,6 @@ We study physical quantum observables of the actual shared-group boundary phase 
 
 研究共享规范群边界的两种量子化，并在指定三站点对角陪集中确定强生成元。
 
-[PDF](https://fresent2.github.io/papers/doubled-coset-integrals/doubled-coset-integrals.pdf) · [TeX zip](https://fresent2.github.io/papers/doubled-coset-integrals/doubled-coset-integrals-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/doubled-coset-integrals) · [BibTeX](https://fresent2.github.io/papers/doubled-coset-integrals/citation.bib)
+[PDF](https://fresent2.github.io/papers/doubled-coset-integrals/doubled-coset-integrals.pdf) · [TeX zip](https://fresent2.github.io/papers/doubled-coset-integrals/doubled-coset-integrals-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/doubled-coset-integrals) · [BibTeX](https://fresent2.github.io/papers/doubled-coset-integrals/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

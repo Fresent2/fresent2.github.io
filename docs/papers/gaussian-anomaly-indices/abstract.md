@@ -6,6 +6,6 @@ The affine currents of doubled four-dimensional Chern–Simons theory are relate
 
 从边界手征性和椭圆 BV 指标计算高斯实现线的一圈仿射反常系数。
 
-[PDF](https://fresent2.github.io/papers/gaussian-anomaly-indices/gaussian-anomaly-indices.pdf) · [TeX zip](https://fresent2.github.io/papers/gaussian-anomaly-indices/gaussian-anomaly-indices-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/gaussian-anomaly-indices) · [BibTeX](https://fresent2.github.io/papers/gaussian-anomaly-indices/citation.bib)
+[PDF](https://fresent2.github.io/papers/gaussian-anomaly-indices/gaussian-anomaly-indices.pdf) · [TeX zip](https://fresent2.github.io/papers/gaussian-anomaly-indices/gaussian-anomaly-indices-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/gaussian-anomaly-indices) · [BibTeX](https://fresent2.github.io/papers/gaussian-anomaly-indices/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

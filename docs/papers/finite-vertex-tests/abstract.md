@@ -6,6 +6,6 @@ Which finite-order data determine a positive radial conformal vertex algebra? In
 
 若奇异乘积在长度 L 稳定，长度至 2L+2 的能量投影真空词可确定生成代数。进一步给出广义自由标量和 Wick 平方的具体长度。
 
-[PDF](https://fresent2.github.io/papers/finite-vertex-tests/finite-vertex-tests.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-vertex-tests/finite-vertex-tests-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-vertex-tests) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/finite-vertex-tests/citation.bib)
+[PDF](https://fresent2.github.io/papers/finite-vertex-tests/finite-vertex-tests.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-vertex-tests/finite-vertex-tests-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-vertex-tests) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/finite-vertex-tests/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

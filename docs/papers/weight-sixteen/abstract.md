@@ -6,6 +6,6 @@ We study the conjectural quantum local integral at every positive even density w
 
 证明导数次数三处的中间正合性，并以十六个秩证书建立权重十六的积分。
 
-[PDF](https://fresent2.github.io/papers/weight-sixteen/weight-sixteen.pdf) · [TeX zip](https://fresent2.github.io/papers/weight-sixteen/weight-sixteen-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/weight-sixteen) · [BibTeX](https://fresent2.github.io/papers/weight-sixteen/citation.bib)
+[PDF](https://fresent2.github.io/papers/weight-sixteen/weight-sixteen.pdf) · [TeX zip](https://fresent2.github.io/papers/weight-sixteen/weight-sixteen-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/weight-sixteen) · [BibTeX](https://fresent2.github.io/papers/weight-sixteen/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

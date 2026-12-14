@@ -6,6 +6,6 @@ We construct global complex flat saddles with opposite principal Nahm boundaries
 
 在指定的光滑复场域中分类椭圆谱曲线上的双端经典解，说明区间平行输运保留了哪些端点单值数据无法区分的自由度。
 
-[PDF](https://fresent2.github.io/papers/global-nahm-geometry/global-nahm-geometry.pdf) · [TeX zip](https://fresent2.github.io/papers/global-nahm-geometry/global-nahm-geometry-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/global-nahm-geometry) · [BibTeX](https://fresent2.github.io/papers/global-nahm-geometry/citation.bib)
+[PDF](https://fresent2.github.io/papers/global-nahm-geometry/global-nahm-geometry.pdf) · [TeX zip](https://fresent2.github.io/papers/global-nahm-geometry/global-nahm-geometry-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/global-nahm-geometry) · [BibTeX](https://fresent2.github.io/papers/global-nahm-geometry/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

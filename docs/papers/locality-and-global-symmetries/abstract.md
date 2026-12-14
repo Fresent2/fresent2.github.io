@@ -6,6 +6,6 @@ The classical Drinfel'd–Sokolov boundary symmetry of four-dimensional Chern–
 
 在固定单值扇区的边界高斯模型中，给出局域二次生成态的 Hilbert–Schmidt 判据，并构造主 SL(n) 层级的对易全局算符。
 
-[PDF](https://fresent2.github.io/papers/locality-and-global-symmetries/locality-and-global-symmetries.pdf) · [TeX zip](https://fresent2.github.io/papers/locality-and-global-symmetries/locality-and-global-symmetries-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/locality-and-global-symmetries) · [BibTeX](https://fresent2.github.io/papers/locality-and-global-symmetries/citation.bib)
+[PDF](https://fresent2.github.io/papers/locality-and-global-symmetries/locality-and-global-symmetries.pdf) · [TeX zip](https://fresent2.github.io/papers/locality-and-global-symmetries/locality-and-global-symmetries-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/locality-and-global-symmetries) · [BibTeX](https://fresent2.github.io/papers/locality-and-global-symmetries/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

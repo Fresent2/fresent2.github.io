@@ -6,6 +6,6 @@ We study quantum observables of doubled four-dimensional Chern–Simons theory w
 
 研究四维边界源的手征约化障碍，在指定的三站点陪集模型中构造两族对易的六次积分。
 
-[PDF](https://fresent2.github.io/papers/chiral-reduction-sextic/chiral-reduction-sextic.pdf) · [TeX zip](https://fresent2.github.io/papers/chiral-reduction-sextic/chiral-reduction-sextic-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/chiral-reduction-sextic) · [BibTeX](https://fresent2.github.io/papers/chiral-reduction-sextic/citation.bib)
+[PDF](https://fresent2.github.io/papers/chiral-reduction-sextic/chiral-reduction-sextic.pdf) · [TeX zip](https://fresent2.github.io/papers/chiral-reduction-sextic/chiral-reduction-sextic-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/chiral-reduction-sextic) · [BibTeX](https://fresent2.github.io/papers/chiral-reduction-sextic/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

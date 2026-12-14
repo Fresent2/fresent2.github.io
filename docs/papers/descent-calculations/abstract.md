@@ -6,6 +6,6 @@ This companion gives the detailed calculations for quantum descent of higher cha
 
 计算补篇。给出高斯收缩、复合电流、四次荷的 Ward 检验和哈密顿量中央化子的推导。
 
-[PDF](https://fresent2.github.io/papers/descent-calculations/descent-calculations.pdf) · [TeX zip](https://fresent2.github.io/papers/descent-calculations/descent-calculations-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/descent-calculations) · [BibTeX](https://fresent2.github.io/papers/descent-calculations/citation.bib)
+[PDF](https://fresent2.github.io/papers/descent-calculations/descent-calculations.pdf) · [TeX zip](https://fresent2.github.io/papers/descent-calculations/descent-calculations-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/descent-calculations) · [BibTeX](https://fresent2.github.io/papers/descent-calculations/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

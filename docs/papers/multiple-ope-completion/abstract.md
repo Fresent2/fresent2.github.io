@@ -8,6 +8,6 @@ We study the completion of positive four-point data to correlation functions of 
 
 The energy estimates are developed further in the companion on conformal OPEs. The one-scalar paper isolates a separate obstruction with a single measured field.
 
-[PDF](https://fresent2.github.io/papers/multiple-ope-completion/multiple-ope-completion.pdf) · [TeX zip](https://fresent2.github.io/papers/multiple-ope-completion/multiple-ope-completion-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/multiple-ope-completion) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/multiple-ope-completion#checks) · [BibTeX](https://fresent2.github.io/papers/multiple-ope-completion/citation.bib)
+[PDF](https://fresent2.github.io/papers/multiple-ope-completion/multiple-ope-completion.pdf) · [TeX zip](https://fresent2.github.io/papers/multiple-ope-completion/multiple-ope-completion-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/multiple-ope-completion) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/multiple-ope-completion#checks) · [BibTeX](https://fresent2.github.io/papers/multiple-ope-completion/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

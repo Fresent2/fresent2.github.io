@@ -6,6 +6,6 @@ We study the mode filtration of the rational vector reflection algebra at a fixe
 
 固定秩为正的平方零首项，在剩余维数至多三时证明模式过滤的伴随分次等于完整系数环。将第二个中心系数置零后结论仍成立。
 
-[PDF](https://fresent2.github.io/papers/singular-pbw-comparison/singular-pbw-comparison.pdf) · [TeX zip](https://fresent2.github.io/papers/singular-pbw-comparison/singular-pbw-comparison-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/singular-pbw-comparison/citation.bib)
+[PDF](https://fresent2.github.io/papers/singular-pbw-comparison/singular-pbw-comparison.pdf) · [TeX zip](https://fresent2.github.io/papers/singular-pbw-comparison/singular-pbw-comparison-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/singular-pbw-comparison/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

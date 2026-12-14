@@ -6,6 +6,6 @@ We study the positive measure of scalar OPE coefficients in a fixed half-twist w
 
 当最低非平凡半扭量孤立且只由有限个自旋承载时，求大偶自旋下 OPE 谱质量偏差和一阶中心矩的主项。
 
-[PDF](https://fresent2.github.io/papers/large-spin-moments/large-spin-moments.pdf) · [TeX zip](https://fresent2.github.io/papers/large-spin-moments/large-spin-moments-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/large-spin-moments) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/large-spin-moments/citation.bib)
+[PDF](https://fresent2.github.io/papers/large-spin-moments/large-spin-moments.pdf) · [TeX zip](https://fresent2.github.io/papers/large-spin-moments/large-spin-moments-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/large-spin-moments) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/large-spin-moments/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

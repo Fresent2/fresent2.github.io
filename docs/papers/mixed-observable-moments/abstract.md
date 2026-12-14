@@ -6,6 +6,6 @@ We ask whether determinacy of the vacuum moments of a local observable controls 
 
 在自由标量理论中构造一个局域六次多项式，其真空矩确定，但加入一次类空分离的线性插入后，矩问题变为不定。
 
-[PDF](https://fresent2.github.io/papers/mixed-observable-moments/mixed-observable-moments.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-observable-moments/mixed-observable-moments-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-observable-moments) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/mixed-observable-moments/citation.bib)
+[PDF](https://fresent2.github.io/papers/mixed-observable-moments/mixed-observable-moments.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-observable-moments/mixed-observable-moments-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-observable-moments) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/mixed-observable-moments/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

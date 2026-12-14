@@ -6,6 +6,6 @@ We study the boundedness of a conformally covariant three-point tensor on the pr
 
 证明严格分离三球上的三点张量有界性可由每个模最低三层检验，并在接近短表示时保持一致的多项式估计。
 
-[PDF](https://fresent2.github.io/papers/primary-tensor-sewing/primary-tensor-sewing.pdf) · [TeX zip](https://fresent2.github.io/papers/primary-tensor-sewing/primary-tensor-sewing-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/primary-tensor-sewing) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/primary-tensor-sewing/citation.bib)
+[PDF](https://fresent2.github.io/papers/primary-tensor-sewing/primary-tensor-sewing.pdf) · [TeX zip](https://fresent2.github.io/papers/primary-tensor-sewing/primary-tensor-sewing-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/primary-tensor-sewing) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/primary-tensor-sewing/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

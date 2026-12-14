@@ -8,6 +8,6 @@ Can every unitary braid operator be generated from monomial, group-type and twis
 
 The shorter Galindo–Rowell paper presents the counterexamples and enhancement criterion separately. The census in this longer study is a finite comparison through twelve crossings.
 
-[PDF](https://fresent2.github.io/papers/unitary-yang-baxter/unitary-yang-baxter.pdf) · [TeX zip](https://fresent2.github.io/papers/unitary-yang-baxter/unitary-yang-baxter-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-yang-baxter) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-yang-baxter#checks) · [BibTeX](https://fresent2.github.io/papers/unitary-yang-baxter/citation.bib)
+[PDF](https://fresent2.github.io/papers/unitary-yang-baxter/unitary-yang-baxter.pdf) · [TeX zip](https://fresent2.github.io/papers/unitary-yang-baxter/unitary-yang-baxter-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-yang-baxter) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-yang-baxter#checks) · [BibTeX](https://fresent2.github.io/papers/unitary-yang-baxter/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -6,6 +6,6 @@ We compute the bigraded Hilbert series of the original coefficient ring of $S(x)
 
 求三阶矩阵反射方程的双分次 Hilbert 级数和显式基，证明中心系数零特化后的模式 PBW 比较及相关顶点代数的经典自由性。
 
-[PDF](https://fresent2.github.io/papers/classical-freeness/classical-freeness.pdf) · [TeX zip](https://fresent2.github.io/papers/classical-freeness/classical-freeness-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/classical-freeness) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/classical-freeness/citation.bib)
+[PDF](https://fresent2.github.io/papers/classical-freeness/classical-freeness.pdf) · [TeX zip](https://fresent2.github.io/papers/classical-freeness/classical-freeness-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/classical-freeness) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/classical-freeness/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -6,6 +6,6 @@ We independently audit the paired WZW realization of quadratic, quartic and pole
 
 研究二次缺陷扇区的 BV 推前、谱导数的规范修正，以及哈密顿量保持四次荷的条件。
 
-[PDF](https://fresent2.github.io/papers/higher-charge-descent/higher-charge-descent.pdf) · [TeX zip](https://fresent2.github.io/papers/higher-charge-descent/higher-charge-descent-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-charge-descent) · [BibTeX](https://fresent2.github.io/papers/higher-charge-descent/citation.bib)
+[PDF](https://fresent2.github.io/papers/higher-charge-descent/higher-charge-descent.pdf) · [TeX zip](https://fresent2.github.io/papers/higher-charge-descent/higher-charge-descent-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-charge-descent) · [BibTeX](https://fresent2.github.io/papers/higher-charge-descent/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

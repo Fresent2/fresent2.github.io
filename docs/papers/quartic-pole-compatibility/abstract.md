@@ -6,6 +6,6 @@ We construct a common algebra of quantum local charges in a specified paired WZW
 
 在三极点、双零点模型的配对 WZW 实现中，用嵌套交换子代数证明四次谱荷与各极点的荷对易。
 
-[PDF](https://fresent2.github.io/papers/quartic-pole-compatibility/quartic-pole-compatibility.pdf) · [TeX zip](https://fresent2.github.io/papers/quartic-pole-compatibility/quartic-pole-compatibility-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/quartic-pole-compatibility) · [BibTeX](https://fresent2.github.io/papers/quartic-pole-compatibility/citation.bib)
+[PDF](https://fresent2.github.io/papers/quartic-pole-compatibility/quartic-pole-compatibility.pdf) · [TeX zip](https://fresent2.github.io/papers/quartic-pole-compatibility/quartic-pole-compatibility-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/quartic-pole-compatibility) · [BibTeX](https://fresent2.github.io/papers/quartic-pole-compatibility/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

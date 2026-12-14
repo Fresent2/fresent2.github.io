@@ -6,6 +6,6 @@ We classify the numerical meromorphic solutions of the ordinary rational reflect
 
 分类普通有理方程的外平方亚纯反射。除去公共标量后次数至多为二，非恒定奇异族可在固定旗标的商空间上重构。
 
-[PDF](https://fresent2.github.io/papers/meromorphic-exterior-reflections/meromorphic-exterior-reflections.pdf) · [TeX zip](https://fresent2.github.io/papers/meromorphic-exterior-reflections/meromorphic-exterior-reflections-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/meromorphic-exterior-reflections) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/meromorphic-exterior-reflections#checks) · [BibTeX](https://fresent2.github.io/papers/meromorphic-exterior-reflections/citation.bib)
+[PDF](https://fresent2.github.io/papers/meromorphic-exterior-reflections/meromorphic-exterior-reflections.pdf) · [TeX zip](https://fresent2.github.io/papers/meromorphic-exterior-reflections/meromorphic-exterior-reflections-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/meromorphic-exterior-reflections) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/meromorphic-exterior-reflections#checks) · [BibTeX](https://fresent2.github.io/papers/meromorphic-exterior-reflections/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

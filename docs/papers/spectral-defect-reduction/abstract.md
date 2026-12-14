@@ -6,6 +6,6 @@ We study the missing defect information in the three-pole doubled $SL_2^2/SL_{2,
 
 在指定的 gauged-WZW 表示中刻画谱流无法区分的物理态，并研究磁缺陷相空间的量子约化。
 
-[PDF](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction.pdf) · [TeX zip](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/spectral-defect-reduction) · [BibTeX](https://fresent2.github.io/papers/spectral-defect-reduction/citation.bib)
+[PDF](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction.pdf) · [TeX zip](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/spectral-defect-reduction) · [BibTeX](https://fresent2.github.io/papers/spectral-defect-reduction/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

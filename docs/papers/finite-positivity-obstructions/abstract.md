@@ -6,6 +6,6 @@ At what order must positive four-point data fail if they do not extend to a loca
 
 对任意 k≥3 构造满足指定正性和 OPE 条件至 2k−1 点、却无法延拓到 2k 点的四维混合标量数据。
 
-[PDF](https://fresent2.github.io/papers/finite-positivity-obstructions/finite-positivity-obstructions.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-positivity-obstructions/finite-positivity-obstructions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-positivity-obstructions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/finite-positivity-obstructions/citation.bib)
+[PDF](https://fresent2.github.io/papers/finite-positivity-obstructions/finite-positivity-obstructions.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-positivity-obstructions/finite-positivity-obstructions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-positivity-obstructions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/finite-positivity-obstructions/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

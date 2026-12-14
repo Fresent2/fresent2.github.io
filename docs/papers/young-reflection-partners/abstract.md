@@ -6,6 +6,6 @@ We classify the meromorphic mixed reflection partners of a square-zero vector bo
 
 对任意多项式评价模分类平方零边界的亚纯混合反射伙伴，将自由参数和自反射条件归约到 Young 图的中间各行。
 
-[PDF](https://fresent2.github.io/papers/young-reflection-partners/young-reflection-partners.pdf) · [TeX zip](https://fresent2.github.io/papers/young-reflection-partners/young-reflection-partners-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/young-reflection-partners) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/young-reflection-partners#checks) · [BibTeX](https://fresent2.github.io/papers/young-reflection-partners/citation.bib)
+[PDF](https://fresent2.github.io/papers/young-reflection-partners/young-reflection-partners.pdf) · [TeX zip](https://fresent2.github.io/papers/young-reflection-partners/young-reflection-partners-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/young-reflection-partners) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/young-reflection-partners#checks) · [BibTeX](https://fresent2.github.io/papers/young-reflection-partners/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -6,6 +6,6 @@ In a positive three-dimensional radial system satisfying the mixed four-point eq
 
 在满足全部有限态混合四点方程的三维正径向系统中，分类与守恒高自旋流耦合的维数一标量生成的扇区。
 
-[PDF](https://fresent2.github.io/papers/higher-spin-scalar-opes/higher-spin-scalar-opes.pdf) · [TeX zip](https://fresent2.github.io/papers/higher-spin-scalar-opes/higher-spin-scalar-opes-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-spin-scalar-opes) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/higher-spin-scalar-opes/citation.bib)
+[PDF](https://fresent2.github.io/papers/higher-spin-scalar-opes/higher-spin-scalar-opes.pdf) · [TeX zip](https://fresent2.github.io/papers/higher-spin-scalar-opes/higher-spin-scalar-opes-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-spin-scalar-opes) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/higher-spin-scalar-opes/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -8,6 +8,6 @@ Can the value of one local integral of motion distinguish every neutral excitati
 
 This treatment assumes a simple charged branch. The subsequent spin-three paper treats multiple critical eigenvalues and also compares different charged words.
 
-[PDF](https://fresent2.github.io/papers/neutral-wznw/neutral-wznw.pdf) · [TeX zip](https://fresent2.github.io/papers/neutral-wznw/neutral-wznw-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/neutral-wznw) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/neutral-wznw#checks) · [BibTeX](https://fresent2.github.io/papers/neutral-wznw/citation.bib)
+[PDF](https://fresent2.github.io/papers/neutral-wznw/neutral-wznw.pdf) · [TeX zip](https://fresent2.github.io/papers/neutral-wznw/neutral-wznw-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/neutral-wznw) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/neutral-wznw#checks) · [BibTeX](https://fresent2.github.io/papers/neutral-wznw/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

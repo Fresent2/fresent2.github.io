@@ -8,6 +8,6 @@ Can a finite collection of positive, crossing-symmetric scalar data force nonexi
 
 The massless special case overlaps with the one-scalar paper. The matching construction here uses multiple external labels.
 
-[PDF](https://fresent2.github.io/papers/nonintegral-scalar-crossing/nonintegral-scalar-crossing.pdf) · [TeX zip](https://fresent2.github.io/papers/nonintegral-scalar-crossing/nonintegral-scalar-crossing-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nonintegral-scalar-crossing) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/nonintegral-scalar-crossing/citation.bib)
+[PDF](https://fresent2.github.io/papers/nonintegral-scalar-crossing/nonintegral-scalar-crossing.pdf) · [TeX zip](https://fresent2.github.io/papers/nonintegral-scalar-crossing/nonintegral-scalar-crossing-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nonintegral-scalar-crossing) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/nonintegral-scalar-crossing/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

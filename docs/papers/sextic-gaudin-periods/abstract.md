@@ -10,6 +10,6 @@ We determine the rank of the actual sextic period image at every complex level, 
 
 证明六次谱场的自交换恒等式，计算其扭周期在共振参数处的秩。
 
-[PDF](https://fresent2.github.io/papers/sextic-gaudin-periods/sextic-gaudin-periods.pdf) · [TeX zip](https://fresent2.github.io/papers/sextic-gaudin-periods/sextic-gaudin-periods-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/sextic-gaudin-periods) · [BibTeX](https://fresent2.github.io/papers/sextic-gaudin-periods/citation.bib)
+[PDF](https://fresent2.github.io/papers/sextic-gaudin-periods/sextic-gaudin-periods.pdf) · [TeX zip](https://fresent2.github.io/papers/sextic-gaudin-periods/sextic-gaudin-periods-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/sextic-gaudin-periods) · [BibTeX](https://fresent2.github.io/papers/sextic-gaudin-periods/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

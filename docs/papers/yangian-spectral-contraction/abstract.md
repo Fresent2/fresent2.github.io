@@ -6,6 +6,6 @@ The five constituents of the resonant tensor square of the adjoint evaluation mo
 
 将中项限制在五个共振因子生成的子范畴后，平凡模的三阶自扩张变为可数无穷维。谱线收缩解释了这一变化。
 
-[PDF](https://fresent2.github.io/papers/yangian-spectral-contraction/yangian-spectral-contraction.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-spectral-contraction/yangian-spectral-contraction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-spectral-contraction) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-spectral-contraction/citation.bib)
+[PDF](https://fresent2.github.io/papers/yangian-spectral-contraction/yangian-spectral-contraction.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-spectral-contraction/yangian-spectral-contraction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-spectral-contraction) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-spectral-contraction/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

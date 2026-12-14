@@ -8,6 +8,6 @@ What energy estimates suffice to reconstruct higher-point functions from a commo
 
 This extends the reconstruction arguments of Multiple OPEs and obstructions to CFT completion. The two papers share estimates for successive expansions.
 
-[PDF](https://fresent2.github.io/papers/conformal-ope-positivity/conformal-ope-positivity.pdf) · [TeX zip](https://fresent2.github.io/papers/conformal-ope-positivity/conformal-ope-positivity-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/conformal-ope-positivity) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/conformal-ope-positivity/citation.bib)
+[PDF](https://fresent2.github.io/papers/conformal-ope-positivity/conformal-ope-positivity.pdf) · [TeX zip](https://fresent2.github.io/papers/conformal-ope-positivity/conformal-ope-positivity-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/conformal-ope-positivity) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/conformal-ope-positivity/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

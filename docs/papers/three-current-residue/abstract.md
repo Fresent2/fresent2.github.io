@@ -6,6 +6,6 @@ We compute a sourced three-current amplitude directly from the rank-one cubic Ch
 
 对圆模 (1,2,-3)，分别用四维三次顶点和带源平坦方程得到树级连续两次留数 54α²。其中 α 由两点响应固定。
 
-[PDF](https://fresent2.github.io/papers/three-current-residue/three-current-residue.pdf) · [TeX zip](https://fresent2.github.io/papers/three-current-residue/three-current-residue-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/three-current-residue) · [BibTeX](https://fresent2.github.io/papers/three-current-residue/citation.bib)
+[PDF](https://fresent2.github.io/papers/three-current-residue/three-current-residue.pdf) · [TeX zip](https://fresent2.github.io/papers/three-current-residue/three-current-residue-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/three-current-residue) · [BibTeX](https://fresent2.github.io/papers/three-current-residue/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

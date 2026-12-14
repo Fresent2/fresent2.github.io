@@ -6,6 +6,6 @@ Which constant numerical matrices reflect two fused exterior-square lines? We cl
 
 在复数域上分类所有维数 N≥3 的外平方常数反射，给出秩谱和轨道退化关系，证明系数理想恰在 N=3、4 时为根理想。
 
-[PDF](https://fresent2.github.io/papers/constant-exterior-reflections/constant-exterior-reflections.pdf) · [TeX zip](https://fresent2.github.io/papers/constant-exterior-reflections/constant-exterior-reflections-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/constant-exterior-reflections) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/constant-exterior-reflections#checks) · [BibTeX](https://fresent2.github.io/papers/constant-exterior-reflections/citation.bib)
+[PDF](https://fresent2.github.io/papers/constant-exterior-reflections/constant-exterior-reflections.pdf) · [TeX zip](https://fresent2.github.io/papers/constant-exterior-reflections/constant-exterior-reflections-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/constant-exterior-reflections) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/constant-exterior-reflections#checks) · [BibTeX](https://fresent2.github.io/papers/constant-exterior-reflections/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

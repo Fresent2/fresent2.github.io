@@ -6,6 +6,6 @@ We prove a formal principal Drinfel'd–Sokolov reduction theorem for every comp
 
 对有限维交换 Frobenius 系数建立主 Drinfel’d–Sokolov 约化，推导低秩算符乘积，分析把有限公式推广到光滑圆周时出现的障碍。
 
-[PDF](https://fresent2.github.io/papers/finite-frobenius-ds/finite-frobenius-ds.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-frobenius-ds/finite-frobenius-ds-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-frobenius-ds) · [BibTeX](https://fresent2.github.io/papers/finite-frobenius-ds/citation.bib)
+[PDF](https://fresent2.github.io/papers/finite-frobenius-ds/finite-frobenius-ds.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-frobenius-ds/finite-frobenius-ds-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-frobenius-ds) · [BibTeX](https://fresent2.github.io/papers/finite-frobenius-ds/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -6,6 +6,6 @@ We study physical source observables near the globally periodic semisimple $SL_2
 
 在周期半单鞍点附近追踪两个端点的物理源，计算其相对响应，并给出抵消发散迹项所需的条件。
 
-[PDF](https://fresent2.github.io/papers/periodic-nahm-sources/periodic-nahm-sources.pdf) · [TeX zip](https://fresent2.github.io/papers/periodic-nahm-sources/periodic-nahm-sources-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/periodic-nahm-sources) · [BibTeX](https://fresent2.github.io/papers/periodic-nahm-sources/citation.bib)
+[PDF](https://fresent2.github.io/papers/periodic-nahm-sources/periodic-nahm-sources.pdf) · [TeX zip](https://fresent2.github.io/papers/periodic-nahm-sources/periodic-nahm-sources-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/periodic-nahm-sources) · [BibTeX](https://fresent2.github.io/papers/periodic-nahm-sources/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

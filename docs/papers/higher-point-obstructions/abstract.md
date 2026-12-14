@@ -6,6 +6,6 @@ We give mixed scalar crossing data whose extension to five points requires more 
 
 在 d≥3 的一族混合数据中，从四点推进到五点使所需最小标量重数由 n+1 增至 2n，并给出固定三点张量后无法延拓的例子。
 
-[PDF](https://fresent2.github.io/papers/higher-point-obstructions/higher-point-obstructions.pdf) · [TeX zip](https://fresent2.github.io/papers/higher-point-obstructions/higher-point-obstructions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-point-obstructions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/higher-point-obstructions/citation.bib)
+[PDF](https://fresent2.github.io/papers/higher-point-obstructions/higher-point-obstructions.pdf) · [TeX zip](https://fresent2.github.io/papers/higher-point-obstructions/higher-point-obstructions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-point-obstructions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/higher-point-obstructions/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

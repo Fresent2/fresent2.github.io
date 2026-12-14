@@ -6,6 +6,6 @@ For a positive crossing-symmetric scalar four-point function in $d\ge3$, let $t_
 
 给出逐个偶自旋达到尾部最小半扭量的充分条件，并在四维用自由有限螺旋度理论说明外场维数的严格界是最优的。
 
-[PDF](https://fresent2.github.io/papers/individual-spin-gaps/individual-spin-gaps.pdf) · [TeX zip](https://fresent2.github.io/papers/individual-spin-gaps/individual-spin-gaps-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/individual-spin-gaps) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/individual-spin-gaps/citation.bib)
+[PDF](https://fresent2.github.io/papers/individual-spin-gaps/individual-spin-gaps.pdf) · [TeX zip](https://fresent2.github.io/papers/individual-spin-gaps/individual-spin-gaps-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/individual-spin-gaps) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/individual-spin-gaps/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

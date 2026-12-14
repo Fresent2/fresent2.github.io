@@ -6,6 +6,6 @@ We classify the real algebra carried by the conserved spin-two primaries of a th
 
 在局部有限径向谱和曲面 Ward 恒等式的假设下，分类三维守恒自旋二初级场的实 Jordan 代数，并研究混合守恒张量的后果。
 
-[PDF](https://fresent2.github.io/papers/spin-two-currents/spin-two-currents.pdf) · [TeX zip](https://fresent2.github.io/papers/spin-two-currents/spin-two-currents-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/spin-two-currents) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/spin-two-currents/citation.bib)
+[PDF](https://fresent2.github.io/papers/spin-two-currents/spin-two-currents.pdf) · [TeX zip](https://fresent2.github.io/papers/spin-two-currents/spin-two-currents-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/spin-two-currents) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/spin-two-currents/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

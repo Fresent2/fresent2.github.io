@@ -8,6 +8,6 @@ Which extension classes occur when a Yangian intertwiner loses rank? We give a f
 
 The product image computed here is 18-dimensional. The second-extension paper computes the full 20-dimensional group for these endpoints.
 
-[PDF](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-resonances) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-resonances#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-resonances/citation.bib)
+[PDF](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-resonances) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-resonances#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-resonances/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

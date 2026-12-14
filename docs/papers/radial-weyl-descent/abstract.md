@@ -6,6 +6,6 @@ We construct a formal Poisson descent of principal type-$A$ Drinfeld–Sokolov a
 
 在判别式非零处构造形式 Weyl 下降，证明秩一 KdV 荷的单值性，并给出特征值碰撞处的正则延拓障碍。
 
-[PDF](https://fresent2.github.io/papers/radial-weyl-descent/radial-weyl-descent.pdf) · [TeX zip](https://fresent2.github.io/papers/radial-weyl-descent/radial-weyl-descent-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/radial-weyl-descent) · [BibTeX](https://fresent2.github.io/papers/radial-weyl-descent/citation.bib)
+[PDF](https://fresent2.github.io/papers/radial-weyl-descent/radial-weyl-descent.pdf) · [TeX zip](https://fresent2.github.io/papers/radial-weyl-descent/radial-weyl-descent-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/radial-weyl-descent) · [BibTeX](https://fresent2.github.io/papers/radial-weyl-descent/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

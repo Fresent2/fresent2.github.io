@@ -6,6 +6,6 @@ We quantize the six families of physical local charges in a two-pole doubled fou
 
 在对角规范 WZW 模型中量子化六族物理荷，确定陪集的强生成元与量子 KdV 荷。
 
-[PDF](https://fresent2.github.io/papers/physical-coset-charges/physical-coset-charges.pdf) · [TeX zip](https://fresent2.github.io/papers/physical-coset-charges/physical-coset-charges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/physical-coset-charges) · [BibTeX](https://fresent2.github.io/papers/physical-coset-charges/citation.bib)
+[PDF](https://fresent2.github.io/papers/physical-coset-charges/physical-coset-charges.pdf) · [TeX zip](https://fresent2.github.io/papers/physical-coset-charges/physical-coset-charges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/physical-coset-charges) · [BibTeX](https://fresent2.github.io/papers/physical-coset-charges/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

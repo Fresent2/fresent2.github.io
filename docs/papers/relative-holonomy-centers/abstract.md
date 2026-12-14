@@ -6,6 +6,6 @@ We continue the Hamiltonian study of the three-pole doubled four-dimensional Che
 
 确定正则扇区的七个相对 holonomy 中心变量，并计算手征微分算子下降的特征类。
 
-[PDF](https://fresent2.github.io/papers/relative-holonomy-centers/relative-holonomy-centers.pdf) · [TeX zip](https://fresent2.github.io/papers/relative-holonomy-centers/relative-holonomy-centers-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/relative-holonomy-centers) · [BibTeX](https://fresent2.github.io/papers/relative-holonomy-centers/citation.bib)
+[PDF](https://fresent2.github.io/papers/relative-holonomy-centers/relative-holonomy-centers.pdf) · [TeX zip](https://fresent2.github.io/papers/relative-holonomy-centers/relative-holonomy-centers-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/relative-holonomy-centers) · [BibTeX](https://fresent2.github.io/papers/relative-holonomy-centers/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

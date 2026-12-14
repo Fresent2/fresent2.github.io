@@ -6,6 +6,6 @@ We construct comparison maps between independently defined ordinary-theory secto
 
 保留 holonomy 的交织矩阵，求常数扇区的有限 Gaudin 约化，并确定哪些二次方向可以提升为局域荷。
 
-[PDF](https://fresent2.github.io/papers/affine-holonomy-gaudin/affine-holonomy-gaudin.pdf) · [TeX zip](https://fresent2.github.io/papers/affine-holonomy-gaudin/affine-holonomy-gaudin-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/affine-holonomy-gaudin) · [BibTeX](https://fresent2.github.io/papers/affine-holonomy-gaudin/citation.bib)
+[PDF](https://fresent2.github.io/papers/affine-holonomy-gaudin/affine-holonomy-gaudin.pdf) · [TeX zip](https://fresent2.github.io/papers/affine-holonomy-gaudin/affine-holonomy-gaudin-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/affine-holonomy-gaudin) · [BibTeX](https://fresent2.github.io/papers/affine-holonomy-gaudin/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

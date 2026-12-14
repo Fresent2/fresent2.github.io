@@ -6,6 +6,6 @@ We investigate quantum lifts of the local observables in the classical doubled C
 
 从作用量归一化确定双极点模型的仿射层级，计算 Ward 余项、陪集修正与线算符的整体下降障碍。
 
-[PDF](https://fresent2.github.io/papers/quantum-charge-lifts/quantum-charge-lifts.pdf) · [TeX zip](https://fresent2.github.io/papers/quantum-charge-lifts/quantum-charge-lifts-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/quantum-charge-lifts) · [BibTeX](https://fresent2.github.io/papers/quantum-charge-lifts/citation.bib)
+[PDF](https://fresent2.github.io/papers/quantum-charge-lifts/quantum-charge-lifts.pdf) · [TeX zip](https://fresent2.github.io/papers/quantum-charge-lifts/quantum-charge-lifts-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/quantum-charge-lifts) · [BibTeX](https://fresent2.github.io/papers/quantum-charge-lifts/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

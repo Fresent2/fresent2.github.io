@@ -6,6 +6,6 @@ We study the coefficient ring of $S(x)S(-x)=0$ with $S$ an arbitrary matrix seri
 
 保留常数项的幂零迹，计算消去导数迹后的特征标，再处理带一个导数迹、互补高度的两列在相反参数相遇的情形。
 
-[PDF](https://fresent2.github.io/papers/nilpotent-trace-currents/nilpotent-trace-currents.pdf) · [TeX zip](https://fresent2.github.io/papers/nilpotent-trace-currents/nilpotent-trace-currents-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nilpotent-trace-currents) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/nilpotent-trace-currents/citation.bib)
+[PDF](https://fresent2.github.io/papers/nilpotent-trace-currents/nilpotent-trace-currents.pdf) · [TeX zip](https://fresent2.github.io/papers/nilpotent-trace-currents/nilpotent-trace-currents-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nilpotent-trace-currents) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/nilpotent-trace-currents/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

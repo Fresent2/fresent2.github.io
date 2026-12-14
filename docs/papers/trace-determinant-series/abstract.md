@@ -6,6 +6,6 @@ Consider a matrix series $S(x)$ of size $m$ subject to $S(x)S(-x)=0$ over a comm
 
 构造常数迹、导数迹和行列式系数所生成代数的基。对每个矩阵大小，模式特征标都等于互异分拆的生成函数。
 
-[PDF](https://fresent2.github.io/papers/trace-determinant-series/trace-determinant-series.pdf) · [TeX zip](https://fresent2.github.io/papers/trace-determinant-series/trace-determinant-series-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/trace-determinant-series) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/trace-determinant-series/citation.bib)
+[PDF](https://fresent2.github.io/papers/trace-determinant-series/trace-determinant-series.pdf) · [TeX zip](https://fresent2.github.io/papers/trace-determinant-series/trace-determinant-series-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/trace-determinant-series) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/trace-determinant-series/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

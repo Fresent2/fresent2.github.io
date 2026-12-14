@@ -6,6 +6,6 @@ We determine which exterior boundaries occur as leading terms of fused invertibl
 
 在特征零离散赋值环上刻画奇异融合首项，证明每阶外幂边界均非零时，两两相容恰好保证存在共同的多项式形变。
 
-[PDF](https://fresent2.github.io/papers/reverse-exterior-fusion/reverse-exterior-fusion.pdf) · [TeX zip](https://fresent2.github.io/papers/reverse-exterior-fusion/reverse-exterior-fusion-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/reverse-exterior-fusion) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/reverse-exterior-fusion#checks) · [BibTeX](https://fresent2.github.io/papers/reverse-exterior-fusion/citation.bib)
+[PDF](https://fresent2.github.io/papers/reverse-exterior-fusion/reverse-exterior-fusion.pdf) · [TeX zip](https://fresent2.github.io/papers/reverse-exterior-fusion/reverse-exterior-fusion-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/reverse-exterior-fusion) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/reverse-exterior-fusion#checks) · [BibTeX](https://fresent2.github.io/papers/reverse-exterior-fusion/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -12,7 +12,7 @@
       "Quantum spectra"
     ],
     "context": "The neutral response argument builds on the simple-branch calculation. Separation between different charged words beyond the stated bound remains open.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wznw-spin-three#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wznw-spin-three#checks",
     "related": [
       "https://fresent2.github.io/papers/neutral-wznw/",
       "https://fresent2.github.io/papers/kondo-bethe-vectors/",
@@ -26,7 +26,7 @@
     "keywords": "Affine Lie algebras, conformal field theory, integrable hierarchies, spectral theory",
     "url": "https://fresent2.github.io/papers/wznw-spin-three/",
     "pdf": "https://fresent2.github.io/papers/wznw-spin-three/wznw-spin-three.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wznw-spin-three",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wznw-spin-three",
     "sourceZip": "https://fresent2.github.io/papers/wznw-spin-three/wznw-spin-three-source.zip",
     "citation": "https://fresent2.github.io/papers/wznw-spin-three/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -44,7 +44,7 @@
       "Quantum spectra"
     ],
     "context": "The large-weight study gives a second derivation of the one-site commutation identity. Here the action on Bethe vectors is proved for any number of sites.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/kondo-bethe-vectors#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/kondo-bethe-vectors#checks",
     "related": [
       "https://fresent2.github.io/papers/wznw-spin-three/",
       "https://fresent2.github.io/papers/wznw-spectral-splitting/"
@@ -57,7 +57,7 @@
     "keywords": "Bethe ansatz, affine Gaudin models, Kondo defects, conformal field theory",
     "url": "https://fresent2.github.io/papers/kondo-bethe-vectors/",
     "pdf": "https://fresent2.github.io/papers/kondo-bethe-vectors/kondo-bethe-vectors.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/kondo-bethe-vectors",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/kondo-bethe-vectors",
     "sourceZip": "https://fresent2.github.io/papers/kondo-bethe-vectors/kondo-bethe-vectors-source.zip",
     "citation": "https://fresent2.github.io/papers/kondo-bethe-vectors/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -75,7 +75,7 @@
       "Quantum spectra"
     ],
     "context": "The companion on fermionic normal forms gives an independent bounded-rank reduction. The general arithmetic nonvanishing question is open.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/shifted-quantum-kdv#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/shifted-quantum-kdv#checks",
     "related": [
       "https://fresent2.github.io/papers/fermionic-kdv/",
       "https://fresent2.github.io/papers/wznw-spin-three/"
@@ -88,7 +88,7 @@
     "keywords": "Quantum KdV, double ramification cycles, shifted symmetric functions, Hodge integrals",
     "url": "https://fresent2.github.io/papers/shifted-quantum-kdv/",
     "pdf": "https://fresent2.github.io/papers/shifted-quantum-kdv/shifted-quantum-kdv.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/shifted-quantum-kdv",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/shifted-quantum-kdv",
     "sourceZip": "https://fresent2.github.io/papers/shifted-quantum-kdv/shifted-quantum-kdv-source.zip",
     "citation": "https://fresent2.github.io/papers/shifted-quantum-kdv/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -106,7 +106,7 @@
       "Quantum spectra"
     ],
     "context": "This treatment assumes a simple charged branch. The subsequent spin-three paper treats multiple critical eigenvalues and also compares different charged words.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/neutral-wznw#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/neutral-wznw#checks",
     "related": [
       "https://fresent2.github.io/papers/wznw-spin-three/",
       "https://fresent2.github.io/papers/wznw-spectral-splitting/",
@@ -120,7 +120,7 @@
     "keywords": "Affine Lie algebras, conformal field theory, integrable hierarchies, spectral theory",
     "url": "https://fresent2.github.io/papers/neutral-wznw/",
     "pdf": "https://fresent2.github.io/papers/neutral-wznw/neutral-wznw.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/neutral-wznw",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/neutral-wznw",
     "sourceZip": "https://fresent2.github.io/papers/neutral-wznw/neutral-wznw-source.zip",
     "citation": "https://fresent2.github.io/papers/neutral-wznw/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -137,7 +137,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/bootstrap-compactness/",
       "https://fresent2.github.io/papers/four-dimensional-twist-gaps/",
@@ -151,7 +151,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/bootstrap-spectral-limits/",
     "pdf": "https://fresent2.github.io/papers/bootstrap-spectral-limits/bootstrap-spectral-limits.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits",
     "sourceZip": "https://fresent2.github.io/papers/bootstrap-spectral-limits/bootstrap-spectral-limits-source.zip",
     "citation": "https://fresent2.github.io/papers/bootstrap-spectral-limits/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -169,7 +169,7 @@
       "Bootstrap"
     ],
     "context": "The paper on spectral limits continues this study by identifying the limits and convergence rates of normalized finite solutions.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-compactness#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-compactness#checks",
     "related": [
       "https://fresent2.github.io/papers/bootstrap-spectral-limits/",
       "https://fresent2.github.io/papers/even-twist-crossing-cost/",
@@ -183,7 +183,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/bootstrap-compactness/",
     "pdf": "https://fresent2.github.io/papers/bootstrap-compactness/bootstrap-compactness.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-compactness",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-compactness",
     "sourceZip": "https://fresent2.github.io/papers/bootstrap-compactness/bootstrap-compactness-source.zip",
     "citation": "https://fresent2.github.io/papers/bootstrap-compactness/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -200,7 +200,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/bootstrap-spectral-limits/",
       "https://fresent2.github.io/papers/three-dimensional-blocks/",
@@ -214,7 +214,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/four-dimensional-twist-gaps/",
     "pdf": "https://fresent2.github.io/papers/four-dimensional-twist-gaps/four-dimensional-twist-gaps.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/four-dimensional-twist-gaps",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/four-dimensional-twist-gaps",
     "sourceZip": "https://fresent2.github.io/papers/four-dimensional-twist-gaps/four-dimensional-twist-gaps-source.zip",
     "citation": "https://fresent2.github.io/papers/four-dimensional-twist-gaps/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -231,7 +231,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/bootstrap-spectral-limits/",
       "https://fresent2.github.io/papers/four-dimensional-twist-gaps/",
@@ -245,7 +245,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/even-twist-crossing-cost/",
     "pdf": "https://fresent2.github.io/papers/even-twist-crossing-cost/even-twist-crossing-cost.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/even-twist-crossing-cost",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/even-twist-crossing-cost",
     "sourceZip": "https://fresent2.github.io/papers/even-twist-crossing-cost/even-twist-crossing-cost-source.zip",
     "citation": "https://fresent2.github.io/papers/even-twist-crossing-cost/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -262,7 +262,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/four-dimensional-twist-gaps/",
       "https://fresent2.github.io/papers/bootstrap-compactness/"
@@ -275,7 +275,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/three-dimensional-blocks/",
     "pdf": "https://fresent2.github.io/papers/three-dimensional-blocks/three-dimensional-blocks.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/three-dimensional-blocks",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/three-dimensional-blocks",
     "sourceZip": "https://fresent2.github.io/papers/three-dimensional-blocks/three-dimensional-blocks-source.zip",
     "citation": "https://fresent2.github.io/papers/three-dimensional-blocks/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -292,7 +292,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/spin-two-currents/",
       "https://fresent2.github.io/papers/bootstrap-spectral-limits/",
@@ -306,7 +306,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/spin-two-exchange/",
     "pdf": "https://fresent2.github.io/papers/spin-two-exchange/spin-two-exchange.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/spin-two-exchange",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/spin-two-exchange",
     "sourceZip": "https://fresent2.github.io/papers/spin-two-exchange/spin-two-exchange-source.zip",
     "citation": "https://fresent2.github.io/papers/spin-two-exchange/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -323,7 +323,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/spin-two-exchange/",
       "https://fresent2.github.io/papers/higher-spin-scalar-opes/"
@@ -336,7 +336,7 @@
     "keywords": "Conformal Field Theory, Space-Time Symmetries, Global Symmetries",
     "url": "https://fresent2.github.io/papers/spin-two-currents/",
     "pdf": "https://fresent2.github.io/papers/spin-two-currents/spin-two-currents.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/spin-two-currents",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/spin-two-currents",
     "sourceZip": "https://fresent2.github.io/papers/spin-two-currents/spin-two-currents-source.zip",
     "citation": "https://fresent2.github.io/papers/spin-two-currents/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -353,7 +353,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/individual-spin-gaps/",
       "https://fresent2.github.io/papers/large-spin-moments/",
@@ -367,7 +367,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/fixed-spin-twist-edges/",
     "pdf": "https://fresent2.github.io/papers/fixed-spin-twist-edges/fixed-spin-twist-edges.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fixed-spin-twist-edges",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fixed-spin-twist-edges",
     "sourceZip": "https://fresent2.github.io/papers/fixed-spin-twist-edges/fixed-spin-twist-edges-source.zip",
     "citation": "https://fresent2.github.io/papers/fixed-spin-twist-edges/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -384,7 +384,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/finite-positivity-obstructions/",
       "https://fresent2.github.io/papers/mixed-scalar-realizations/"
@@ -397,7 +397,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/higher-point-obstructions/",
     "pdf": "https://fresent2.github.io/papers/higher-point-obstructions/higher-point-obstructions.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-point-obstructions",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-point-obstructions",
     "sourceZip": "https://fresent2.github.io/papers/higher-point-obstructions/higher-point-obstructions-source.zip",
     "citation": "https://fresent2.github.io/papers/higher-point-obstructions/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -414,7 +414,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/mixed-scalar-realizations/",
       "https://fresent2.github.io/papers/one-scalar-completion/",
@@ -428,7 +428,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/dimension-two-realizability/",
     "pdf": "https://fresent2.github.io/papers/dimension-two-realizability/dimension-two-realizability.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/dimension-two-realizability",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/dimension-two-realizability",
     "sourceZip": "https://fresent2.github.io/papers/dimension-two-realizability/dimension-two-realizability-source.zip",
     "citation": "https://fresent2.github.io/papers/dimension-two-realizability/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -445,7 +445,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/dimension-two-realizability/",
       "https://fresent2.github.io/papers/finite-positivity-obstructions/",
@@ -459,7 +459,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/mixed-scalar-realizations/",
     "pdf": "https://fresent2.github.io/papers/mixed-scalar-realizations/mixed-scalar-realizations.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-scalar-realizations",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-scalar-realizations",
     "sourceZip": "https://fresent2.github.io/papers/mixed-scalar-realizations/mixed-scalar-realizations-source.zip",
     "citation": "https://fresent2.github.io/papers/mixed-scalar-realizations/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -476,7 +476,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks",
     "related": [
       "https://fresent2.github.io/papers/higher-point-obstructions/",
       "https://fresent2.github.io/papers/mixed-scalar-realizations/",
@@ -490,7 +490,7 @@
     "keywords": "Conformal Bootstrap, Conformal Field Theory, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/finite-positivity-obstructions/",
     "pdf": "https://fresent2.github.io/papers/finite-positivity-obstructions/finite-positivity-obstructions.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-positivity-obstructions",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-positivity-obstructions",
     "sourceZip": "https://fresent2.github.io/papers/finite-positivity-obstructions/finite-positivity-obstructions-source.zip",
     "citation": "https://fresent2.github.io/papers/finite-positivity-obstructions/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -507,7 +507,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/large-spin-moments/",
       "https://fresent2.github.io/papers/fixed-spin-twist-edges/"
@@ -520,7 +520,7 @@
     "keywords": "Conformal bootstrap, conformal field theory, higher spin symmetry, dispersion relations",
     "url": "https://fresent2.github.io/papers/individual-spin-gaps/",
     "pdf": "https://fresent2.github.io/papers/individual-spin-gaps/individual-spin-gaps.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/individual-spin-gaps",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/individual-spin-gaps",
     "sourceZip": "https://fresent2.github.io/papers/individual-spin-gaps/individual-spin-gaps-source.zip",
     "citation": "https://fresent2.github.io/papers/individual-spin-gaps/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -537,7 +537,7 @@
       "共形自举",
       "Bootstrap"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/individual-spin-gaps/",
       "https://fresent2.github.io/papers/fixed-spin-twist-edges/"
@@ -550,7 +550,7 @@
     "keywords": "Conformal bootstrap, conformal blocks, operator product expansion",
     "url": "https://fresent2.github.io/papers/large-spin-moments/",
     "pdf": "https://fresent2.github.io/papers/large-spin-moments/large-spin-moments.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/large-spin-moments",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/large-spin-moments",
     "sourceZip": "https://fresent2.github.io/papers/large-spin-moments/large-spin-moments-source.zip",
     "citation": "https://fresent2.github.io/papers/large-spin-moments/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -568,7 +568,7 @@
       "OPE completion"
     ],
     "context": "This paper isolates the one-field test. The mixed-field and nonintegral-rank papers give complementary constructions with several labels.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks",
     "related": [
       "https://fresent2.github.io/papers/multiple-ope-completion/",
       "https://fresent2.github.io/papers/nonintegral-scalar-crossing/",
@@ -582,7 +582,7 @@
     "keywords": "Conformal Field Theory, Conformal Bootstrap, Higher Spin Symmetry",
     "url": "https://fresent2.github.io/papers/one-scalar-completion/",
     "pdf": "https://fresent2.github.io/papers/one-scalar-completion/one-scalar-completion.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion",
     "sourceZip": "https://fresent2.github.io/papers/one-scalar-completion/one-scalar-completion-source.zip",
     "citation": "https://fresent2.github.io/papers/one-scalar-completion/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -600,7 +600,7 @@
       "OPE completion"
     ],
     "context": "The energy estimates are developed further in the companion on conformal OPEs. The one-scalar paper isolates a separate obstruction with a single measured field.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/multiple-ope-completion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/multiple-ope-completion#checks",
     "related": [
       "https://fresent2.github.io/papers/one-scalar-completion/",
       "https://fresent2.github.io/papers/conformal-ope-positivity/",
@@ -614,7 +614,7 @@
     "keywords": "Conformal Field Theory, Conformal Bootstrap, Space-Time Symmetries",
     "url": "https://fresent2.github.io/papers/multiple-ope-completion/",
     "pdf": "https://fresent2.github.io/papers/multiple-ope-completion/multiple-ope-completion.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/multiple-ope-completion",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/multiple-ope-completion",
     "sourceZip": "https://fresent2.github.io/papers/multiple-ope-completion/multiple-ope-completion-source.zip",
     "citation": "https://fresent2.github.io/papers/multiple-ope-completion/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -632,7 +632,7 @@
       "OPE completion"
     ],
     "context": "The massless special case overlaps with the one-scalar paper. The matching construction here uses multiple external labels.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks",
     "related": [
       "https://fresent2.github.io/papers/one-scalar-completion/",
       "https://fresent2.github.io/papers/multiple-ope-completion/",
@@ -646,7 +646,7 @@
     "keywords": "Conformal Field Theory, Conformal Bootstrap, Space-Time Symmetries",
     "url": "https://fresent2.github.io/papers/nonintegral-scalar-crossing/",
     "pdf": "https://fresent2.github.io/papers/nonintegral-scalar-crossing/nonintegral-scalar-crossing.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nonintegral-scalar-crossing",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nonintegral-scalar-crossing",
     "sourceZip": "https://fresent2.github.io/papers/nonintegral-scalar-crossing/nonintegral-scalar-crossing-source.zip",
     "citation": "https://fresent2.github.io/papers/nonintegral-scalar-crossing/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -663,7 +663,7 @@
       "OPE 与补全",
       "OPE completion"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks",
     "related": [
       "https://fresent2.github.io/papers/one-scalar-completion/",
       "https://fresent2.github.io/papers/spin-two-currents/",
@@ -677,7 +677,7 @@
     "keywords": "Conformal Field Theory, Higher Spin Symmetry, Conformal Bootstrap",
     "url": "https://fresent2.github.io/papers/higher-spin-scalar-opes/",
     "pdf": "https://fresent2.github.io/papers/higher-spin-scalar-opes/higher-spin-scalar-opes.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-spin-scalar-opes",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-spin-scalar-opes",
     "sourceZip": "https://fresent2.github.io/papers/higher-spin-scalar-opes/higher-spin-scalar-opes-source.zip",
     "citation": "https://fresent2.github.io/papers/higher-spin-scalar-opes/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -695,7 +695,7 @@
       "OPE completion"
     ],
     "context": "This extends the reconstruction arguments of Multiple OPEs and obstructions to CFT completion. The two papers share estimates for successive expansions.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks",
     "related": [
       "https://fresent2.github.io/papers/multiple-ope-completion/",
       "https://fresent2.github.io/papers/primary-tensor-sewing/",
@@ -709,7 +709,7 @@
     "keywords": "Conformal Field Theory, Conformal Bootstrap, Space-Time Symmetries",
     "url": "https://fresent2.github.io/papers/conformal-ope-positivity/",
     "pdf": "https://fresent2.github.io/papers/conformal-ope-positivity/conformal-ope-positivity.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/conformal-ope-positivity",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/conformal-ope-positivity",
     "sourceZip": "https://fresent2.github.io/papers/conformal-ope-positivity/conformal-ope-positivity-source.zip",
     "citation": "https://fresent2.github.io/papers/conformal-ope-positivity/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -726,7 +726,7 @@
       "OPE 与补全",
       "OPE completion"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks",
     "related": [
       "https://fresent2.github.io/papers/conformal-ope-positivity/",
       "https://fresent2.github.io/papers/free-field-sewing/"
@@ -739,7 +739,7 @@
     "keywords": "Conformal Field Theory, Conformal Bootstrap, Space-Time Symmetries",
     "url": "https://fresent2.github.io/papers/primary-tensor-sewing/",
     "pdf": "https://fresent2.github.io/papers/primary-tensor-sewing/primary-tensor-sewing.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/primary-tensor-sewing",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/primary-tensor-sewing",
     "sourceZip": "https://fresent2.github.io/papers/primary-tensor-sewing/primary-tensor-sewing-source.zip",
     "citation": "https://fresent2.github.io/papers/primary-tensor-sewing/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -756,7 +756,7 @@
       "OPE 与补全",
       "OPE completion"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks",
     "related": [
       "https://fresent2.github.io/papers/primary-tensor-sewing/",
       "https://fresent2.github.io/papers/unitary-vertex-reconstruction/"
@@ -769,7 +769,7 @@
     "keywords": "Conformal Field Theory, Conformal Bootstrap, Space-Time Symmetries",
     "url": "https://fresent2.github.io/papers/free-field-sewing/",
     "pdf": "https://fresent2.github.io/papers/free-field-sewing/free-field-sewing.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/free-field-sewing",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/free-field-sewing",
     "sourceZip": "https://fresent2.github.io/papers/free-field-sewing/free-field-sewing-source.zip",
     "citation": "https://fresent2.github.io/papers/free-field-sewing/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -787,7 +787,7 @@
       "Vertex algebras"
     ],
     "context": "This develops the earlier vertex-algebra study, with a new criterion on three comparable energies. The construction of fields from energy bounds is shared.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/",
       "https://fresent2.github.io/papers/real-ope-powers/",
@@ -801,7 +801,7 @@
     "keywords": "Conformal field theory, vertex algebras, operator product expansion, algebraic quantum field theory",
     "url": "https://fresent2.github.io/papers/unitary-vertex-reconstruction/",
     "pdf": "https://fresent2.github.io/papers/unitary-vertex-reconstruction/unitary-vertex-reconstruction.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction",
     "sourceZip": "https://fresent2.github.io/papers/unitary-vertex-reconstruction/unitary-vertex-reconstruction-source.zip",
     "citation": "https://fresent2.github.io/papers/unitary-vertex-reconstruction/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -818,7 +818,7 @@
       "顶点代数",
       "Vertex algebras"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/unitary-vertex-reconstruction/",
       "https://fresent2.github.io/papers/conformal-ope-positivity/"
@@ -831,7 +831,7 @@
     "keywords": "Conformal field theory, operator product expansion, vertex algebras, energy bounds",
     "url": "https://fresent2.github.io/papers/real-ope-powers/",
     "pdf": "https://fresent2.github.io/papers/real-ope-powers/real-ope-powers.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/real-ope-powers",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/real-ope-powers",
     "sourceZip": "https://fresent2.github.io/papers/real-ope-powers/real-ope-powers-source.zip",
     "citation": "https://fresent2.github.io/papers/real-ope-powers/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -848,7 +848,7 @@
       "顶点代数",
       "Vertex algebras"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/mixed-observable-moments/",
       "https://fresent2.github.io/papers/indeterminate-field-moments/",
@@ -862,7 +862,7 @@
     "keywords": "Generalized free fields, operator algebras, local observables, moment problem",
     "url": "https://fresent2.github.io/papers/wick-square-domains/",
     "pdf": "https://fresent2.github.io/papers/wick-square-domains/wick-square-domains.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wick-square-domains",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wick-square-domains",
     "sourceZip": "https://fresent2.github.io/papers/wick-square-domains/wick-square-domains-source.zip",
     "citation": "https://fresent2.github.io/papers/wick-square-domains/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -879,7 +879,7 @@
       "顶点代数",
       "Vertex algebras"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/indeterminate-field-moments/",
       "https://fresent2.github.io/papers/wick-square-domains/"
@@ -892,7 +892,7 @@
     "keywords": "Algebraic quantum field theory, moment problem, local observables",
     "url": "https://fresent2.github.io/papers/mixed-observable-moments/",
     "pdf": "https://fresent2.github.io/papers/mixed-observable-moments/mixed-observable-moments.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-observable-moments",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-observable-moments",
     "sourceZip": "https://fresent2.github.io/papers/mixed-observable-moments/mixed-observable-moments-source.zip",
     "citation": "https://fresent2.github.io/papers/mixed-observable-moments/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -909,7 +909,7 @@
       "顶点代数",
       "Vertex algebras"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/mixed-observable-moments/",
       "https://fresent2.github.io/papers/wick-square-domains/"
@@ -922,7 +922,7 @@
     "keywords": "Conformal field theory, operator product expansion, moment problem, Wightman fields",
     "url": "https://fresent2.github.io/papers/indeterminate-field-moments/",
     "pdf": "https://fresent2.github.io/papers/indeterminate-field-moments/indeterminate-field-moments.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/indeterminate-field-moments",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/indeterminate-field-moments",
     "sourceZip": "https://fresent2.github.io/papers/indeterminate-field-moments/indeterminate-field-moments-source.zip",
     "citation": "https://fresent2.github.io/papers/indeterminate-field-moments/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -939,7 +939,7 @@
       "顶点代数",
       "Vertex algebras"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks",
     "related": [
       "https://fresent2.github.io/papers/unitary-vertex-reconstruction/",
       "https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/",
@@ -953,7 +953,7 @@
     "keywords": "Conformal field theory, operator product expansion, vertex algebras, generalized free fields",
     "url": "https://fresent2.github.io/papers/finite-vertex-tests/",
     "pdf": "https://fresent2.github.io/papers/finite-vertex-tests/finite-vertex-tests.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-vertex-tests",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-vertex-tests",
     "sourceZip": "https://fresent2.github.io/papers/finite-vertex-tests/finite-vertex-tests-source.zip",
     "citation": "https://fresent2.github.io/papers/finite-vertex-tests/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -971,7 +971,7 @@
       "Vertex algebras"
     ],
     "context": "This earlier treatment and the later three-point criterion share the construction of fields from energy bounds. The present paper also studies line subalgebras and failures of self-adjointness.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-dimensional-vertex-algebras#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-dimensional-vertex-algebras#checks",
     "related": [
       "https://fresent2.github.io/papers/unitary-vertex-reconstruction/",
       "https://fresent2.github.io/papers/wick-square-domains/",
@@ -985,7 +985,7 @@
     "keywords": "Conformal field theory, vertex algebras, operator product expansion, algebraic quantum field theory",
     "url": "https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/",
     "pdf": "https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/higher-dimensional-vertex-algebras.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-dimensional-vertex-algebras",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-dimensional-vertex-algebras",
     "sourceZip": "https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/higher-dimensional-vertex-algebras-source.zip",
     "citation": "https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1002,7 +1002,7 @@
       "Young 图",
       "Young diagrams"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/exact-mixed-ranks#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/exact-mixed-ranks#checks",
     "related": [
       "https://fresent2.github.io/papers/mixed-partner-ranks/",
       "https://fresent2.github.io/papers/hook-rank-gaps/",
@@ -1016,7 +1016,7 @@
     "keywords": "Reflection equations, Schur–Weyl duality, ranks, exterior powers",
     "url": "https://fresent2.github.io/papers/exact-mixed-ranks/",
     "pdf": "https://fresent2.github.io/papers/exact-mixed-ranks/exact-mixed-ranks.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/exact-mixed-ranks",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/exact-mixed-ranks",
     "sourceZip": "https://fresent2.github.io/papers/exact-mixed-ranks/exact-mixed-ranks-source.zip",
     "citation": "https://fresent2.github.io/papers/exact-mixed-ranks/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1033,7 +1033,7 @@
       "Young 图",
       "Young diagrams"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/exact-mixed-ranks#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/exact-mixed-ranks#checks",
     "related": [
       "https://fresent2.github.io/papers/exact-mixed-ranks/",
       "https://fresent2.github.io/papers/mixed-partner-ranks/",
@@ -1047,7 +1047,7 @@
     "keywords": "Reflection equations, Schur functors, nilpotent orbits, rank spectra",
     "url": "https://fresent2.github.io/papers/hook-rank-gaps/",
     "pdf": "https://fresent2.github.io/papers/hook-rank-gaps/hook-rank-gaps.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/hook-rank-gaps",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/hook-rank-gaps",
     "sourceZip": "https://fresent2.github.io/papers/hook-rank-gaps/hook-rank-gaps-source.zip",
     "citation": "https://fresent2.github.io/papers/hook-rank-gaps/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1064,7 +1064,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/exterior-star-orbits/",
       "https://fresent2.github.io/papers/star-annihilators/",
@@ -1078,7 +1078,7 @@
     "keywords": "Reflection algebras, highest weights, nilpotents, PBW filtration",
     "url": "https://fresent2.github.io/papers/singular-nilpotent-traces/",
     "pdf": "https://fresent2.github.io/papers/singular-nilpotent-traces/singular-nilpotent-traces.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-nilpotent-traces",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-nilpotent-traces",
     "sourceZip": "https://fresent2.github.io/papers/singular-nilpotent-traces/singular-nilpotent-traces-source.zip",
     "citation": "https://fresent2.github.io/papers/singular-nilpotent-traces/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1095,7 +1095,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/quantum-normal-cones/",
       "https://fresent2.github.io/papers/singular-nilpotent-traces/",
@@ -1109,7 +1109,7 @@
     "keywords": "Reflection algebras, nilpotent schemes, annihilator ideals, jet schemes",
     "url": "https://fresent2.github.io/papers/star-annihilators/",
     "pdf": "https://fresent2.github.io/papers/star-annihilators/star-annihilators.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/star-annihilators",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/star-annihilators",
     "sourceZip": "https://fresent2.github.io/papers/star-annihilators/star-annihilators-source.zip",
     "citation": "https://fresent2.github.io/papers/star-annihilators/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1126,7 +1126,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/singular-pbw-comparison/",
       "https://fresent2.github.io/papers/star-annihilators/",
@@ -1140,7 +1140,7 @@
     "keywords": "Reflection algebras, arc spaces, affine vertex algebras, Hilbert series",
     "url": "https://fresent2.github.io/papers/classical-freeness/",
     "pdf": "https://fresent2.github.io/papers/classical-freeness/classical-freeness.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/classical-freeness",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/classical-freeness",
     "sourceZip": "https://fresent2.github.io/papers/classical-freeness/classical-freeness-source.zip",
     "citation": "https://fresent2.github.io/papers/classical-freeness/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1158,7 +1158,7 @@
       "PBW filtration"
     ],
     "context": "This extends the total mode bound in Matrix series and a stable PBW range. General all-mode comparison in higher residual size remains open.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/stable-pbw-range/",
       "https://fresent2.github.io/papers/singular-nilpotent-traces/",
@@ -1172,7 +1172,7 @@
     "keywords": "Reflection algebras, PBW filtration, determinantal ideals, current algebras",
     "url": "https://fresent2.github.io/papers/trace-pbw-filtration/",
     "pdf": "https://fresent2.github.io/papers/trace-pbw-filtration/trace-pbw-filtration.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/trace-pbw-filtration",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/trace-pbw-filtration",
     "sourceZip": "https://fresent2.github.io/papers/trace-pbw-filtration/trace-pbw-filtration-source.zip",
     "citation": "https://fresent2.github.io/papers/trace-pbw-filtration/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1189,7 +1189,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/star-annihilators/",
       "https://fresent2.github.io/papers/classical-freeness/",
@@ -1203,7 +1203,7 @@
     "keywords": "Jet schemes, nilpotent orbits, invariant theory, reflection algebras",
     "url": "https://fresent2.github.io/papers/determinantal-jets/",
     "pdf": "https://fresent2.github.io/papers/determinantal-jets/determinantal-jets.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets",
     "sourceZip": "https://fresent2.github.io/papers/determinantal-jets/determinantal-jets-source.zip",
     "citation": "https://fresent2.github.io/papers/determinantal-jets/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1220,7 +1220,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/nilpotent-trace-currents/",
       "https://fresent2.github.io/papers/trace-determinant-series/",
@@ -1234,7 +1234,7 @@
     "keywords": "Reflection equations, square-zero matrices, affine Lie algebras, principal subspaces",
     "url": "https://fresent2.github.io/papers/square-zero-traces/",
     "pdf": "https://fresent2.github.io/papers/square-zero-traces/square-zero-traces.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/square-zero-traces",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/square-zero-traces",
     "sourceZip": "https://fresent2.github.io/papers/square-zero-traces/square-zero-traces-source.zip",
     "citation": "https://fresent2.github.io/papers/square-zero-traces/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1251,7 +1251,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/square-zero-traces/",
       "https://fresent2.github.io/papers/twisted-exterior-powers/",
@@ -1265,7 +1265,7 @@
     "keywords": "Reflection equations, matrix series, Demazure modules, nilpotent traces",
     "url": "https://fresent2.github.io/papers/nilpotent-trace-currents/",
     "pdf": "https://fresent2.github.io/papers/nilpotent-trace-currents/nilpotent-trace-currents.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nilpotent-trace-currents",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nilpotent-trace-currents",
     "sourceZip": "https://fresent2.github.io/papers/nilpotent-trace-currents/nilpotent-trace-currents-source.zip",
     "citation": "https://fresent2.github.io/papers/nilpotent-trace-currents/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1282,7 +1282,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/determinantal-jets/",
       "https://fresent2.github.io/papers/trace-determinant-series/",
@@ -1296,7 +1296,7 @@
     "keywords": "Reflection equations, current algebras, Macdonald polynomials, fixed subschemes",
     "url": "https://fresent2.github.io/papers/twisted-determinants/",
     "pdf": "https://fresent2.github.io/papers/twisted-determinants/twisted-determinants.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/twisted-determinants",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/twisted-determinants",
     "sourceZip": "https://fresent2.github.io/papers/twisted-determinants/twisted-determinants-source.zip",
     "citation": "https://fresent2.github.io/papers/twisted-determinants/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1313,7 +1313,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/twisted-exterior-powers/",
       "https://fresent2.github.io/papers/square-zero-traces/",
@@ -1327,7 +1327,7 @@
     "keywords": "Reflection equations, matrix invariants, principal subspaces, Schur functions",
     "url": "https://fresent2.github.io/papers/trace-determinant-series/",
     "pdf": "https://fresent2.github.io/papers/trace-determinant-series/trace-determinant-series.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/trace-determinant-series",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/trace-determinant-series",
     "sourceZip": "https://fresent2.github.io/papers/trace-determinant-series/trace-determinant-series-source.zip",
     "citation": "https://fresent2.github.io/papers/trace-determinant-series/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1344,7 +1344,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/nilpotent-trace-currents/",
       "https://fresent2.github.io/papers/trace-determinant-series/",
@@ -1358,7 +1358,7 @@
     "keywords": "Reflection equations, matrix series, local Weyl modules, principal subspaces",
     "url": "https://fresent2.github.io/papers/twisted-exterior-powers/",
     "pdf": "https://fresent2.github.io/papers/twisted-exterior-powers/twisted-exterior-powers.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/twisted-exterior-powers",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/twisted-exterior-powers",
     "sourceZip": "https://fresent2.github.io/papers/twisted-exterior-powers/twisted-exterior-powers-source.zip",
     "citation": "https://fresent2.github.io/papers/twisted-exterior-powers/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1375,7 +1375,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/collision-ideals/",
       "https://fresent2.github.io/papers/twisted-collision-orders/",
@@ -1389,7 +1389,7 @@
     "keywords": "Reflection equations, matrix series, local Weyl modules, q-series",
     "url": "https://fresent2.github.io/papers/two-dimensional-blocks/",
     "pdf": "https://fresent2.github.io/papers/two-dimensional-blocks/two-dimensional-blocks.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/two-dimensional-blocks",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/two-dimensional-blocks",
     "sourceZip": "https://fresent2.github.io/papers/two-dimensional-blocks/two-dimensional-blocks-source.zip",
     "citation": "https://fresent2.github.io/papers/two-dimensional-blocks/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1406,7 +1406,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/collision-ideals/",
       "https://fresent2.github.io/papers/two-dimensional-blocks/",
@@ -1420,7 +1420,7 @@
     "keywords": "Reflection equations, local Weyl modules, determinant identities, nilpotent schemes",
     "url": "https://fresent2.github.io/papers/twisted-collision-orders/",
     "pdf": "https://fresent2.github.io/papers/twisted-collision-orders/twisted-collision-orders.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/twisted-collision-orders",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/twisted-collision-orders",
     "sourceZip": "https://fresent2.github.io/papers/twisted-collision-orders/twisted-collision-orders-source.zip",
     "citation": "https://fresent2.github.io/papers/twisted-collision-orders/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1437,7 +1437,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks",
     "related": [
       "https://fresent2.github.io/papers/twisted-collision-orders/",
       "https://fresent2.github.io/papers/two-dimensional-blocks/",
@@ -1451,7 +1451,7 @@
     "keywords": "Reflection equations, determinantal ideals, power ideals, inverse systems",
     "url": "https://fresent2.github.io/papers/collision-ideals/",
     "pdf": "https://fresent2.github.io/papers/collision-ideals/collision-ideals.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/collision-ideals",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/collision-ideals",
     "sourceZip": "https://fresent2.github.io/papers/collision-ideals/collision-ideals-source.zip",
     "citation": "https://fresent2.github.io/papers/collision-ideals/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1470,7 +1470,7 @@
     ],
     "kind": "Methods paper",
     "context": "Earlier methods paper. The subsequent elliptic trace argument establishes shifted homogeneity and gives stronger bounds for the same hierarchy.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fermionic-kdv#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fermionic-kdv#checks",
     "related": [
       "https://fresent2.github.io/papers/shifted-quantum-kdv/",
       "https://fresent2.github.io/papers/wznw-spectral-splitting/"
@@ -1483,7 +1483,7 @@
     "keywords": "Integrable Systems, Quantum Groups, Mathematical Physics",
     "url": "https://fresent2.github.io/papers/fermionic-kdv/",
     "pdf": "https://fresent2.github.io/papers/fermionic-kdv/fermionic-kdv.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fermionic-kdv",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fermionic-kdv",
     "sourceZip": "https://fresent2.github.io/papers/fermionic-kdv/fermionic-kdv-source.zip",
     "citation": "https://fresent2.github.io/papers/fermionic-kdv/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1502,7 +1502,7 @@
     ],
     "kind": "Methods paper",
     "context": "Earlier methods paper. The later spin-three paper uses a critical-level expansion and improves the separation range. The large-weight calculation and scattering formulas here are complementary.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wznw-spectral-splitting#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wznw-spectral-splitting#checks",
     "related": [
       "https://fresent2.github.io/papers/wznw-spin-three/",
       "https://fresent2.github.io/papers/neutral-wznw/",
@@ -1516,7 +1516,7 @@
     "keywords": "Integrable Field Theories, Conformal Field Theory, Kac–Moody Algebras, Kondo Defects, Quantum Integrability",
     "url": "https://fresent2.github.io/papers/wznw-spectral-splitting/",
     "pdf": "https://fresent2.github.io/papers/wznw-spectral-splitting/wznw-spectral-splitting.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wznw-spectral-splitting",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wznw-spectral-splitting",
     "sourceZip": "https://fresent2.github.io/papers/wznw-spectral-splitting/wznw-spectral-splitting-source.zip",
     "citation": "https://fresent2.github.io/papers/wznw-spectral-splitting/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1534,7 +1534,7 @@
       "Yang–Baxter"
     ],
     "context": "This short paper and the longer study of local structure share the counterexamples and the enhancement criterion. The scope of the conjecture is the recursion in version 1 of Galindo and Rowell.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-yang-baxter#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-yang-baxter#checks",
     "related": [
       "https://fresent2.github.io/papers/unitary-yang-baxter/"
     ],
@@ -1546,7 +1546,7 @@
     "keywords": "Yang–Baxter equation, braid groups, twisted group algebras, Markov traces",
     "url": "https://fresent2.github.io/papers/galindo-rowell-counterexamples/",
     "pdf": "https://fresent2.github.io/papers/galindo-rowell-counterexamples/galindo-rowell-counterexamples.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/galindo-rowell-counterexamples",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/galindo-rowell-counterexamples",
     "sourceZip": "https://fresent2.github.io/papers/galindo-rowell-counterexamples/galindo-rowell-counterexamples-source.zip",
     "citation": "https://fresent2.github.io/papers/galindo-rowell-counterexamples/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1564,7 +1564,7 @@
       "Yang–Baxter"
     ],
     "context": "The shorter Galindo–Rowell paper presents the counterexamples and enhancement criterion separately. The census in this longer study is a finite comparison through twelve crossings.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-yang-baxter#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-yang-baxter#checks",
     "related": [
       "https://fresent2.github.io/papers/galindo-rowell-counterexamples/"
     ],
@@ -1576,7 +1576,7 @@
     "keywords": "Yang–Baxter equation, braid groups, Markov traces, knot invariants",
     "url": "https://fresent2.github.io/papers/unitary-yang-baxter/",
     "pdf": "https://fresent2.github.io/papers/unitary-yang-baxter/unitary-yang-baxter.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-yang-baxter",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-yang-baxter",
     "sourceZip": "https://fresent2.github.io/papers/unitary-yang-baxter/unitary-yang-baxter-source.zip",
     "citation": "https://fresent2.github.io/papers/unitary-yang-baxter/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1594,7 +1594,7 @@
       "Yangian extensions"
     ],
     "context": "This continues the calculation of first extensions and path products in Extensions at Yangian resonances.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks",
     "related": [
       "https://fresent2.github.io/papers/yangian-resonances/",
       "https://fresent2.github.io/papers/yangian-cubic-relation/",
@@ -1608,7 +1608,7 @@
     "keywords": "Yangians, Yoneda extensions, current algebras, tensor products",
     "url": "https://fresent2.github.io/papers/second-yangian-extensions/",
     "pdf": "https://fresent2.github.io/papers/second-yangian-extensions/second-yangian-extensions.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions",
     "sourceZip": "https://fresent2.github.io/papers/second-yangian-extensions/second-yangian-extensions-source.zip",
     "citation": "https://fresent2.github.io/papers/second-yangian-extensions/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1626,7 +1626,7 @@
       "Yangian extensions"
     ],
     "context": "The product image computed here is 18-dimensional. The second-extension paper computes the full 20-dimensional group for these endpoints.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-resonances#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-resonances#checks",
     "related": [
       "https://fresent2.github.io/papers/second-yangian-extensions/",
       "https://fresent2.github.io/papers/yangian-cubic-relation/",
@@ -1640,7 +1640,7 @@
     "keywords": "Yangians, extensions, tensor products, Jantzen filtrations",
     "url": "https://fresent2.github.io/papers/yangian-resonances/",
     "pdf": "https://fresent2.github.io/papers/yangian-resonances/yangian-resonances.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-resonances",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-resonances",
     "sourceZip": "https://fresent2.github.io/papers/yangian-resonances/yangian-resonances-source.zip",
     "citation": "https://fresent2.github.io/papers/yangian-resonances/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1657,7 +1657,7 @@
       "Yangian 扩张",
       "Yangian extensions"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks",
     "related": [
       "https://fresent2.github.io/papers/second-yangian-extensions/",
       "https://fresent2.github.io/papers/yangian-r-matrix/",
@@ -1671,7 +1671,7 @@
     "keywords": "Yangians, Weyl modules, relative cohomology, spectral parameters",
     "url": "https://fresent2.github.io/papers/finite-yangian-extensions/",
     "pdf": "https://fresent2.github.io/papers/finite-yangian-extensions/finite-yangian-extensions.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-yangian-extensions",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-yangian-extensions",
     "sourceZip": "https://fresent2.github.io/papers/finite-yangian-extensions/finite-yangian-extensions-source.zip",
     "citation": "https://fresent2.github.io/papers/finite-yangian-extensions/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1688,7 +1688,7 @@
       "Yangian 扩张",
       "Yangian extensions"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks",
     "related": [
       "https://fresent2.github.io/papers/finite-yangian-extensions/",
       "https://fresent2.github.io/papers/second-yangian-extensions/"
@@ -1701,7 +1701,7 @@
     "keywords": "Yangians, universal R-matrix, Yoneda extensions, symmetric powers",
     "url": "https://fresent2.github.io/papers/yangian-r-matrix/",
     "pdf": "https://fresent2.github.io/papers/yangian-r-matrix/yangian-r-matrix.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-r-matrix",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-r-matrix",
     "sourceZip": "https://fresent2.github.io/papers/yangian-r-matrix/yangian-r-matrix-source.zip",
     "citation": "https://fresent2.github.io/papers/yangian-r-matrix/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1718,7 +1718,7 @@
       "Yangian 扩张",
       "Yangian extensions"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks",
     "related": [
       "https://fresent2.github.io/papers/second-yangian-extensions/",
       "https://fresent2.github.io/papers/yangian-square-grid/",
@@ -1732,7 +1732,7 @@
     "keywords": "Yangians, spectral parameters, transfer matrices, Massey products",
     "url": "https://fresent2.github.io/papers/yangian-cubic-relation/",
     "pdf": "https://fresent2.github.io/papers/yangian-cubic-relation/yangian-cubic-relation.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-cubic-relation",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-cubic-relation",
     "sourceZip": "https://fresent2.github.io/papers/yangian-cubic-relation/yangian-cubic-relation-source.zip",
     "citation": "https://fresent2.github.io/papers/yangian-cubic-relation/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1749,7 +1749,7 @@
       "Yangian 扩张",
       "Yangian extensions"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks",
     "related": [
       "https://fresent2.github.io/papers/yangian-cubic-relation/",
       "https://fresent2.github.io/papers/second-yangian-extensions/",
@@ -1763,7 +1763,7 @@
     "keywords": "Yangians, second extensions, symmetric powers, harmonic tensors",
     "url": "https://fresent2.github.io/papers/yangian-square-grid/",
     "pdf": "https://fresent2.github.io/papers/yangian-square-grid/yangian-square-grid.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-square-grid",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-square-grid",
     "sourceZip": "https://fresent2.github.io/papers/yangian-square-grid/yangian-square-grid-source.zip",
     "citation": "https://fresent2.github.io/papers/yangian-square-grid/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1780,7 +1780,7 @@
       "Yangian 扩张",
       "Yangian extensions"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks",
     "related": [
       "https://fresent2.github.io/papers/second-yangian-extensions/",
       "https://fresent2.github.io/papers/finite-yangian-extensions/",
@@ -1794,7 +1794,7 @@
     "keywords": "Yangians, Serre subcategories, quivers, bar resolution",
     "url": "https://fresent2.github.io/papers/yangian-spectral-contraction/",
     "pdf": "https://fresent2.github.io/papers/yangian-spectral-contraction/yangian-spectral-contraction.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-spectral-contraction",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-spectral-contraction",
     "sourceZip": "https://fresent2.github.io/papers/yangian-spectral-contraction/yangian-spectral-contraction-source.zip",
     "citation": "https://fresent2.github.io/papers/yangian-spectral-contraction/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1811,7 +1811,7 @@
       "外幂反射",
       "Reflections"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/constant-exterior-reflections#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/constant-exterior-reflections#checks",
     "related": [
       "https://fresent2.github.io/papers/meromorphic-exterior-reflections/",
       "https://fresent2.github.io/papers/exterior-star-orbits/",
@@ -1825,7 +1825,7 @@
     "keywords": "Reflection equations, exterior powers, Grassmannians, orbit closures",
     "url": "https://fresent2.github.io/papers/constant-exterior-reflections/",
     "pdf": "https://fresent2.github.io/papers/constant-exterior-reflections/constant-exterior-reflections.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/constant-exterior-reflections",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/constant-exterior-reflections",
     "sourceZip": "https://fresent2.github.io/papers/constant-exterior-reflections/constant-exterior-reflections-source.zip",
     "citation": "https://fresent2.github.io/papers/constant-exterior-reflections/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1842,7 +1842,7 @@
       "外幂反射",
       "Reflections"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/meromorphic-exterior-reflections#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/meromorphic-exterior-reflections#checks",
     "related": [
       "https://fresent2.github.io/papers/constant-exterior-reflections/",
       "https://fresent2.github.io/papers/reverse-exterior-fusion/",
@@ -1856,7 +1856,7 @@
     "keywords": "Rational reflection equations, meromorphic matrices, fusion, generic rank",
     "url": "https://fresent2.github.io/papers/meromorphic-exterior-reflections/",
     "pdf": "https://fresent2.github.io/papers/meromorphic-exterior-reflections/meromorphic-exterior-reflections.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/meromorphic-exterior-reflections",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/meromorphic-exterior-reflections",
     "sourceZip": "https://fresent2.github.io/papers/meromorphic-exterior-reflections/meromorphic-exterior-reflections-source.zip",
     "citation": "https://fresent2.github.io/papers/meromorphic-exterior-reflections/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1873,7 +1873,7 @@
       "外幂反射",
       "Reflections"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/reverse-exterior-fusion#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/reverse-exterior-fusion#checks",
     "related": [
       "https://fresent2.github.io/papers/constant-exterior-reflections/",
       "https://fresent2.github.io/papers/meromorphic-exterior-reflections/",
@@ -1887,7 +1887,7 @@
     "keywords": "Boundary fusion, exterior powers, nilpotent matrices, formal arcs",
     "url": "https://fresent2.github.io/papers/reverse-exterior-fusion/",
     "pdf": "https://fresent2.github.io/papers/reverse-exterior-fusion/reverse-exterior-fusion.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/reverse-exterior-fusion",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/reverse-exterior-fusion",
     "sourceZip": "https://fresent2.github.io/papers/reverse-exterior-fusion/reverse-exterior-fusion-source.zip",
     "citation": "https://fresent2.github.io/papers/reverse-exterior-fusion/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1904,7 +1904,7 @@
       "外幂反射",
       "Reflections"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-wilson-transitions#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-wilson-transitions#checks",
     "related": [
       "https://fresent2.github.io/papers/reverse-exterior-fusion/",
       "https://fresent2.github.io/papers/singular-reflection-quotients/"
@@ -1917,7 +1917,7 @@
     "keywords": "Chern–Simons theory, Wilson lines, boundary integrability, Yangians",
     "url": "https://fresent2.github.io/papers/singular-wilson-transitions/",
     "pdf": "https://fresent2.github.io/papers/singular-wilson-transitions/singular-wilson-transitions.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-wilson-transitions",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-wilson-transitions",
     "sourceZip": "https://fresent2.github.io/papers/singular-wilson-transitions/singular-wilson-transitions-source.zip",
     "citation": "https://fresent2.github.io/papers/singular-wilson-transitions/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1934,7 +1934,7 @@
       "外幂反射",
       "Reflections"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-reflection-quotients#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-reflection-quotients#checks",
     "related": [
       "https://fresent2.github.io/papers/singular-pbw-comparison/",
       "https://fresent2.github.io/papers/trace-pbw-filtration/",
@@ -1948,7 +1948,7 @@
     "keywords": "Reflection algebras, Yangians, square-zero matrices, PBW bases",
     "url": "https://fresent2.github.io/papers/singular-reflection-quotients/",
     "pdf": "https://fresent2.github.io/papers/singular-reflection-quotients/singular-reflection-quotients.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-reflection-quotients",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-reflection-quotients",
     "sourceZip": "https://fresent2.github.io/papers/singular-reflection-quotients/singular-reflection-quotients-source.zip",
     "citation": "https://fresent2.github.io/papers/singular-reflection-quotients/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1965,7 +1965,7 @@
       "Young 图",
       "Young diagrams"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/young-reflection-partners#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/young-reflection-partners#checks",
     "related": [
       "https://fresent2.github.io/papers/mixed-reflection-forests/",
       "https://fresent2.github.io/papers/column-rectangle-jumps/",
@@ -1979,7 +1979,7 @@
     "keywords": "Yangians, reflection equations, Schur functors, fusion, singular matrices",
     "url": "https://fresent2.github.io/papers/young-reflection-partners/",
     "pdf": "https://fresent2.github.io/papers/young-reflection-partners/young-reflection-partners.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/young-reflection-partners",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/young-reflection-partners",
     "sourceZip": "https://fresent2.github.io/papers/young-reflection-partners/young-reflection-partners-source.zip",
     "citation": "https://fresent2.github.io/papers/young-reflection-partners/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -1996,7 +1996,7 @@
       "Young 图",
       "Young diagrams"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-reflection-forests#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-reflection-forests#checks",
     "related": [
       "https://fresent2.github.io/papers/young-reflection-partners/",
       "https://fresent2.github.io/papers/mixed-partner-ranks/",
@@ -2010,7 +2010,7 @@
     "keywords": "Reflection equations, Yangians, Young diagrams, parabolic category O",
     "url": "https://fresent2.github.io/papers/mixed-reflection-forests/",
     "pdf": "https://fresent2.github.io/papers/mixed-reflection-forests/mixed-reflection-forests.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-reflection-forests",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-reflection-forests",
     "sourceZip": "https://fresent2.github.io/papers/mixed-reflection-forests/mixed-reflection-forests-source.zip",
     "citation": "https://fresent2.github.io/papers/mixed-reflection-forests/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2027,7 +2027,7 @@
       "Young 图",
       "Young diagrams"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-reflection-forests#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-reflection-forests#checks",
     "related": [
       "https://fresent2.github.io/papers/mixed-reflection-forests/",
       "https://fresent2.github.io/papers/young-reflection-partners/",
@@ -2041,7 +2041,7 @@
     "keywords": "Reflection equations, evaluation modules, Pieri rule, Yangians",
     "url": "https://fresent2.github.io/papers/column-rectangle-jumps/",
     "pdf": "https://fresent2.github.io/papers/column-rectangle-jumps/column-rectangle-jumps.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/column-rectangle-jumps",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/column-rectangle-jumps",
     "sourceZip": "https://fresent2.github.io/papers/column-rectangle-jumps/column-rectangle-jumps-source.zip",
     "citation": "https://fresent2.github.io/papers/column-rectangle-jumps/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2058,7 +2058,7 @@
       "Young 图",
       "Young diagrams"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-reflection-forests#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-reflection-forests#checks",
     "related": [
       "https://fresent2.github.io/papers/mixed-reflection-forests/",
       "https://fresent2.github.io/papers/exact-mixed-ranks/",
@@ -2072,7 +2072,7 @@
     "keywords": "Reflection equations, Yangian intertwiners, Smith form, skew Howe duality",
     "url": "https://fresent2.github.io/papers/mixed-partner-ranks/",
     "pdf": "https://fresent2.github.io/papers/mixed-partner-ranks/mixed-partner-ranks.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-partner-ranks",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-partner-ranks",
     "sourceZip": "https://fresent2.github.io/papers/mixed-partner-ranks/mixed-partner-ranks-source.zip",
     "citation": "https://fresent2.github.io/papers/mixed-partner-ranks/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2089,7 +2089,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks",
     "related": [
       "https://fresent2.github.io/papers/constant-exterior-reflections/",
       "https://fresent2.github.io/papers/quantum-normal-cones/",
@@ -2103,7 +2103,7 @@
     "keywords": "Reflection equations, exterior powers, nilpotent orbits, primary decomposition",
     "url": "https://fresent2.github.io/papers/exterior-star-orbits/",
     "pdf": "https://fresent2.github.io/papers/exterior-star-orbits/exterior-star-orbits.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/exterior-star-orbits",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/exterior-star-orbits",
     "sourceZip": "https://fresent2.github.io/papers/exterior-star-orbits/exterior-star-orbits-source.zip",
     "citation": "https://fresent2.github.io/papers/exterior-star-orbits/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2120,7 +2120,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks",
     "related": [
       "https://fresent2.github.io/papers/singular-reflection-quotients/",
       "https://fresent2.github.io/papers/stable-pbw-range/",
@@ -2134,7 +2134,7 @@
     "keywords": "Reflection algebras, Yangians, PBW theorem, arc spaces",
     "url": "https://fresent2.github.io/papers/singular-pbw-comparison/",
     "pdf": "https://fresent2.github.io/papers/singular-pbw-comparison/singular-pbw-comparison.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison",
     "sourceZip": "https://fresent2.github.io/papers/singular-pbw-comparison/singular-pbw-comparison-source.zip",
     "citation": "https://fresent2.github.io/papers/singular-pbw-comparison/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2151,7 +2151,7 @@
       "PBW 过滤",
       "PBW filtration"
     ],
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks",
     "related": [
       "https://fresent2.github.io/papers/exterior-star-orbits/",
       "https://fresent2.github.io/papers/star-annihilators/",
@@ -2165,7 +2165,7 @@
     "keywords": "Reflection equations, normal cones, PBW filtration, nilpotent schemes",
     "url": "https://fresent2.github.io/papers/quantum-normal-cones/",
     "pdf": "https://fresent2.github.io/papers/quantum-normal-cones/quantum-normal-cones.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/quantum-normal-cones",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/quantum-normal-cones",
     "sourceZip": "https://fresent2.github.io/papers/quantum-normal-cones/quantum-normal-cones-source.zip",
     "citation": "https://fresent2.github.io/papers/quantum-normal-cones/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2183,7 +2183,7 @@
       "PBW filtration"
     ],
     "context": "The paper on trace insertions extends the total mode range from m+3 to m+12. The bounds here also cover unbounded components.",
-    "checks": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks",
+    "checks": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks",
     "related": [
       "https://fresent2.github.io/papers/singular-pbw-comparison/",
       "https://fresent2.github.io/papers/trace-pbw-filtration/"
@@ -2196,7 +2196,7 @@
     "keywords": "Reflection algebras, current algebras, Weyl modules, nilpotents",
     "url": "https://fresent2.github.io/papers/stable-pbw-range/",
     "pdf": "https://fresent2.github.io/papers/stable-pbw-range/stable-pbw-range.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/stable-pbw-range",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/stable-pbw-range",
     "sourceZip": "https://fresent2.github.io/papers/stable-pbw-range/stable-pbw-range-source.zip",
     "citation": "https://fresent2.github.io/papers/stable-pbw-range/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2221,7 +2221,7 @@
     "keywords": "Wilson lines, Chern–Simons theory, contact terms, defect frames",
     "url": "https://fresent2.github.io/papers/wilson-frame-contact/",
     "pdf": "https://fresent2.github.io/papers/wilson-frame-contact/wilson-frame-contact.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wilson-frame-contact",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wilson-frame-contact",
     "sourceZip": "https://fresent2.github.io/papers/wilson-frame-contact/wilson-frame-contact-source.zip",
     "citation": "https://fresent2.github.io/papers/wilson-frame-contact/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2246,7 +2246,7 @@
     "keywords": "doubled Chern–Simons theory, defect observables, quantum Hamiltonian reduction, affine Gaudin models, Wilson operators, covariant fusion",
     "url": "https://fresent2.github.io/papers/spectral-defect-reduction/",
     "pdf": "https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/spectral-defect-reduction",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/spectral-defect-reduction",
     "sourceZip": "https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction-source.zip",
     "citation": "https://fresent2.github.io/papers/spectral-defect-reduction/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2271,7 +2271,7 @@
     "keywords": "Four-dimensional Chern–Simons theory, Wilson operators, Hamiltonian reduction, affine Gaudin models, coset conformal field theory",
     "url": "https://fresent2.github.io/papers/mixed-wilson-exchange/",
     "pdf": "https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-wilson-exchange",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-wilson-exchange",
     "sourceZip": "https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange-source.zip",
     "citation": "https://fresent2.github.io/papers/mixed-wilson-exchange/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2296,7 +2296,7 @@
     "keywords": "affine Gaudin models, quantum integrability, vertex algebras, neutral obstructions, local cohomology, Calogero–Moser operators",
     "url": "https://fresent2.github.io/papers/fourth-quantum-corrections/",
     "pdf": "https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fourth-quantum-corrections",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/fourth-quantum-corrections",
     "sourceZip": "https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections-source.zip",
     "citation": "https://fresent2.github.io/papers/fourth-quantum-corrections/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2321,7 +2321,7 @@
     "keywords": "Diagonal cosets, quantum integrals, neutral lifting, vertex algebras",
     "url": "https://fresent2.github.io/papers/weight-sixteen/",
     "pdf": "https://fresent2.github.io/papers/weight-sixteen/weight-sixteen.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/weight-sixteen",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/weight-sixteen",
     "sourceZip": "https://fresent2.github.io/papers/weight-sixteen/weight-sixteen-source.zip",
     "citation": "https://fresent2.github.io/papers/weight-sixteen/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2346,7 +2346,7 @@
     "keywords": "中性提升复形，量子积分，对角陪集",
     "url": "https://fresent2.github.io/papers/neutral-lifting-proofs/",
     "pdf": "https://fresent2.github.io/papers/neutral-lifting-proofs/neutral-lifting-proofs.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/neutral-lifting-proofs",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/neutral-lifting-proofs",
     "sourceZip": "https://fresent2.github.io/papers/neutral-lifting-proofs/neutral-lifting-proofs-source.zip",
     "citation": "https://fresent2.github.io/papers/neutral-lifting-proofs/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2371,7 +2371,7 @@
     "keywords": "Nahm boundaries, periodic sources, holonomy, trace obstructions",
     "url": "https://fresent2.github.io/papers/periodic-nahm-sources/",
     "pdf": "https://fresent2.github.io/papers/periodic-nahm-sources/periodic-nahm-sources.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/periodic-nahm-sources",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/periodic-nahm-sources",
     "sourceZip": "https://fresent2.github.io/papers/periodic-nahm-sources/periodic-nahm-sources-source.zip",
     "citation": "https://fresent2.github.io/papers/periodic-nahm-sources/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2396,7 +2396,7 @@
     "keywords": "Chern-Simons Theories, Gauge Symmetry, Integrable Field Theories",
     "url": "https://fresent2.github.io/papers/three-current-residue/",
     "pdf": "https://fresent2.github.io/papers/three-current-residue/three-current-residue.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/three-current-residue",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/three-current-residue",
     "sourceZip": "https://fresent2.github.io/papers/three-current-residue/three-current-residue-source.zip",
     "citation": "https://fresent2.github.io/papers/three-current-residue/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2421,7 +2421,7 @@
     "keywords": "Frobenius algebras, critical centers, W-algebras, nodal fibers",
     "url": "https://fresent2.github.io/papers/critical-centers/",
     "pdf": "https://fresent2.github.io/papers/critical-centers/critical-centers.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/critical-centers",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/critical-centers",
     "sourceZip": "https://fresent2.github.io/papers/critical-centers/critical-centers-source.zip",
     "citation": "https://fresent2.github.io/papers/critical-centers/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2446,7 +2446,7 @@
     "keywords": "four-dimensional Chern–Simons theory, Ward identities, BV–BFV quantization, holonomy, quantum groups, Gaussian representations",
     "url": "https://fresent2.github.io/papers/ward-transfer-wick-holonomy/",
     "pdf": "https://fresent2.github.io/papers/ward-transfer-wick-holonomy/ward-transfer-wick-holonomy.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/ward-transfer-wick-holonomy",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/ward-transfer-wick-holonomy",
     "sourceZip": "https://fresent2.github.io/papers/ward-transfer-wick-holonomy/ward-transfer-wick-holonomy-source.zip",
     "citation": "https://fresent2.github.io/papers/ward-transfer-wick-holonomy/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2471,7 +2471,7 @@
     "keywords": "four-dimensional Chern–Simons theory, Hamiltonian reduction, affine holonomy, chiral differential operators, BRST cohomology, symplectic groupoids",
     "url": "https://fresent2.github.io/papers/relative-holonomy-centers/",
     "pdf": "https://fresent2.github.io/papers/relative-holonomy-centers/relative-holonomy-centers.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/relative-holonomy-centers",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/relative-holonomy-centers",
     "sourceZip": "https://fresent2.github.io/papers/relative-holonomy-centers/relative-holonomy-centers-source.zip",
     "citation": "https://fresent2.github.io/papers/relative-holonomy-centers/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2496,7 +2496,7 @@
     "keywords": "Chern–Simons theories, Hamiltonian reduction, boundary quantum field theory, anomalies, BV–BFV, chiral differential operators",
     "url": "https://fresent2.github.io/papers/interacting-boundary-reduction/",
     "pdf": "https://fresent2.github.io/papers/interacting-boundary-reduction/interacting-boundary-reduction.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/interacting-boundary-reduction",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/interacting-boundary-reduction",
     "sourceZip": "https://fresent2.github.io/papers/interacting-boundary-reduction/interacting-boundary-reduction-source.zip",
     "citation": "https://fresent2.github.io/papers/interacting-boundary-reduction/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2521,7 +2521,7 @@
     "keywords": "affine Gaudin models, quantum integrability, vertex algebras, neutral lifting, quantum obstructions, diagonal cosets",
     "url": "https://fresent2.github.io/papers/neutral-quantum-lifts/",
     "pdf": "https://fresent2.github.io/papers/neutral-quantum-lifts/neutral-quantum-lifts.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/neutral-quantum-lifts",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/neutral-quantum-lifts",
     "sourceZip": "https://fresent2.github.io/papers/neutral-quantum-lifts/neutral-quantum-lifts-source.zip",
     "citation": "https://fresent2.github.io/papers/neutral-quantum-lifts/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2546,7 +2546,7 @@
     "keywords": "对角陪集，量子守恒荷，共振纤维，谱周期",
     "url": "https://fresent2.github.io/papers/weight-fourteen/",
     "pdf": "https://fresent2.github.io/papers/weight-fourteen/weight-fourteen.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/weight-fourteen",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/weight-fourteen",
     "sourceZip": "https://fresent2.github.io/papers/weight-fourteen/weight-fourteen-source.zip",
     "citation": "https://fresent2.github.io/papers/weight-fourteen/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2571,7 +2571,7 @@
     "keywords": "Nahm 边界，单值拼合，量子零模，谱电流",
     "url": "https://fresent2.github.io/papers/nahm-monodromy/",
     "pdf": "https://fresent2.github.io/papers/nahm-monodromy/nahm-monodromy.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nahm-monodromy",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nahm-monodromy",
     "sourceZip": "https://fresent2.github.io/papers/nahm-monodromy/nahm-monodromy-source.zip",
     "citation": "https://fresent2.github.io/papers/nahm-monodromy/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2596,7 +2596,7 @@
     "keywords": "Nahm boundaries, monodromy, elliptic curves, Chern–Simons theory",
     "url": "https://fresent2.github.io/papers/global-nahm-geometry/",
     "pdf": "https://fresent2.github.io/papers/global-nahm-geometry/global-nahm-geometry.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/global-nahm-geometry",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/global-nahm-geometry",
     "sourceZip": "https://fresent2.github.io/papers/global-nahm-geometry/global-nahm-geometry-source.zip",
     "citation": "https://fresent2.github.io/papers/global-nahm-geometry/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2621,7 +2621,7 @@
     "keywords": "Drinfel’d–Sokolov reduction, Frobenius algebras, locality",
     "url": "https://fresent2.github.io/papers/finite-frobenius-ds/",
     "pdf": "https://fresent2.github.io/papers/finite-frobenius-ds/finite-frobenius-ds.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-frobenius-ds",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-frobenius-ds",
     "sourceZip": "https://fresent2.github.io/papers/finite-frobenius-ds/finite-frobenius-ds-source.zip",
     "citation": "https://fresent2.github.io/papers/finite-frobenius-ds/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2646,7 +2646,7 @@
     "keywords": "four-dimensional Chern–Simons theory, affine Gaudin models, Harish–Chandra correspondence, BRST cohomology, classical W-algebras, chiral differential operators",
     "url": "https://fresent2.github.io/papers/doubly-affine-obstructions/",
     "pdf": "https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/doubly-affine-obstructions",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/doubly-affine-obstructions",
     "sourceZip": "https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions-source.zip",
     "citation": "https://fresent2.github.io/papers/doubly-affine-obstructions/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2671,7 +2671,7 @@
     "keywords": "four-dimensional Chern–Simons theory, affine Gaudin models, Hamiltonian reduction, holonomy, integrable systems, Poisson vertex algebras",
     "url": "https://fresent2.github.io/papers/affine-holonomy-gaudin/",
     "pdf": "https://fresent2.github.io/papers/affine-holonomy-gaudin/affine-holonomy-gaudin.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/affine-holonomy-gaudin",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/affine-holonomy-gaudin",
     "sourceZip": "https://fresent2.github.io/papers/affine-holonomy-gaudin/affine-holonomy-gaudin-source.zip",
     "citation": "https://fresent2.github.io/papers/affine-holonomy-gaudin/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2696,7 +2696,7 @@
     "keywords": "Integrable Field Theories, Chern–Simons Theories, Conformal and W Symmetry, Topological Field Theories",
     "url": "https://fresent2.github.io/papers/radial-weyl-descent/",
     "pdf": "https://fresent2.github.io/papers/radial-weyl-descent/radial-weyl-descent.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/radial-weyl-descent",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/radial-weyl-descent",
     "sourceZip": "https://fresent2.github.io/papers/radial-weyl-descent/radial-weyl-descent-source.zip",
     "citation": "https://fresent2.github.io/papers/radial-weyl-descent/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2721,7 +2721,7 @@
     "keywords": "Chern–Simons theory, quantum groups, gauge anomalies, BV–BFV quantization, Hamiltonian reduction, affine Gaudin models",
     "url": "https://fresent2.github.io/papers/gaussian-anomaly-indices/",
     "pdf": "https://fresent2.github.io/papers/gaussian-anomaly-indices/gaussian-anomaly-indices.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/gaussian-anomaly-indices",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/gaussian-anomaly-indices",
     "sourceZip": "https://fresent2.github.io/papers/gaussian-anomaly-indices/gaussian-anomaly-indices-source.zip",
     "citation": "https://fresent2.github.io/papers/gaussian-anomaly-indices/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2746,7 +2746,7 @@
     "keywords": "four-dimensional Chern–Simons theory, quantum reduction, chiral anomaly, affine Gaudin models, local integrals of motion, coset vertex algebras",
     "url": "https://fresent2.github.io/papers/chiral-reduction-sextic/",
     "pdf": "https://fresent2.github.io/papers/chiral-reduction-sextic/chiral-reduction-sextic.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/chiral-reduction-sextic",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/chiral-reduction-sextic",
     "sourceZip": "https://fresent2.github.io/papers/chiral-reduction-sextic/chiral-reduction-sextic-source.zip",
     "citation": "https://fresent2.github.io/papers/chiral-reduction-sextic/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2771,7 +2771,7 @@
     "keywords": "quantum affine Gaudin models, local integrals of motion, vertex algebras, twisted periods, resonance, quantum Hamiltonians",
     "url": "https://fresent2.github.io/papers/sextic-gaudin-periods/",
     "pdf": "https://fresent2.github.io/papers/sextic-gaudin-periods/sextic-gaudin-periods.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/sextic-gaudin-periods",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/sextic-gaudin-periods",
     "sourceZip": "https://fresent2.github.io/papers/sextic-gaudin-periods/sextic-gaudin-periods-source.zip",
     "citation": "https://fresent2.github.io/papers/sextic-gaudin-periods/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2796,7 +2796,7 @@
     "keywords": "quantum affine Gaudin models, diagonal cosets, local integrals, screening cohomology, vertex algebras, quantum obstructions",
     "url": "https://fresent2.github.io/papers/quartic-centralizers/",
     "pdf": "https://fresent2.github.io/papers/quartic-centralizers/quartic-centralizers.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/quartic-centralizers",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/quartic-centralizers",
     "sourceZip": "https://fresent2.github.io/papers/quartic-centralizers/quartic-centralizers-source.zip",
     "citation": "https://fresent2.github.io/papers/quartic-centralizers/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2821,7 +2821,7 @@
     "keywords": "Four-dimensional Chern–Simons theory, Nahm boundaries, opers, spectral charges",
     "url": "https://fresent2.github.io/papers/boundary-translations/",
     "pdf": "https://fresent2.github.io/papers/boundary-translations/boundary-translations.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/boundary-translations",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/boundary-translations",
     "sourceZip": "https://fresent2.github.io/papers/boundary-translations/boundary-translations-source.zip",
     "citation": "https://fresent2.github.io/papers/boundary-translations/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2846,7 +2846,7 @@
     "keywords": "Chern–Simons theories, W-algebras, Integrable hierarchies, Quantum symmetries",
     "url": "https://fresent2.github.io/papers/locality-and-global-symmetries/",
     "pdf": "https://fresent2.github.io/papers/locality-and-global-symmetries/locality-and-global-symmetries.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/locality-and-global-symmetries",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/locality-and-global-symmetries",
     "sourceZip": "https://fresent2.github.io/papers/locality-and-global-symmetries/locality-and-global-symmetries-source.zip",
     "citation": "https://fresent2.github.io/papers/locality-and-global-symmetries/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2871,7 +2871,7 @@
     "keywords": "Chern–Simons Theories, Integrable Field Theories, Topological Field Theories",
     "url": "https://fresent2.github.io/papers/nonlocal-spectral-charges/",
     "pdf": "https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nonlocal-spectral-charges",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nonlocal-spectral-charges",
     "sourceZip": "https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges-source.zip",
     "citation": "https://fresent2.github.io/papers/nonlocal-spectral-charges/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2896,7 +2896,7 @@
     "keywords": "Opers, heat kernels, ultraviolet limits, vertex algebras",
     "url": "https://fresent2.github.io/papers/oper-heat-fields/",
     "pdf": "https://fresent2.github.io/papers/oper-heat-fields/oper-heat-fields.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/oper-heat-fields",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/oper-heat-fields",
     "sourceZip": "https://fresent2.github.io/papers/oper-heat-fields/oper-heat-fields-source.zip",
     "citation": "https://fresent2.github.io/papers/oper-heat-fields/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2921,7 +2921,7 @@
     "keywords": "doubled Chern–Simons theory, quantum Hamiltonian reduction, BRST cohomology, diagonal cosets, affine Gaudin models, local integrals of motion",
     "url": "https://fresent2.github.io/papers/doubled-coset-integrals/",
     "pdf": "https://fresent2.github.io/papers/doubled-coset-integrals/doubled-coset-integrals.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/doubled-coset-integrals",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/doubled-coset-integrals",
     "sourceZip": "https://fresent2.github.io/papers/doubled-coset-integrals/doubled-coset-integrals-source.zip",
     "citation": "https://fresent2.github.io/papers/doubled-coset-integrals/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2946,7 +2946,7 @@
     "keywords": "Heisenberg vertex algebras, invariant theory, strong generators",
     "url": "https://fresent2.github.io/papers/heisenberg-relations/",
     "pdf": "https://fresent2.github.io/papers/heisenberg-relations/heisenberg-relations.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/heisenberg-relations",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/heisenberg-relations",
     "sourceZip": "https://fresent2.github.io/papers/heisenberg-relations/heisenberg-relations-source.zip",
     "citation": "https://fresent2.github.io/papers/heisenberg-relations/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2971,7 +2971,7 @@
     "keywords": "Integrable Field Theories, Conformal Field Theory, BRST Quantization, Vertex Operator Algebras",
     "url": "https://fresent2.github.io/papers/physical-coset-charges/",
     "pdf": "https://fresent2.github.io/papers/physical-coset-charges/physical-coset-charges.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/physical-coset-charges",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/physical-coset-charges",
     "sourceZip": "https://fresent2.github.io/papers/physical-coset-charges/physical-coset-charges-source.zip",
     "citation": "https://fresent2.github.io/papers/physical-coset-charges/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -2996,7 +2996,7 @@
     "keywords": "conformal field theory, BRST cohomology, gauged WZW models, vertex operator algebras, quantum integrability",
     "url": "https://fresent2.github.io/papers/coset-modules/",
     "pdf": "https://fresent2.github.io/papers/coset-modules/coset-modules.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/coset-modules",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/coset-modules",
     "sourceZip": "https://fresent2.github.io/papers/coset-modules/coset-modules-source.zip",
     "citation": "https://fresent2.github.io/papers/coset-modules/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -3021,7 +3021,7 @@
     "keywords": "doubled Chern–Simons theory, quantum Hamiltonian reduction, affine Gaudin models, composite currents, BRST cohomology, BV–BFV",
     "url": "https://fresent2.github.io/papers/higher-charge-descent/",
     "pdf": "https://fresent2.github.io/papers/higher-charge-descent/higher-charge-descent.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-charge-descent",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/higher-charge-descent",
     "sourceZip": "https://fresent2.github.io/papers/higher-charge-descent/higher-charge-descent-source.zip",
     "citation": "https://fresent2.github.io/papers/higher-charge-descent/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -3046,7 +3046,7 @@
     "keywords": "Chern–Simons theory, BRST reduction, composite currents, quantum integrals",
     "url": "https://fresent2.github.io/papers/descent-calculations/",
     "pdf": "https://fresent2.github.io/papers/descent-calculations/descent-calculations.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/descent-calculations",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/descent-calculations",
     "sourceZip": "https://fresent2.github.io/papers/descent-calculations/descent-calculations-source.zip",
     "citation": "https://fresent2.github.io/papers/descent-calculations/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -3071,7 +3071,7 @@
     "keywords": "doubled Chern–Simons theory, affine Gaudin models, coset conformal field theory, BRST, quantum local charges",
     "url": "https://fresent2.github.io/papers/quantum-charge-lifts/",
     "pdf": "https://fresent2.github.io/papers/quantum-charge-lifts/quantum-charge-lifts.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/quantum-charge-lifts",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/quantum-charge-lifts",
     "sourceZip": "https://fresent2.github.io/papers/quantum-charge-lifts/quantum-charge-lifts-source.zip",
     "citation": "https://fresent2.github.io/papers/quantum-charge-lifts/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."
@@ -3096,7 +3096,7 @@
     "keywords": "affine Gaudin models, quantum local charges, coset conformal field theory, BRST reduction, doubled Chern–Simons theory",
     "url": "https://fresent2.github.io/papers/quartic-pole-compatibility/",
     "pdf": "https://fresent2.github.io/papers/quartic-pole-compatibility/quartic-pole-compatibility.pdf",
-    "source": "https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/quartic-pole-compatibility",
+    "source": "https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/quartic-pole-compatibility",
     "sourceZip": "https://fresent2.github.io/papers/quartic-pole-compatibility/quartic-pole-compatibility-source.zip",
     "citation": "https://fresent2.github.io/papers/quartic-pole-compatibility/citation.bib",
     "disclosure": "These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives."

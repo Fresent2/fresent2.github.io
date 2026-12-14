@@ -8,6 +8,6 @@ What cancels the energy denominators in the perturbative spectrum of the first H
 
 The companion on fermionic normal forms gives an independent bounded-rank reduction. The general arithmetic nonvanishing question is open.
 
-[PDF](https://fresent2.github.io/papers/shifted-quantum-kdv/shifted-quantum-kdv.pdf) · [TeX zip](https://fresent2.github.io/papers/shifted-quantum-kdv/shifted-quantum-kdv-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/shifted-quantum-kdv) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/shifted-quantum-kdv#checks) · [BibTeX](https://fresent2.github.io/papers/shifted-quantum-kdv/citation.bib)
+[PDF](https://fresent2.github.io/papers/shifted-quantum-kdv/shifted-quantum-kdv.pdf) · [TeX zip](https://fresent2.github.io/papers/shifted-quantum-kdv/shifted-quantum-kdv-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/shifted-quantum-kdv) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/shifted-quantum-kdv#checks) · [BibTeX](https://fresent2.github.io/papers/shifted-quantum-kdv/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

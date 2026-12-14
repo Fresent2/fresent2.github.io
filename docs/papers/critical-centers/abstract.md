@@ -6,6 +6,6 @@ We determine the entire critical centers of two principal Frobenius reductions f
 
 求出两个具体有限约化的完整临界中心。例外的节点纤维出现需要无穷多个微分生成元的中心，从而可以检验取中心与基变换的次序。
 
-[PDF](https://fresent2.github.io/papers/critical-centers/critical-centers.pdf) · [TeX zip](https://fresent2.github.io/papers/critical-centers/critical-centers-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/critical-centers) · [BibTeX](https://fresent2.github.io/papers/critical-centers/citation.bib)
+[PDF](https://fresent2.github.io/papers/critical-centers/critical-centers.pdf) · [TeX zip](https://fresent2.github.io/papers/critical-centers/critical-centers-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/critical-centers) · [BibTeX](https://fresent2.github.io/papers/critical-centers/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

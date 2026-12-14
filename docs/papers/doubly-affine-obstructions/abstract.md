@@ -6,6 +6,6 @@ We study the local and quantum-deformation versions of the proposed doubly-affin
 
 用真空增广、临界层级退化和 BRST 挠性，刻画双仿射 Harish–Chandra 对应在指定模型中的障碍。
 
-[PDF](https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions.pdf) · [TeX zip](https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/doubly-affine-obstructions) · [BibTeX](https://fresent2.github.io/papers/doubly-affine-obstructions/citation.bib)
+[PDF](https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions.pdf) · [TeX zip](https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/doubly-affine-obstructions) · [BibTeX](https://fresent2.github.io/papers/doubly-affine-obstructions/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

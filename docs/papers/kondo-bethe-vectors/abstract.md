@@ -8,6 +8,6 @@ The first nonlocal Kondo charge has a conjectured eigenvalue given by the signed
 
 The large-weight study gives a second derivation of the one-site commutation identity. Here the action on Bethe vectors is proved for any number of sites.
 
-[PDF](https://fresent2.github.io/papers/kondo-bethe-vectors/kondo-bethe-vectors.pdf) · [TeX zip](https://fresent2.github.io/papers/kondo-bethe-vectors/kondo-bethe-vectors-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/kondo-bethe-vectors) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/kondo-bethe-vectors#checks) · [BibTeX](https://fresent2.github.io/papers/kondo-bethe-vectors/citation.bib)
+[PDF](https://fresent2.github.io/papers/kondo-bethe-vectors/kondo-bethe-vectors.pdf) · [TeX zip](https://fresent2.github.io/papers/kondo-bethe-vectors/kondo-bethe-vectors-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/kondo-bethe-vectors) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/kondo-bethe-vectors#checks) · [BibTeX](https://fresent2.github.io/papers/kondo-bethe-vectors/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

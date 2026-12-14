@@ -6,6 +6,6 @@ Which ranks occur among all solutions at a fixed spectral parameter? We give a f
 
 固定谱参数和平方零向量边界后，对任意多项式 Young 图，用最均衡分拆和带符号的有限计数判定全部可达秩。
 
-[PDF](https://fresent2.github.io/papers/exact-mixed-ranks/exact-mixed-ranks.pdf) · [TeX zip](https://fresent2.github.io/papers/exact-mixed-ranks/exact-mixed-ranks-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/exact-mixed-ranks) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/exact-mixed-ranks#checks) · [BibTeX](https://fresent2.github.io/papers/exact-mixed-ranks/citation.bib)
+[PDF](https://fresent2.github.io/papers/exact-mixed-ranks/exact-mixed-ranks.pdf) · [TeX zip](https://fresent2.github.io/papers/exact-mixed-ranks/exact-mixed-ranks-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/exact-mixed-ranks) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/exact-mixed-ranks#checks) · [BibTeX](https://fresent2.github.io/papers/exact-mixed-ranks/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -6,6 +6,6 @@ Can every relative extension of finite-dimensional Yangian modules be represente
 
 证明复数域上 A 型 Yangian 有限维模之间的相对扩张可在所有次数用有限维中项表示，并建立谱支撑分离时的张量分解。
 
-[PDF](https://fresent2.github.io/papers/finite-yangian-extensions/finite-yangian-extensions.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-yangian-extensions/finite-yangian-extensions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/finite-yangian-extensions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/finite-yangian-extensions/citation.bib)
+[PDF](https://fresent2.github.io/papers/finite-yangian-extensions/finite-yangian-extensions.pdf) · [TeX zip](https://fresent2.github.io/papers/finite-yangian-extensions/finite-yangian-extensions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/finite-yangian-extensions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/finite-yangian-extensions/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

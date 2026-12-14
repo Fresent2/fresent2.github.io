@@ -6,6 +6,6 @@ A quantum doubly-affine Harish–Chandra correspondence must preserve both the r
 
 计算非平直源背景上的 Ward 余项，并分析 Wick holonomy 的重整化与混合接触项。
 
-[PDF](https://fresent2.github.io/papers/ward-transfer-wick-holonomy/ward-transfer-wick-holonomy.pdf) · [TeX zip](https://fresent2.github.io/papers/ward-transfer-wick-holonomy/ward-transfer-wick-holonomy-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/ward-transfer-wick-holonomy) · [BibTeX](https://fresent2.github.io/papers/ward-transfer-wick-holonomy/citation.bib)
+[PDF](https://fresent2.github.io/papers/ward-transfer-wick-holonomy/ward-transfer-wick-holonomy.pdf) · [TeX zip](https://fresent2.github.io/papers/ward-transfer-wick-holonomy/ward-transfer-wick-holonomy-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/ward-transfer-wick-holonomy) · [BibTeX](https://fresent2.github.io/papers/ward-transfer-wick-holonomy/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

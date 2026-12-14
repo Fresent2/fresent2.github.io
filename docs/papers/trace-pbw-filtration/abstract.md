@@ -8,6 +8,6 @@ We study the unnormalized rational reflection equation at a square-zero matrix o
 
 This extends the total mode bound in Matrix series and a stable PBW range. General all-mode comparison in higher residual size remains open.
 
-[PDF](https://fresent2.github.io/papers/trace-pbw-filtration/trace-pbw-filtration.pdf) · [TeX zip](https://fresent2.github.io/papers/trace-pbw-filtration/trace-pbw-filtration-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/trace-pbw-filtration) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/trace-pbw-filtration/citation.bib)
+[PDF](https://fresent2.github.io/papers/trace-pbw-filtration/trace-pbw-filtration.pdf) · [TeX zip](https://fresent2.github.io/papers/trace-pbw-filtration/trace-pbw-filtration-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/trace-pbw-filtration) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/trace-pbw-filtration/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

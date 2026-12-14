@@ -6,6 +6,6 @@ We construct a quantum realization of the six physical local-charge families in 
 
 物理荷的扩展稿。展开分支模、算符乘积、强生成关系和局域积分的计算与证明。
 
-[PDF](https://fresent2.github.io/papers/coset-modules/coset-modules.pdf) · [TeX zip](https://fresent2.github.io/papers/coset-modules/coset-modules-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/coset-modules) · [BibTeX](https://fresent2.github.io/papers/coset-modules/citation.bib)
+[PDF](https://fresent2.github.io/papers/coset-modules/coset-modules.pdf) · [TeX zip](https://fresent2.github.io/papers/coset-modules/coset-modules-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/coset-modules) · [BibTeX](https://fresent2.github.io/papers/coset-modules/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

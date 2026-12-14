@@ -6,6 +6,6 @@ When does a scalar generalized free field give a bounded operation on arbitrary 
 
 对三个以上严格分离的球，以球面反演极限集的 Hausdorff 维数刻画广义自由标量拼接的有界阈值，并求临界增长率。
 
-[PDF](https://fresent2.github.io/papers/free-field-sewing/free-field-sewing.pdf) · [TeX zip](https://fresent2.github.io/papers/free-field-sewing/free-field-sewing-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/free-field-sewing) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/free-field-sewing/citation.bib)
+[PDF](https://fresent2.github.io/papers/free-field-sewing/free-field-sewing.pdf) · [TeX zip](https://fresent2.github.io/papers/free-field-sewing/free-field-sewing-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/free-field-sewing) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/one-scalar-completion#checks) · [BibTeX](https://fresent2.github.io/papers/free-field-sewing/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

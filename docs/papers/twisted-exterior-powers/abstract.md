@@ -6,6 +6,6 @@ Let $S(x)$ be a matrix series of size $m$ with $S(x)S(-x)=0$. We compute the spa
 
 在迹与行列式系数生成的代数上，求全部外幂系数张成的空间，并用对角级数和常数换基分离这些系数。
 
-[PDF](https://fresent2.github.io/papers/twisted-exterior-powers/twisted-exterior-powers.pdf) · [TeX zip](https://fresent2.github.io/papers/twisted-exterior-powers/twisted-exterior-powers-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/twisted-exterior-powers) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/twisted-exterior-powers/citation.bib)
+[PDF](https://fresent2.github.io/papers/twisted-exterior-powers/twisted-exterior-powers.pdf) · [TeX zip](https://fresent2.github.io/papers/twisted-exterior-powers/twisted-exterior-powers-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/twisted-exterior-powers) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/twisted-exterior-powers/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

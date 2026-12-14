@@ -6,6 +6,6 @@ We give a finite test for positive mixed four-point crossing of dimension-two sc
 
 对四维维数二标量的偶扭量数据，以实对称矩阵矩刻画共同局域实现，并区分任意真子空间可实现与全系统可实现。
 
-[PDF](https://fresent2.github.io/papers/mixed-scalar-realizations/mixed-scalar-realizations.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-scalar-realizations/mixed-scalar-realizations-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-scalar-realizations) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/mixed-scalar-realizations/citation.bib)
+[PDF](https://fresent2.github.io/papers/mixed-scalar-realizations/mixed-scalar-realizations.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-scalar-realizations/mixed-scalar-realizations-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-scalar-realizations) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/mixed-scalar-realizations/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

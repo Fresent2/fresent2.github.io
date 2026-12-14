@@ -6,6 +6,6 @@ At a finite pole of doubled four-dimensional Chern–Simons theory one can close
 
 计算 Wilson 线与极点标架的混合交换，检验对数联络对不同自旋通道的预测。
 
-[PDF](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-wilson-exchange) · [BibTeX](https://fresent2.github.io/papers/mixed-wilson-exchange/citation.bib)
+[PDF](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-wilson-exchange) · [BibTeX](https://fresent2.github.io/papers/mixed-wilson-exchange/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -6,6 +6,6 @@ How large must the four-point function become if all finite derivative tests are
 
 在每个有限阶可行却无完整解的偶扭量问题中，证明最小中心值的指数增长率下界为 41/20，并为若干三、四维例子给出上界。
 
-[PDF](https://fresent2.github.io/papers/even-twist-crossing-cost/even-twist-crossing-cost.pdf) · [TeX zip](https://fresent2.github.io/papers/even-twist-crossing-cost/even-twist-crossing-cost-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/even-twist-crossing-cost) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/even-twist-crossing-cost/citation.bib)
+[PDF](https://fresent2.github.io/papers/even-twist-crossing-cost/even-twist-crossing-cost.pdf) · [TeX zip](https://fresent2.github.io/papers/even-twist-crossing-cost/even-twist-crossing-cost-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/even-twist-crossing-cost) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/even-twist-crossing-cost/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

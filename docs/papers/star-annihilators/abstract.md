@@ -6,6 +6,6 @@ A quadratic function supported at the vertex of an exterior reflection slice det
 
 在剩余维数二、三时，利用星形横截面上的幂零类确定双边湮灭理想，并分辨两种法锥过滤下的基变换行为。
 
-[PDF](https://fresent2.github.io/papers/star-annihilators/star-annihilators.pdf) · [TeX zip](https://fresent2.github.io/papers/star-annihilators/star-annihilators-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/star-annihilators) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/star-annihilators/citation.bib)
+[PDF](https://fresent2.github.io/papers/star-annihilators/star-annihilators.pdf) · [TeX zip](https://fresent2.github.io/papers/star-annihilators/star-annihilators-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/star-annihilators) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/star-annihilators/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

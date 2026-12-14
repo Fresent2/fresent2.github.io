@@ -6,6 +6,6 @@ What scheme does the constant rational reflection equation on $\Lambda^2\mathbb{
 
 构造外平方反射概形在星形轨道附近的局部坐标。六维秩一横截面含有一个在所有复点上消失的非零平方零类。
 
-[PDF](https://fresent2.github.io/papers/exterior-star-orbits/exterior-star-orbits.pdf) · [TeX zip](https://fresent2.github.io/papers/exterior-star-orbits/exterior-star-orbits-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/exterior-star-orbits) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/exterior-star-orbits/citation.bib)
+[PDF](https://fresent2.github.io/papers/exterior-star-orbits/exterior-star-orbits.pdf) · [TeX zip](https://fresent2.github.io/papers/exterior-star-orbits/exterior-star-orbits-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/exterior-star-orbits) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/exterior-star-orbits/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

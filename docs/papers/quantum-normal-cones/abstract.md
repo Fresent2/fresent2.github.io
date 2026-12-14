@@ -6,6 +6,6 @@ What does a nilpotent function at a constant exterior reflection measure in a ve
 
 把秩一星形横截面的固定子概形与平方零矩阵联系起来。在剩余维数二时，嵌入的二次类可恢复整个量子商双模。
 
-[PDF](https://fresent2.github.io/papers/quantum-normal-cones/quantum-normal-cones.pdf) · [TeX zip](https://fresent2.github.io/papers/quantum-normal-cones/quantum-normal-cones-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/quantum-normal-cones) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/quantum-normal-cones/citation.bib)
+[PDF](https://fresent2.github.io/papers/quantum-normal-cones/quantum-normal-cones.pdf) · [TeX zip](https://fresent2.github.io/papers/quantum-normal-cones/quantum-normal-cones-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/quantum-normal-cones) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/quantum-normal-cones/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

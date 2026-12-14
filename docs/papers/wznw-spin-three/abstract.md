@@ -8,6 +8,6 @@ WZNW 自旋三积分能区分每个固定带电词下的全部中性分区。不
 
 The neutral response argument builds on the simple-branch calculation. Separation between different charged words beyond the stated bound remains open.
 
-[PDF](https://fresent2.github.io/papers/wznw-spin-three/wznw-spin-three.pdf) · [TeX zip](https://fresent2.github.io/papers/wznw-spin-three/wznw-spin-three-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wznw-spin-three) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wznw-spin-three#checks) · [BibTeX](https://fresent2.github.io/papers/wznw-spin-three/citation.bib)
+[PDF](https://fresent2.github.io/papers/wznw-spin-three/wznw-spin-three.pdf) · [TeX zip](https://fresent2.github.io/papers/wznw-spin-three/wznw-spin-three-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wznw-spin-three) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wznw-spin-three#checks) · [BibTeX](https://fresent2.github.io/papers/wznw-spin-three/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

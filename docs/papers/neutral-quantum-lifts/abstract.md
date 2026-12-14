@@ -6,6 +6,6 @@ We study the unresolved existence problem for higher local quantum integrals in 
 
 利用六次相容性限定四次反项，构造各偶权重的第二、第三次中性修正。
 
-[PDF](https://fresent2.github.io/papers/neutral-quantum-lifts/neutral-quantum-lifts.pdf) · [TeX zip](https://fresent2.github.io/papers/neutral-quantum-lifts/neutral-quantum-lifts-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/neutral-quantum-lifts) · [BibTeX](https://fresent2.github.io/papers/neutral-quantum-lifts/citation.bib)
+[PDF](https://fresent2.github.io/papers/neutral-quantum-lifts/neutral-quantum-lifts.pdf) · [TeX zip](https://fresent2.github.io/papers/neutral-quantum-lifts/neutral-quantum-lifts-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/neutral-quantum-lifts) · [BibTeX](https://fresent2.github.io/papers/neutral-quantum-lifts/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

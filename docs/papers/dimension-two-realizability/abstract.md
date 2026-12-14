@@ -6,6 +6,6 @@ We determine which three- and four-point data of a real scalar of dimension two 
 
 对四维维数二的单个实标量，求正偶扭量条件下三点和四点数据允许局域补全的精确区域，并给出自由场实现。
 
-[PDF](https://fresent2.github.io/papers/dimension-two-realizability/dimension-two-realizability.pdf) · [TeX zip](https://fresent2.github.io/papers/dimension-two-realizability/dimension-two-realizability-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/dimension-two-realizability) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/dimension-two-realizability/citation.bib)
+[PDF](https://fresent2.github.io/papers/dimension-two-realizability/dimension-two-realizability.pdf) · [TeX zip](https://fresent2.github.io/papers/dimension-two-realizability/dimension-two-realizability-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/dimension-two-realizability) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/dimension-two-realizability/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

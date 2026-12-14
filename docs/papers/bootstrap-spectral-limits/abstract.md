@@ -6,6 +6,6 @@ When every finite derivative test of scalar crossing is feasible but the full pr
 
 对三组四维偶扭量谱，证明有限解经中心值归一化后的极限集是一条线段，并给出到该线段距离的最优一致阶 1/N。
 
-[PDF](https://fresent2.github.io/papers/bootstrap-spectral-limits/bootstrap-spectral-limits.pdf) · [TeX zip](https://fresent2.github.io/papers/bootstrap-spectral-limits/bootstrap-spectral-limits-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/bootstrap-spectral-limits/citation.bib)
+[PDF](https://fresent2.github.io/papers/bootstrap-spectral-limits/bootstrap-spectral-limits.pdf) · [TeX zip](https://fresent2.github.io/papers/bootstrap-spectral-limits/bootstrap-spectral-limits-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/bootstrap-spectral-limits/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

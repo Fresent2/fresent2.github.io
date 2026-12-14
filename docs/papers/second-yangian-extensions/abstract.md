@@ -8,6 +8,6 @@ Do the simple constituents of a resonant tensor product suffice as intermediate 
 
 This continues the calculation of first extensions and path products in Extensions at Yangian resonances.
 
-[PDF](https://fresent2.github.io/papers/second-yangian-extensions/second-yangian-extensions.pdf) · [TeX zip](https://fresent2.github.io/papers/second-yangian-extensions/second-yangian-extensions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/second-yangian-extensions/citation.bib)
+[PDF](https://fresent2.github.io/papers/second-yangian-extensions/second-yangian-extensions.pdf) · [TeX zip](https://fresent2.github.io/papers/second-yangian-extensions/second-yangian-extensions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/second-yangian-extensions/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

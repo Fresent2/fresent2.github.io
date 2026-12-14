@@ -6,6 +6,6 @@ We compute interacting boundary observables of doubled four-dimensional Chern–
 
 在三极点模型中计算相互作用顶点、约束产生的一圈对数项，以及两种边界量子化的反常匹配条件。
 
-[PDF](https://fresent2.github.io/papers/interacting-boundary-reduction/interacting-boundary-reduction.pdf) · [TeX zip](https://fresent2.github.io/papers/interacting-boundary-reduction/interacting-boundary-reduction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/interacting-boundary-reduction) · [BibTeX](https://fresent2.github.io/papers/interacting-boundary-reduction/citation.bib)
+[PDF](https://fresent2.github.io/papers/interacting-boundary-reduction/interacting-boundary-reduction.pdf) · [TeX zip](https://fresent2.github.io/papers/interacting-boundary-reduction/interacting-boundary-reduction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/interacting-boundary-reduction) · [BibTeX](https://fresent2.github.io/papers/interacting-boundary-reduction/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

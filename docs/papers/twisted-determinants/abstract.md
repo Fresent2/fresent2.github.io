@@ -6,6 +6,6 @@ We compute the fibre at the zero matrix of a determinant constraint on a twisted
 
 证明扭曲矩阵乘积的行列式约束在零矩阵处给出素理想，用两个固定子概形追踪平坦性和非约化纤维。
 
-[PDF](https://fresent2.github.io/papers/twisted-determinants/twisted-determinants.pdf) · [TeX zip](https://fresent2.github.io/papers/twisted-determinants/twisted-determinants-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/twisted-determinants) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/twisted-determinants/citation.bib)
+[PDF](https://fresent2.github.io/papers/twisted-determinants/twisted-determinants.pdf) · [TeX zip](https://fresent2.github.io/papers/twisted-determinants/twisted-determinants-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/twisted-determinants) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/determinantal-jets#checks) · [BibTeX](https://fresent2.github.io/papers/twisted-determinants/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

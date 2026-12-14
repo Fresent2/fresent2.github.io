@@ -6,6 +6,6 @@ We construct positive solutions of finite mixed crossing equations for two scala
 
 对三维 Ising 自举使用的两标量参数，在五维参数盒内验证至十五阶的混合交叉方程，在中心点推进至二十一阶，并约束额外自旋二权重。
 
-[PDF](https://fresent2.github.io/papers/spin-two-exchange/spin-two-exchange.pdf) · [TeX zip](https://fresent2.github.io/papers/spin-two-exchange/spin-two-exchange-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/spin-two-exchange) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/spin-two-exchange/citation.bib)
+[PDF](https://fresent2.github.io/papers/spin-two-exchange/spin-two-exchange.pdf) · [TeX zip](https://fresent2.github.io/papers/spin-two-exchange/spin-two-exchange-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/spin-two-exchange) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/bootstrap-spectral-limits#checks) · [BibTeX](https://fresent2.github.io/papers/spin-two-exchange/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

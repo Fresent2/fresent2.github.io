@@ -6,6 +6,6 @@ Why can a second extension acquire a second independent path when the spectral p
 
 对称幂与逆变评价模的共振因子在 n=3 时组成方格。共同方格面给出二阶扩张的路径基，并解释额外的一维从何而来。
 
-[PDF](https://fresent2.github.io/papers/yangian-square-grid/yangian-square-grid.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-square-grid/yangian-square-grid-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/yangian-square-grid) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-square-grid/citation.bib)
+[PDF](https://fresent2.github.io/papers/yangian-square-grid/yangian-square-grid.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-square-grid/yangian-square-grid-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-square-grid) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/second-yangian-extensions#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-square-grid/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

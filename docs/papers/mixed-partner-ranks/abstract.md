@@ -6,6 +6,6 @@ We determine how the ranks of solutions to a mixed reflection equation change at
 
 证明混合反射解空间增维等价于出现超过同点可延拓最大秩的解。固定低次部分后，可达秩构成等差数列。
 
-[PDF](https://fresent2.github.io/papers/mixed-partner-ranks/mixed-partner-ranks.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-partner-ranks/mixed-partner-ranks-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-partner-ranks) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/mixed-reflection-forests#checks) · [BibTeX](https://fresent2.github.io/papers/mixed-partner-ranks/citation.bib)
+[PDF](https://fresent2.github.io/papers/mixed-partner-ranks/mixed-partner-ranks.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-partner-ranks/mixed-partner-ranks-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-partner-ranks) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-reflection-forests#checks) · [BibTeX](https://fresent2.github.io/papers/mixed-partner-ranks/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

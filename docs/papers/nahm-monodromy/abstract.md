@@ -8,6 +8,6 @@ Wentao Zeng · 2026-11-25 · Preprint
 
 Endpoint monodromies constrain the zero mode through the ground-state energy of a periodic Hill operator.
 
-[PDF](https://fresent2.github.io/papers/nahm-monodromy/nahm-monodromy.pdf) · [TeX zip](https://fresent2.github.io/papers/nahm-monodromy/nahm-monodromy-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/nahm-monodromy) · [BibTeX](https://fresent2.github.io/papers/nahm-monodromy/citation.bib)
+[PDF](https://fresent2.github.io/papers/nahm-monodromy/nahm-monodromy.pdf) · [TeX zip](https://fresent2.github.io/papers/nahm-monodromy/nahm-monodromy-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nahm-monodromy) · [BibTeX](https://fresent2.github.io/papers/nahm-monodromy/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

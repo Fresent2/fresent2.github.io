@@ -8,6 +8,6 @@ Let $S(x)$ be an $m$ by $m$ matrix series with variable constant term and impose
 
 The paper on trace insertions extends the total mode range from m+3 to m+12. The bounds here also cover unbounded components.
 
-[PDF](https://fresent2.github.io/papers/stable-pbw-range/stable-pbw-range.pdf) · [TeX zip](https://fresent2.github.io/papers/stable-pbw-range/stable-pbw-range-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/stable-pbw-range) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/stable-pbw-range/citation.bib)
+[PDF](https://fresent2.github.io/papers/stable-pbw-range/stable-pbw-range.pdf) · [TeX zip](https://fresent2.github.io/papers/stable-pbw-range/stable-pbw-range-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/stable-pbw-range) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/singular-pbw-comparison#checks) · [BibTeX](https://fresent2.github.io/papers/stable-pbw-range/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

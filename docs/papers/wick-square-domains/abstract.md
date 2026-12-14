@@ -6,6 +6,6 @@ We determine the deficiency indices of a real spacetime smear of the Wick square
 
 用时间轮廓零点的阶数和符号计算 Wick 平方的亏指数，分别确定所有实光滑紧支撑涂抹下本质自伴与真空矩确定的阈值。
 
-[PDF](https://fresent2.github.io/papers/wick-square-domains/wick-square-domains.pdf) · [TeX zip](https://fresent2.github.io/papers/wick-square-domains/wick-square-domains-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/wick-square-domains) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/wick-square-domains/citation.bib)
+[PDF](https://fresent2.github.io/papers/wick-square-domains/wick-square-domains.pdf) · [TeX zip](https://fresent2.github.io/papers/wick-square-domains/wick-square-domains-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/wick-square-domains) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/unitary-vertex-reconstruction#checks) · [BibTeX](https://fresent2.github.io/papers/wick-square-domains/citation.bib)
 
 These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.
