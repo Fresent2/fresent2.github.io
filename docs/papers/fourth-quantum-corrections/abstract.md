@@ -1,0 +1,11 @@
+# Fourth Quantum Corrections and Polynomial Descent in Affine Gaudin Models
+
+Wentao Zeng · 2026-11-26 · Preprint
+
+We study the remaining neutral existence problem for quantum local integrals in the generic two-factor affine $\mathfrak{sl}_2$ Gaudin coset. We construct the fourth current-length correction at every even density weight, retaining the genuine triple Wick contraction. The same differential operators quantize the full rank-three homogeneous EPD system through this order. We prove all-jet polynomial descent across the generic characteristic-corner divisor and, independently, across the radial quadratic divisor. These results remove specified locality obstructions from a formal lift if such a localized lift exists. Angular local functionals inject into the first cohomology of the entire radial Hamiltonian family; their exact character gives infinitely many possible obstruction directions. Nevertheless the actual sixth radial Wick residual avoids its complete one-dimensional obstruction space, and an explicit uniform lift verifies this cancellation independently. At the eighth radial correction, all four angular components also cancel; a complete detector theorem and polynomial descent establish existence at every weight without assuming cohomology vanishing. A scalar counterfamily defeats every fixed finite set of classical detectors. Finally, the EPD symbols lie in an exceptional quasi-invariant algebra already quantized by the Berest–Chalykh theorem, giving an independent commuting differential-operator family with a precise missing chiral interface. These results do not prove full generic all-spin quantum existence or an arbitrary-site spectral hierarchy.
+
+构造各偶权重的第四次电流长度修正，并刻画选定参数除子上的多项式下降。
+
+[PDF](https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections.pdf) · [TeX zip](https://fresent2.github.io/papers/fourth-quantum-corrections/fourth-quantum-corrections-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/fourth-quantum-corrections) · [BibTeX](https://fresent2.github.io/papers/fourth-quantum-corrections/citation.bib)
+
+These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

@@ -1,0 +1,80 @@
+import fs from 'node:fs';
+import assert from 'node:assert/strict';
+import {parseHTML} from 'linkedom';
+const origin='https://fresent2.github.io';
+const read=file=>fs.readFileSync('docs/'+file,'utf8');
+const content=url=>decodeURIComponent(url.pathname.slice(1))+(url.pathname.endsWith('/')?'index.html':'');
+const links=new Set(),files=new Set(fs.readdirSync('docs',{recursive:true,withFileTypes:true}).filter(e=>e.isFile()).map(e=>(e.parentPath.replaceAll('\\','/').slice(4)+'/'+e.name).slice(1)));
+const papers=JSON.parse(read('preprints.json'));
+const listed=new Set(papers.map(p=>p.id));
+assert.equal(listed.size,papers.length);
+assert.deepEqual(new Set(fs.readdirSync('docs/papers')),listed);
+const series=JSON.parse(fs.readFileSync('src/preprint-series.json','utf8'));
+for(const id of Object.keys(series.papers))assert(listed.has(id),id);
+const sitemap=[...read('sitemap.xml').matchAll(/<loc>(.*?)<\/loc>/g)].map(x=>x[1]);
+assert.equal(new Set(sitemap).size,sitemap.length);
+const index=new Map(),problems=new Set(),ids=new Map(),anchors=[];
+for(const line of sitemap){
+  const url=new URL(line);
+  assert.equal(url.origin,origin);
+  const file=content(url);
+  assert(files.has(file),file);
+  if(file.endsWith('.pdf'))continue;
+  const raw=read(file);
+  assert(!/localhost|127\.0\.0\.1|katex-error|>undefined<|>null<|file:\/\/\//.test(raw),file);
+  const {document:d}=parseHTML(raw);
+  const q=s=>d.querySelector(s);
+  assert(q('title')?.textContent.length>5 && q('h1')?.textContent && q('meta[name="description"]')?.getAttribute('content'),file);
+  assert.equal(q('link[rel="canonical"]').href,line);
+  const json=JSON.parse(q('script[type="application/ld+json"]').textContent);
+  assert.equal(json['@context'],'https://schema.org');
+  if(q('meta[name=citation_title]')){
+    assert.equal(json['@type'],'ScholarlyArticle');
+    const field=k=>q('meta[name="citation_'+k+'"]').getAttribute('content');
+    assert.equal(field('author'),'Wentao Zeng');
+    assert.equal(field('title'),q('h1').textContent);
+    assert.equal(field('pdf_url'),json.encoding.contentUrl);
+    assert(json.abstract.length>100);
+    index.set(line,json);
+  }
+  if(url.pathname==='/'||url.pathname==='/en/')assert.equal(d.querySelectorAll('.paper-row').length,papers.length);
+  ids.set(file,new Set(Array.from(d.querySelectorAll('[id]'),x=>x.id)));
+  for(const tag of d.querySelectorAll('a[href], link[href], img[src], script[src]')){
+    const target=new URL(tag.getAttribute('href')||tag.getAttribute('src'),url);
+    assert(['http:','https:','mailto:'].includes(target.protocol));
+    if(target.origin!==origin||/^\/(KnotLab|TopoAtlas)\//.test(target.pathname))continue;
+    links.add(target.href);
+    const f=content(target);
+    if(!files.has(f))problems.add(file+' -> '+target.href);
+    if(target.hash && f.endsWith('.html'))anchors.push([f,decodeURIComponent(target.hash.slice(1))]);
+  }
+}
+for(const [f,id]of anchors)if(!ids.get(f)?.has(id))problems.add(f+'#'+id);
+assert.equal(index.size,papers.length);
+assert.equal([...read('feed.xml').matchAll(/<entry>/g)].length,papers.length);
+const src=JSON.parse(fs.readFileSync('sources.json','utf8'));
+const all=read('preprints.bib');
+for(const p of papers){
+  assert.equal(index.get(p.url).headline,p.title);
+  assert(p.source.endsWith('/'+src.papers+'/articles/'+p.id));
+  assert(links.has(p.pdf)&&links.has(p.url)&&links.has(p.citation)&&links.has(p.sourceZip),p.title);
+  if(series.papers[p.id]){
+    const item=series.papers[p.id],html=read(content(new URL(p.url)));
+    assert.equal(p.summary.en,item.summary);
+    assert.equal(p.datePublished,item.posted);
+    assert(p.checks.endsWith('/'+src.papers+'/articles/'+item.checks+'#checks')&&html.includes(p.checks),p.id);
+    for(const u of p.related)assert(html.includes('href="'+new URL(u).pathname+'"'),u);
+    assert.equal(index.get(p.url).dateCreated,p.originalDate);
+    assert.equal(index.get(p.url).datePublished,p.datePublished);
+    assert.equal(index.get(p.url).abstract,p.abstract);
+  }
+  const pdf=fs.readFileSync('docs/'+content(new URL(p.pdf)));
+  assert(pdf.subarray(0,5).toString()==='%PDF-');
+  const repo=process.env.PAPERS_DIR||'../math-preprints';
+  if(fs.existsSync(repo))assert(pdf.equals(fs.readFileSync(repo+'/articles/'+p.id+'/'+p.title.replaceAll(': ',' - ')+'.pdf')),p.title);
+  const citation=read(content(new URL(p.citation)));
+  assert(citation.includes(p.title)&&all.includes(citation));
+}
+assert(![...files].find(f=>f.endsWith('index.html')&&!ids.has(f)),'Stale page outside sitemap');
+console.log(sitemap.length+' sitemap URLs, '+links.size+' unique internal links, '+index.size+' preprints. '+problems.size+' errors.');
+if(problems.size){console.error([...problems].slice(0,12));process.exitCode=1;}

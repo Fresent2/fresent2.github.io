@@ -1,0 +1,11 @@
+# Nonlinear Oper Heat Fields at Four-Dimensional Chern–Simons Boundaries — Ultraviolet Limits and Spectral Jets
+
+Wentao Zeng · 2026-11-24 · Preprint
+
+We determine nonlinear ultraviolet limits of rank-one oper heat sources in a specified Nahm-boundary Gaussian and a separately defined exact abelian four-dimensional model. At fixed spatial resolution, every even Taylor degree survives the same scaling, while all higher connected fixed-degree vacuum correlators vanish. Uniform degree bounds give analytic amplitude Borel state and vacuum germs. At heat-cell resolution, every degree survives, a nonlinear three-point function remains, and every fixed OPE coefficient converges in a finite-particle, finite-jet Hilbert completion of the Weyl vertex algebra. We construct its interval-local current subalgebras and prove that its full completion has no conformal vector. We determine the sharp logarithmic source space at every degree and exact point-source norm asymptotics. The unmodified infinite Wick series converges in a weaker Kondratiev state space; its scaled limit there is zero, and the physical OPE pairing is discontinuous. We also compute the quartic signed central kernel, its indefinite Mellin signature, and the ultraviolet response of known quantum jet corrections. A total derivative cancels the known pole-four density coefficient without changing contour charges. An admitted homogeneous change removes a repeated-frequency layer of the quartic repair and has a nonzero contour action and pole-six response. Its common formal canonical generator fails the Hilbert admission test, and the natural flow loses heat-source admission at second order. These are controlled Gaussian-model and completion theorems; the original interacting nonabelian quantum boundary remains to be constructed.
+
+比较固定空间分辨率和热尺度分辨率下的紫外极限，说明非线性三点函数在哪种尺度保留，以及微观 Weyl 顶点代数怎样出现。
+
+[PDF](https://fresent2.github.io/papers/oper-heat-fields/oper-heat-fields.pdf) · [TeX zip](https://fresent2.github.io/papers/oper-heat-fields/oper-heat-fields-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/oper-heat-fields) · [BibTeX](https://fresent2.github.io/papers/oper-heat-fields/citation.bib)
+
+These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

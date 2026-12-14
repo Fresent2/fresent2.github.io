@@ -1,0 +1,24 @@
+{
+  "name": "fresent2.github.io",
+  "version": "1.0.0",
+  "description": "Academic homepage of Wentao Zeng",
+  "scripts": {
+    "test": "node scripts/test.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs",
+    "art": "node scripts/wave.mjs"
+  },
+  "keywords": [],
+  "author": "Wentao Zeng",
+  "license": "UNLICENSED",
+  "type": "module",
+  "devDependencies": {
+    "@fontsource-variable/inter": "^5.3.1",
+    "@fontsource-variable/newsreader": "^5.3.1",
+    "@primer/octicons": "^19.43.0",
+    "katex": "^0.19.1",
+    "linkedom": "^0.18.15",
+    "sharp": "^0.35.6"
+  },
+  "private": true
+}

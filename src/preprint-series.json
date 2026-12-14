@@ -1,0 +1,762 @@
+{
+  "topics": [
+    [
+      "spectra",
+      "量子谱",
+      "Quantum spectra"
+    ],
+    [
+      "braids",
+      "Yang–Baxter",
+      "Yang–Baxter"
+    ],
+    [
+      "bootstrap",
+      "共形自举",
+      "Bootstrap"
+    ],
+    [
+      "ope",
+      "OPE 与补全",
+      "OPE completion"
+    ],
+    [
+      "vertex",
+      "顶点代数",
+      "Vertex algebras"
+    ],
+    [
+      "extensions",
+      "Yangian 扩张",
+      "Yangian extensions"
+    ],
+    [
+      "reflections",
+      "外幂反射",
+      "Reflections"
+    ],
+    [
+      "young",
+      "Young 图",
+      "Young diagrams"
+    ],
+    [
+      "pbw",
+      "PBW 过滤",
+      "PBW filtration"
+    ]
+  ],
+  "papers": {
+    "constant-exterior-reflections": {
+      "posted": "2026-12-14",
+      "summary": "The classification of constant reflections on the exterior square gives all ranks and orbit degenerations. The coefficient ideal is radical exactly in dimensions three and four.",
+      "related": [
+        "meromorphic-exterior-reflections",
+        "exterior-star-orbits",
+        "reverse-exterior-fusion"
+      ],
+      "checks": "constant-exterior-reflections"
+    },
+    "meromorphic-exterior-reflections": {
+      "posted": "2026-12-14",
+      "summary": "After scalar normalization, every meromorphic exterior-square reflection has degree at most two. A fixed flag determines the nonconstant singular families.",
+      "related": [
+        "constant-exterior-reflections",
+        "reverse-exterior-fusion",
+        "young-reflection-partners"
+      ],
+      "checks": "meromorphic-exterior-reflections"
+    },
+    "reverse-exterior-fusion": {
+      "posted": "2026-12-14",
+      "summary": "Over a characteristic-zero discrete valuation ring, pairwise compatibility characterizes a common polynomial deformation for a full family of nonzero exterior boundaries.",
+      "related": [
+        "constant-exterior-reflections",
+        "meromorphic-exterior-reflections",
+        "singular-wilson-transitions"
+      ],
+      "checks": "reverse-exterior-fusion"
+    },
+    "singular-wilson-transitions": {
+      "posted": "2026-12-14",
+      "summary": "A Ward identity distinguishes a reflection of an entire Wilson line from a charged transition. The calculation reaches second order in a specified gauge and heat cutoff.",
+      "related": [
+        "reverse-exterior-fusion",
+        "singular-reflection-quotients"
+      ],
+      "checks": "singular-wilson-transitions"
+    },
+    "young-reflection-partners": {
+      "posted": "2026-12-14",
+      "summary": "For polynomial evaluation modules, the middle rows of the Young diagram carry the free parameters and the remaining self-reflection equation.",
+      "related": [
+        "mixed-reflection-forests",
+        "column-rectangle-jumps",
+        "exact-mixed-ranks"
+      ],
+      "checks": "young-reflection-partners"
+    },
+    "yangian-resonances": {
+      "posted": "2026-12-14",
+      "summary": "A finite test computes first extensions at fixed central character. The 54 two-step paths at the adjoint resonance span an 18-dimensional product space.",
+      "related": [
+        "second-yangian-extensions",
+        "yangian-cubic-relation",
+        "finite-yangian-extensions"
+      ],
+      "checks": "yangian-resonances",
+      "context": "The product image computed here is 18-dimensional. The second-extension paper computes the full 20-dimensional group for these endpoints."
+    },
+    "singular-reflection-quotients": {
+      "posted": "2026-12-14",
+      "summary": "The mixed ideal of a square-zero seed is a linear support ideal. A lower-dimensional reflection algebra describes the quotient and yields PBW bases after successive central specializations.",
+      "related": [
+        "singular-pbw-comparison",
+        "trace-pbw-filtration",
+        "singular-nilpotent-traces"
+      ],
+      "checks": "singular-reflection-quotients"
+    },
+    "yangian-cubic-relation": {
+      "posted": "2026-12-14",
+      "summary": "Dividing a vanishing product by the spectral difference gives a nonzero second self-extension, realized as a triple Massey product with zero indeterminacy.",
+      "related": [
+        "second-yangian-extensions",
+        "yangian-square-grid",
+        "finite-yangian-extensions"
+      ],
+      "checks": "second-yangian-extensions"
+    },
+    "yangian-square-grid": {
+      "posted": "2026-12-14",
+      "summary": "For n=3, common faces of a square grid give a path basis for second extensions between distinct corners and explain the extra direction at resonance.",
+      "related": [
+        "yangian-cubic-relation",
+        "second-yangian-extensions",
+        "yangian-spectral-contraction"
+      ],
+      "checks": "second-yangian-extensions"
+    },
+    "finite-yangian-extensions": {
+      "posted": "2026-12-14",
+      "summary": "Relative extensions of finite-dimensional type A Yangian modules admit finite-dimensional representatives in every degree. Separated spectral supports give a tensor factorization.",
+      "related": [
+        "second-yangian-extensions",
+        "yangian-r-matrix",
+        "yangian-spectral-contraction"
+      ],
+      "checks": "second-yangian-extensions"
+    },
+    "second-yangian-extensions": {
+      "posted": "2026-12-14",
+      "summary": "At fixed quantum determinant, two self-extensions through length-two modules complete the 18-dimensional product space to dimension 20. The graded extension algebra has dimension 61.",
+      "related": [
+        "yangian-resonances",
+        "yangian-cubic-relation",
+        "finite-yangian-extensions"
+      ],
+      "checks": "second-yangian-extensions",
+      "context": "This continues the calculation of first extensions and path products in Extensions at Yangian resonances."
+    },
+    "yangian-spectral-contraction": {
+      "posted": "2026-12-14",
+      "summary": "Contracting the spectral line accounts for a countably infinite third self-extension group in the Serre category generated by the five constituents.",
+      "related": [
+        "second-yangian-extensions",
+        "finite-yangian-extensions",
+        "yangian-cubic-relation"
+      ],
+      "checks": "second-yangian-extensions"
+    },
+    "yangian-r-matrix": {
+      "posted": "2026-12-14",
+      "summary": "A weighted determinant of the universal R-matrix measures degeneration of composition through the trivial module. Symmetric powers and their duals admit explicit elementary divisors.",
+      "related": [
+        "finite-yangian-extensions",
+        "second-yangian-extensions"
+      ],
+      "checks": "second-yangian-extensions"
+    },
+    "mixed-reflection-forests": {
+      "posted": "2026-12-14",
+      "summary": "Row coordinates locate every spectral jump. Order ideals in a weighted rooted forest label invariant solutions, and interlacing patterns give the graded multiplicities.",
+      "related": [
+        "young-reflection-partners",
+        "mixed-partner-ranks",
+        "exact-mixed-ranks"
+      ],
+      "checks": "mixed-reflection-forests"
+    },
+    "mixed-partner-ranks": {
+      "posted": "2026-12-14",
+      "summary": "A jump in dimension occurs precisely when some solution exceeds the largest rank of the regular families at that point. Fixing the lower degrees gives an arithmetic progression.",
+      "related": [
+        "mixed-reflection-forests",
+        "exact-mixed-ranks",
+        "hook-rank-gaps"
+      ],
+      "checks": "mixed-reflection-forests"
+    },
+    "column-rectangle-jumps": {
+      "posted": "2026-12-14",
+      "summary": "The singular fibres for two columns and rectangles have multiplicities given by squared binomial coefficients and squared Weyl dimensions, respectively.",
+      "related": [
+        "mixed-reflection-forests",
+        "young-reflection-partners",
+        "yangian-resonances"
+      ],
+      "checks": "mixed-reflection-forests"
+    },
+    "exact-mixed-ranks": {
+      "posted": "2026-12-14",
+      "summary": "Balanced partitions and a finite signed count give the full rank set at fixed spectral parameter for a square-zero vector boundary and any polynomial Young diagram.",
+      "related": [
+        "mixed-partner-ranks",
+        "hook-rank-gaps",
+        "mixed-reflection-forests"
+      ],
+      "checks": "exact-mixed-ranks"
+    },
+    "hook-rank-gaps": {
+      "posted": "2026-12-14",
+      "summary": "For the hook (2,1,1) with a rank-one seed, explicit intervals and exceptional omissions describe all ranks. Triple sums of reciprocal eigenvalues account for the drops.",
+      "related": [
+        "exact-mixed-ranks",
+        "mixed-partner-ranks",
+        "young-reflection-partners"
+      ],
+      "checks": "exact-mixed-ranks"
+    },
+    "singular-pbw-comparison": {
+      "posted": "2026-12-14",
+      "summary": "For a square-zero leading matrix of positive rank and residual dimension at most three, the associated graded is the full coefficient ring, even after setting the second central coefficient to zero.",
+      "related": [
+        "singular-reflection-quotients",
+        "stable-pbw-range",
+        "trace-pbw-filtration"
+      ],
+      "checks": "singular-pbw-comparison"
+    },
+    "stable-pbw-range": {
+      "posted": "2026-12-14",
+      "summary": "The nilradical of the zero scalar fibre leads to PBW comparison through mode degree m+3 and in additional components of unbounded degree.",
+      "related": [
+        "singular-pbw-comparison",
+        "trace-pbw-filtration"
+      ],
+      "checks": "singular-pbw-comparison",
+      "context": "The paper on trace insertions extends the total mode range from m+3 to m+12. The bounds here also cover unbounded components."
+    },
+    "exterior-star-orbits": {
+      "posted": "2026-12-14",
+      "summary": "Local coordinates at star orbits reveal an embedded square-zero class in the rank-one slice in dimension six. The paper computes the tangent cones and primary components.",
+      "related": [
+        "constant-exterior-reflections",
+        "quantum-normal-cones",
+        "star-annihilators"
+      ],
+      "checks": "singular-pbw-comparison"
+    },
+    "quantum-normal-cones": {
+      "posted": "2026-12-14",
+      "summary": "A fixed subscheme of the rank-one slice records the square-zero matrix scheme. In residual dimension two an embedded quadratic class recovers an entire quotient bimodule.",
+      "related": [
+        "exterior-star-orbits",
+        "star-annihilators",
+        "singular-nilpotent-traces"
+      ],
+      "checks": "singular-pbw-comparison"
+    },
+    "collision-ideals": {
+      "posted": "2026-12-14",
+      "summary": "A primary description of the minor ideals retains embedded conditions. Inverse systems for powers of linear forms on a path determine the full diagonal values.",
+      "related": [
+        "twisted-collision-orders",
+        "two-dimensional-blocks",
+        "trace-pbw-filtration"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "twisted-collision-orders": {
+      "posted": "2026-12-14",
+      "summary": "Contractions at opposite arguments and weighted vanishing at the origin give scalar bounds for exterior products and a criterion for full mode comparison.",
+      "related": [
+        "collision-ideals",
+        "two-dimensional-blocks",
+        "singular-pbw-comparison"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "determinantal-jets": {
+      "posted": "2026-12-14",
+      "summary": "Pole bounds on minors determine a truncated orbit ideal. Applications include rational singularities of maximal-minor jets and freeness for even truncations in matrix size two.",
+      "related": [
+        "star-annihilators",
+        "classical-freeness",
+        "twisted-determinants"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "twisted-determinants": {
+      "posted": "2026-12-14",
+      "summary": "The zero-matrix fibre of a determinant constraint has a prime defining ideal in every size. Two fixed subschemes detect flatness and nonreduced fibres.",
+      "related": [
+        "determinantal-jets",
+        "trace-determinant-series",
+        "singular-pbw-comparison"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "nilpotent-trace-currents": {
+      "posted": "2026-12-14",
+      "summary": "A Demazure basis gives the character with the nilpotent constant trace retained. One derivative trace introduces a local Weyl module at opposite parameters.",
+      "related": [
+        "square-zero-traces",
+        "twisted-exterior-powers",
+        "singular-pbw-comparison"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "twisted-exterior-powers": {
+      "posted": "2026-12-14",
+      "summary": "Diagonal series and changes of basis separate exterior-power coefficients over the algebra of traces and determinants and identify independent mode symbols.",
+      "related": [
+        "nilpotent-trace-currents",
+        "trace-determinant-series",
+        "square-zero-traces"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "singular-nilpotent-traces": {
+      "posted": "2026-12-14",
+      "summary": "Ordered products of successive highest trace powers give nonzero central square-zero elements in arbitrary residual size, even when the full central product series vanishes.",
+      "related": [
+        "exterior-star-orbits",
+        "star-annihilators",
+        "trace-pbw-filtration"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "classical-freeness": {
+      "posted": "2026-12-14",
+      "summary": "The bigraded Hilbert series in size three gives explicit bases, a PBW comparison under central specializations and classical freeness results for related vertex algebras.",
+      "related": [
+        "singular-pbw-comparison",
+        "star-annihilators",
+        "singular-nilpotent-traces"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "star-annihilators": {
+      "posted": "2026-12-14",
+      "summary": "Nilpotent classes on star slices determine two-sided annihilator ideals in sizes two and three. Two filtrations of the normal cone behave differently under base change.",
+      "related": [
+        "quantum-normal-cones",
+        "singular-nilpotent-traces",
+        "classical-freeness"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "trace-determinant-series": {
+      "posted": "2026-12-14",
+      "summary": "Difference conditions give a basis for the trace and determinant algebra. Its mode character is the generating function for partitions into distinct parts in every matrix size.",
+      "related": [
+        "twisted-exterior-powers",
+        "square-zero-traces",
+        "singular-pbw-comparison"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "square-zero-traces": {
+      "posted": "2026-12-14",
+      "summary": "Orders of vanishing of trace powers at the origin determine annihilators of cyclic current modules and produce independent mode symbols in arbitrary degree.",
+      "related": [
+        "nilpotent-trace-currents",
+        "trace-determinant-series",
+        "singular-pbw-comparison"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "trace-pbw-filtration": {
+      "posted": "2026-12-14",
+      "summary": "Trace insertions extend PBW comparison to total mode degree m+12 in residual size m, retaining nilpotent coefficients and allowing the first central coefficient to vanish.",
+      "related": [
+        "stable-pbw-range",
+        "singular-nilpotent-traces",
+        "collision-ideals"
+      ],
+      "checks": "determinantal-jets",
+      "context": "This extends the total mode bound in Matrix series and a stable PBW range. General all-mode comparison in higher residual size remains open."
+    },
+    "two-dimensional-blocks": {
+      "posted": "2026-12-14",
+      "summary": "A two-dimensional block calculation gives the character of an algebra of entries, traces and determinants and yields lower bounds for exterior products in all sizes.",
+      "related": [
+        "collision-ideals",
+        "twisted-collision-orders",
+        "singular-pbw-comparison"
+      ],
+      "checks": "determinantal-jets"
+    },
+    "multiple-ope-completion": {
+      "posted": "2026-12-14",
+      "summary": "Some mixed scalar data are realizable on every proper subspace but admit no common completion. The paper also gives conditions for convergence of multiple OPEs.",
+      "related": [
+        "one-scalar-completion",
+        "conformal-ope-positivity",
+        "mixed-scalar-realizations"
+      ],
+      "checks": "multiple-ope-completion",
+      "context": "The energy estimates are developed further in the companion on conformal OPEs. The one-scalar paper isolates a separate obstruction with a single measured field."
+    },
+    "higher-spin-scalar-opes": {
+      "posted": "2026-12-14",
+      "summary": "In a positive three-dimensional radial system, dimension-one scalars coupled to higher-spin currents generate a tensor factor realized by free-field bilinears.",
+      "related": [
+        "one-scalar-completion",
+        "spin-two-currents",
+        "nonintegral-scalar-crossing"
+      ],
+      "checks": "one-scalar-completion"
+    },
+    "primary-tensor-sewing": {
+      "posted": "2026-12-14",
+      "summary": "A test on the lowest three levels of each module characterizes bounded three-ball sewing, with polynomial control uniform near shortening.",
+      "related": [
+        "conformal-ope-positivity",
+        "free-field-sewing"
+      ],
+      "checks": "one-scalar-completion"
+    },
+    "conformal-ope-positivity": {
+      "posted": "2026-12-14",
+      "summary": "Multiscale crossing estimates give Euclidean reconstruction with reflection positivity. A stronger averaged energy bound yields local tempered Wightman fields.",
+      "related": [
+        "multiple-ope-completion",
+        "primary-tensor-sewing",
+        "unitary-vertex-reconstruction"
+      ],
+      "checks": "one-scalar-completion",
+      "context": "This extends the reconstruction arguments of Multiple OPEs and obstructions to CFT completion. The two papers share estimates for successive expansions."
+    },
+    "free-field-sewing": {
+      "posted": "2026-12-14",
+      "summary": "For three or more separated balls, the Hausdorff dimension of the inversion limit set gives the exact boundedness threshold for generalized free scalars.",
+      "related": [
+        "primary-tensor-sewing",
+        "unitary-vertex-reconstruction"
+      ],
+      "checks": "one-scalar-completion"
+    },
+    "nonintegral-scalar-crossing": {
+      "posted": "2026-12-14",
+      "summary": "Two families of scalar measurements have positive pair states at every real N ≥ 1. Their prescribed mixed data admit a completion exactly at integral rank.",
+      "related": [
+        "one-scalar-completion",
+        "multiple-ope-completion",
+        "finite-positivity-obstructions"
+      ],
+      "checks": "one-scalar-completion",
+      "context": "The massless special case overlaps with the one-scalar paper. The matching construction here uses multiple external labels."
+    },
+    "one-scalar-completion": {
+      "posted": "2026-12-14",
+      "summary": "For a single scalar built from N massless squares in every integer dimension d ≥ 3, the pair kernel is positive exactly for N ≥ 1. With the cubic fixed, positive radial completion is possible exactly for positive integral N.",
+      "related": [
+        "multiple-ope-completion",
+        "nonintegral-scalar-crossing",
+        "dimension-two-realizability"
+      ],
+      "checks": "one-scalar-completion",
+      "context": "This paper isolates the one-field test. The mixed-field and nonintegral-rank papers give complementary constructions with several labels."
+    },
+    "higher-dimensional-vertex-algebras": {
+      "posted": "2026-12-14",
+      "summary": "This foundational treatment develops descendant estimates and line-algebra criteria for local reconstruction, with examples of a failed tangent-ball test and nonunique self-adjoint extensions.",
+      "related": [
+        "unitary-vertex-reconstruction",
+        "wick-square-domains",
+        "finite-vertex-tests"
+      ],
+      "checks": "higher-dimensional-vertex-algebras",
+      "context": "This earlier treatment and the later three-point criterion share the construction of fields from energy bounds. The present paper also studies line subalgebras and failures of self-adjointness."
+    },
+    "unitary-vertex-reconstruction": {
+      "posted": "2026-12-14",
+      "summary": "A restricted three-point norm at comparable energies controls full-space field bounds. Two-ball estimates and a generator criterion give sufficient conditions for a local net.",
+      "related": [
+        "higher-dimensional-vertex-algebras",
+        "real-ope-powers",
+        "finite-vertex-tests"
+      ],
+      "checks": "unitary-vertex-reconstruction",
+      "context": "This develops the earlier vertex-algebra study, with a new criterion on three comparable energies. The construction of fields from energy bounds is shared."
+    },
+    "real-ope-powers": {
+      "posted": "2026-12-14",
+      "summary": "Restrictions on real OPE powers and closure of low-energy coefficients yield polynomial energy bounds for line primaries on the ambient space.",
+      "related": [
+        "unitary-vertex-reconstruction",
+        "conformal-ope-positivity"
+      ],
+      "checks": "unitary-vertex-reconstruction"
+    },
+    "finite-vertex-tests": {
+      "posted": "2026-12-14",
+      "summary": "When singular products stabilize at length L, projected vacuum words through length 2L+2 determine the generated algebra. Free scalars and Wick squares admit shorter tests.",
+      "related": [
+        "unitary-vertex-reconstruction",
+        "higher-dimensional-vertex-algebras",
+        "one-scalar-completion"
+      ],
+      "checks": "unitary-vertex-reconstruction"
+    },
+    "indeterminate-field-moments": {
+      "posted": "2026-12-14",
+      "summary": "For a high-dimensional scalar primary with a short-distance bound, one nonzero three-point transition suffices for dense indeterminacy of the smeared vacuum moments.",
+      "related": [
+        "mixed-observable-moments",
+        "wick-square-domains"
+      ],
+      "checks": "unitary-vertex-reconstruction"
+    },
+    "mixed-observable-moments": {
+      "posted": "2026-12-14",
+      "summary": "A local degree-six observable in a free scalar theory has determinate vacuum moments. One spacelike separated linear insertion makes the moment problem indeterminate.",
+      "related": [
+        "indeterminate-field-moments",
+        "wick-square-domains"
+      ],
+      "checks": "unitary-vertex-reconstruction"
+    },
+    "individual-spin-gaps": {
+      "posted": "2026-12-14",
+      "summary": "An integral criterion identifies when an individual even spin attains the minimum half-twist over its tail. Four-dimensional free-field examples make the strict bound sharp.",
+      "related": [
+        "large-spin-moments",
+        "fixed-spin-twist-edges"
+      ],
+      "checks": "unitary-vertex-reconstruction"
+    },
+    "large-spin-moments": {
+      "posted": "2026-12-14",
+      "summary": "An isolated lowest nonidentity half-twist carried by finitely many spins determines the leading mass defect and first centered moment at individual large even spins.",
+      "related": [
+        "individual-spin-gaps",
+        "fixed-spin-twist-edges"
+      ],
+      "checks": "unitary-vertex-reconstruction"
+    },
+    "wick-square-domains": {
+      "posted": "2026-12-14",
+      "summary": "Orders and signs of interior zeros determine deficiency indices for Wick squares. Essential self-adjointness and vacuum moment determinacy have distinct universal thresholds.",
+      "related": [
+        "mixed-observable-moments",
+        "indeterminate-field-moments",
+        "higher-dimensional-vertex-algebras"
+      ],
+      "checks": "unitary-vertex-reconstruction"
+    },
+    "bootstrap-compactness": {
+      "posted": "2026-12-14",
+      "summary": "For closed spectra compatible with shortening, bounded block mass at the symmetric point turns finite feasibility at every order into a full solution. Three- and four-dimensional examples show why the bound matters.",
+      "related": [
+        "bootstrap-spectral-limits",
+        "even-twist-crossing-cost",
+        "three-dimensional-blocks"
+      ],
+      "checks": "bootstrap-compactness",
+      "context": "The paper on spectral limits continues this study by identifying the limits and convergence rates of normalized finite solutions."
+    },
+    "mixed-scalar-realizations": {
+      "posted": "2026-12-14",
+      "summary": "Real symmetric matrix moments characterize common local realizations for mixed dimension-two scalar data with even twists in four dimensions.",
+      "related": [
+        "dimension-two-realizability",
+        "finite-positivity-obstructions",
+        "multiple-ope-completion"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "finite-positivity-obstructions": {
+      "posted": "2026-12-14",
+      "summary": "For each k ≥ 3, mixed scalar data satisfy the stated positivity and OPE conditions through 2k−1 points and fail at 2k points.",
+      "related": [
+        "higher-point-obstructions",
+        "mixed-scalar-realizations",
+        "nonintegral-scalar-crossing"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "four-dimensional-twist-gaps": {
+      "posted": "2026-12-14",
+      "summary": "A two-variable polynomial positivity problem locates the threshold for finite feasibility without a full solution. Exact certificates cover every T from 1 to 2415.",
+      "related": [
+        "bootstrap-spectral-limits",
+        "three-dimensional-blocks",
+        "even-twist-crossing-cost"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "dimension-two-realizability": {
+      "posted": "2026-12-14",
+      "summary": "Signed power sums describe the exact region of three- and four-point data admitting a local realization for one dimension-two scalar with even twists in four dimensions.",
+      "related": [
+        "mixed-scalar-realizations",
+        "one-scalar-completion",
+        "multiple-ope-completion"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "spin-two-exchange": {
+      "posted": "2026-12-14",
+      "summary": "For mixed scalar data used in the 3D Ising bootstrap, finite crossing holds through order 15 in a parameter box and through order 21 at its center. Additional spin-two weight is bounded.",
+      "related": [
+        "spin-two-currents",
+        "bootstrap-spectral-limits",
+        "bootstrap-compactness"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "higher-point-obstructions": {
+      "posted": "2026-12-14",
+      "summary": "For a family of mixed data in d ≥ 3, moving from four to five points raises the minimum scalar multiplicity from n+1 to 2n. Fixing the cubic tensor can prevent extension altogether.",
+      "related": [
+        "finite-positivity-obstructions",
+        "mixed-scalar-realizations"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "three-dimensional-blocks": {
+      "posted": "2026-12-14",
+      "summary": "A positivity theorem for restrictions of four-dimensional blocks classifies finite and full crossing on three-dimensional lattices starting at twists two, four and six.",
+      "related": [
+        "four-dimensional-twist-gaps",
+        "bootstrap-compactness"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "bootstrap-spectral-limits": {
+      "posted": "2026-12-14",
+      "summary": "For three four-dimensional even-twist spectra, normalized finite solutions approach an explicit line segment with a sharp uniform distance bound of order 1/N.",
+      "related": [
+        "bootstrap-compactness",
+        "four-dimensional-twist-gaps",
+        "even-twist-crossing-cost"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "spin-two-currents": {
+      "posted": "2026-12-14",
+      "summary": "Under the stated radial and Ward assumptions, conserved spin-two primaries in three dimensions form a direct sum of real, complex and quaternionic Hermitian Jordan algebras.",
+      "related": [
+        "spin-two-exchange",
+        "higher-spin-scalar-opes"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "even-twist-crossing-cost": {
+      "posted": "2026-12-14",
+      "summary": "For nonintegral external dimension on positive even twists, the least central value has exponential rate at least 41/20 when finite tests succeed but full crossing fails.",
+      "related": [
+        "bootstrap-spectral-limits",
+        "four-dimensional-twist-gaps",
+        "three-dimensional-blocks"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "fixed-spin-twist-edges": {
+      "posted": "2026-12-14",
+      "summary": "Within the stated external dimension range, a twist gap of twice that dimension at a single even spin of at least two forces the Wick correlator and all its block weights.",
+      "related": [
+        "individual-spin-gaps",
+        "large-spin-moments",
+        "bootstrap-compactness"
+      ],
+      "checks": "bootstrap-spectral-limits"
+    },
+    "shifted-quantum-kdv": {
+      "posted": "2026-12-14",
+      "summary": "An elliptic trace gives shifted homogeneity at every order. A million-order certificate yields generic simplicity of the first Hamiltonian through grade 1.8 × 10¹⁵.",
+      "related": [
+        "fermionic-kdv",
+        "wznw-spin-three"
+      ],
+      "checks": "shifted-quantum-kdv",
+      "context": "The companion on fermionic normal forms gives an independent bounded-rank reduction. The general arithmetic nonvanishing question is open."
+    },
+    "neutral-wznw": {
+      "posted": "2026-12-14",
+      "summary": "On a simple charged branch, the first critical correction recovers the neutral partition at every grade. A positive resolvent measure gives strict positivity of every leading coefficient.",
+      "related": [
+        "wznw-spin-three",
+        "wznw-spectral-splitting",
+        "kondo-bethe-vectors"
+      ],
+      "checks": "neutral-wznw",
+      "context": "This treatment assumes a simple charged branch. The subsequent spin-three paper treats multiple critical eigenvalues and also compares different charged words."
+    },
+    "kondo-bethe-vectors": {
+      "posted": "2026-12-14",
+      "summary": "For distinct on-shell Bethe roots, a multisite vector identity gives the Kondo eigenvalue. The same analysis identifies the denominator of the critical vacuum response.",
+      "related": [
+        "wznw-spin-three",
+        "wznw-spectral-splitting"
+      ],
+      "checks": "kondo-bethe-vectors",
+      "context": "The large-weight study gives a second derivation of the one-site commutation identity. Here the action on Bethe vectors is proved for any number of sites."
+    },
+    "wznw-spin-three": {
+      "posted": "2026-12-14",
+      "summary": "The spin-three integral separates all neutral partitions at fixed charged word. Different words are separated for charged grade d and relative charge q with d − ∣q∣ ≤ 42.",
+      "related": [
+        "neutral-wznw",
+        "kondo-bethe-vectors",
+        "wznw-spectral-splitting"
+      ],
+      "checks": "wznw-spin-three",
+      "context": "The neutral response argument builds on the simple-branch calculation. Separation between different charged words beyond the stated bound remains open."
+    },
+    "galindo-rowell-counterexamples": {
+      "posted": "2026-12-14",
+      "summary": "A three-dimensional example refutes the recursive generation conjecture in Galindo and Rowell’s first version. A partial-trace criterion characterizes invertible Turaev enhancements.",
+      "related": [
+        "unitary-yang-baxter"
+      ],
+      "checks": "unitary-yang-baxter",
+      "context": "This short paper and the longer study of local structure share the counterexamples and the enhancement criterion. The scope of the conjecture is the recursion in version 1 of Galindo and Rowell."
+    },
+    "unitary-yang-baxter": {
+      "posted": "2026-12-14",
+      "summary": "The longer treatment adds continuous local symmetries, localization and link traces. One fixed scalar distinguishes all 8,562 oriented prime knot entries through twelve crossings.",
+      "related": [
+        "galindo-rowell-counterexamples"
+      ],
+      "checks": "unitary-yang-baxter",
+      "context": "The shorter Galindo–Rowell paper presents the counterexamples and enhancement criterion separately. The census in this longer study is a finite comparison through twelve crossings."
+    },
+    "fermionic-kdv": {
+      "posted": "2026-12-14",
+      "summary": "This earlier approach uses a fermionic filtration to reduce spectral identities to bounded Durfee rank and extracts the highest shifted coefficient from one-row partitions.",
+      "related": [
+        "shifted-quantum-kdv",
+        "wznw-spectral-splitting"
+      ],
+      "checks": "fermionic-kdv",
+      "context": "Earlier methods paper. The subsequent elliptic trace argument establishes shifted homogeneity and gives stronger bounds for the same hierarchy.",
+      "kind": "Methods paper"
+    },
+    "wznw-spectral-splitting": {
+      "posted": "2026-12-14",
+      "summary": "This earlier treatment proves local–Kondo commutativity and studies Ward factorization and content moments in a large-weight expansion. Full blocks are separated through deficit 24.",
+      "related": [
+        "wznw-spin-three",
+        "neutral-wznw",
+        "kondo-bethe-vectors"
+      ],
+      "checks": "wznw-spectral-splitting",
+      "context": "Earlier methods paper. The later spin-three paper uses a critical-level expansion and improves the separation range. The large-weight calculation and scattering formulas here are complementary.",
+      "kind": "Methods paper"
+    }
+  }
+}

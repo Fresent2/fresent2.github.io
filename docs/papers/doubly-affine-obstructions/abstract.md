@@ -1,0 +1,11 @@
+# Doubly Affine Harish-Chandra Obstructions in Four-Dimensional Chern-Simons Theory
+
+Wentao Zeng · 2026-11-24 · Preprint
+
+We study the local and quantum-deformation versions of the proposed doubly-affine Harish–Chandra correspondence for doubled four-dimensional Chern–Simons theory. Degree zero of the actual classical residual BFV cohomology admits a vacuum augmentation when the residual reductive group has no invariant adjoint direction. This excludes every unital Poisson vertex algebra map from an intrinsic Feigin–Frenkel center, without assuming that the constraint complex resolves its degree-zero reduction. Higher absolute ghost classes survive both regular and invariant-localized domains; their Cartan descent detects a nonzero affine obstruction class. We separate the fixed-residue semiclassical limit from the critical affine-level limit and construct saturated flat critical forms of the rank-one and rank-two level-one cosets, including the nonlinear $W_3$ bracket. In a specified group-CDO reduction, critical-parameter torsion and a nonzero Bockstein obstruct center lifts even with arbitrary ghost corrections. Independently defined critical surface defects yield scalar central characters, for which we prove transverse and ramified level-rigidity theorems. An original-action Ward identity fixes the relative inflow required by a residue mismatch, while a fixed-point calculation excludes all regular finite-jet inner BRST lifts in a stated chiral cotangent class. These results rule out precise local and quantum-completion interpretations. They leave open the anomaly coefficient and the comparison map of the full four-dimensional bulk–defect theory.
+
+用真空增广、临界层级退化和 BRST 挠性，刻画双仿射 Harish–Chandra 对应在指定模型中的障碍。
+
+[PDF](https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions.pdf) · [TeX zip](https://fresent2.github.io/papers/doubly-affine-obstructions/doubly-affine-obstructions-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/doubly-affine-obstructions) · [BibTeX](https://fresent2.github.io/papers/doubly-affine-obstructions/citation.bib)
+
+These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

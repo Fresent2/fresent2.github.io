@@ -1,0 +1,11 @@
+# Spectral Incompleteness and Covariant Defect Reduction in Doubled Chern–Simons Theory
+
+Wentao Zeng · 2026-11-27 · Preprint
+
+We study the missing defect information in the three-pole doubled $SL_2^2/SL_{2,\mathrm{diag}}$ Chern–Simons model. In a specified canonical gauged-WZW realization we prove exact quantum non-generation by the traditional spectral currents, including an infinite family of spectrally indistinguishable physical states. Quantized WZW Wilson operators distinguish full defect primaries from the complete current algebra and give explicit nonzero mixed relations. Independently, we construct an associative, covariant, all-mode formal graph algebra and a flat quantum reduction of a genuine subalgebra of the magnetic defect phase space. Its degree-zero algebra contains nontrivial defect observables on the zero-Lax locus. A filtered Virasoro theorem shows that the pole Gaudin quartic is incompatible with every higher Virasoro KdV local integral, with a complete positive-integer compatibility dichotomy and a faithful upgrade to canonical circle operators. We also compute a transported BFV contact, the complete second cohomology of an actual evaluation pole-ghost jet algebra, and analytic Gaussian endpoint and non-Abelian line-coefficient obstructions. An original-field line example exhibits a nonzero homogeneous first Ward-lifting freedom. The canonical operator algebra, the formal intrinsic reduction and the original four-dimensional source theory are kept distinct: a complete source-selected quantum defect algebra and its finite mixed Wilson amplitude are not established.
+
+在指定的 gauged-WZW 表示中刻画谱流无法区分的物理态，并研究磁缺陷相空间的量子约化。
+
+[PDF](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction.pdf) · [TeX zip](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/spectral-defect-reduction) · [BibTeX](https://fresent2.github.io/papers/spectral-defect-reduction/citation.bib)
+
+These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.

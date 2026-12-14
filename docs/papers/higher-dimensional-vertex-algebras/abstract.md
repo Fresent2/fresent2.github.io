@@ -1,0 +1,13 @@
+# Unitary Reconstruction of Higher-Dimensional Vertex Algebras: Energy Bounds, Locality and Obstructions
+
+Wentao Zeng · 2026-12-13 · Preprint
+
+When does a positive radial vertex algebra define a local conformal field theory? For bosonic conformal $d$-vertex algebras with $d\ge3$ we derive uniform energy bounds when the restriction to a line is exhausted by strongly finitely generated ordinary vertex algebras of Hermitian quasi-primaries acting on the full space. The proof estimates a band of lowering modes at a fixed cutoff. For real weights a group average controls all descendants of any fixed primary family and reduces uniform growth to inputs of bounded descendant depth. Subexponential compression bounds give reflection-positive Euclidean operations of all arities. Polynomial bounds give linear growth on diagonal-flat tests and a positive-energy Wightman theory. Linear bounds on a generating family or a separate vacuum moment test suffice for a local net. A three-dimensional free field violates the bounded tangent test by a logarithm. For Wick disk operations we distinguish bounded, compact and Hilbert–Schmidt extensions. For generalized free scalars we determine splitting at fixed separation and the first energy of negative norm under continuation of the number of colours. For a scalar of dimension $h$, every real smear of its Wick square is essentially self-adjoint exactly when $2h\le d+1$. For every $2h>d+1$ we construct a compactly supported real smear having no self-adjoint extension on the vacuum Hilbert space, although its closure is affiliated with the local algebra.
+
+基础长稿。从径向幺正性研究后裔估计、直线顶点代数和局域网重构，给出切球检验失效及自伴扩张不唯一的例子。
+
+This earlier treatment and the later three-point criterion share the construction of fields from energy bounds. The present paper also studies line subalgebras and failures of self-adjointness.
+
+[PDF](https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/higher-dimensional-vertex-algebras.pdf) · [TeX zip](https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/higher-dimensional-vertex-algebras-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-dimensional-vertex-algebras) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/00a08ae174d38f6eeff62938ccc44f353348219d/articles/higher-dimensional-vertex-algebras#checks) · [BibTeX](https://fresent2.github.io/papers/higher-dimensional-vertex-algebras/citation.bib)
+
+These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.
