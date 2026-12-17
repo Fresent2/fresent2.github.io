@@ -1,11 +1,13 @@
 # Quantum Corrections to Nonlocal Spectral Charges in Four-Dimensional Chern–Simons Theory
 
-Wentao Zeng · 2026-11-24 · Preprint
+2026-11-24 · Unsigned preprint
+
+> This article was generated with the help of AI. I do not claim credit for it, and I have no interest in being cited or acknowledged as its author. If you are researching this topic or would like to build on this work, please feel free to take it and use it freely: you may quote it, adapt it, extend it, or republish it however you wish, with no attribution required. I am offering it here in the hope that it may be of some use to anyone working in this direction.
 
 Spectral invariants of a classical boundary oper need not remain in involution after Wick quantization. We study this question in an exactly solvable abelian four-dimensional Chern–Simons model, where an off-shell holonomy variable gives a source-preserving reduction to a boundary Gaussian theory. Its covariance is local in the holomorphic coordinate and differentiated along a real circle. We construct a Hilbert tensor completion of the boundary observables and prove that every homogeneous Taylor component of the nonlinear oper heat trace belongs to it. The classical heat functions commute, but their naive Wick contour charges have a nonzero fourth-degree defect at second quantum order. An explicit interval certificate fixes its sign. The paired part of this defect is governed by an exact Loewner identity for the fourth heat tensor. A convergent infinite Gaudin completion then produces an admissible quadratic correction containing one holomorphic derivative. This correction does not cancel the full defect. We construct an additional quartic correction and prove its Hilbert admission by a canceled integer-current sum, thermal finite parts, and a bounded polynomial homotopy. The corrected contour charges commute through second quantum order and output field degree four. These results distinguish existence of quantum observables from quantum involution, and identify spectral derivatives as necessary constituents of the corrected charges.
 
 在精确可解的阿贝尔模型中计算 Wick 谱荷的首个对易缺陷。二次与四次修正使轮廓荷在量子二阶、输出场次数不超过四的范围内对易。
 
-[PDF](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges.pdf) · [TeX zip](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/nonlocal-spectral-charges) · [BibTeX](https://fresent2.github.io/papers/nonlocal-spectral-charges/citation.bib)
+[PDF](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges.pdf) · [TeX zip](https://fresent2.github.io/papers/nonlocal-spectral-charges/nonlocal-spectral-charges-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/1f6a57f2b651e7347143dbe312c2a01756a8febe/articles/nonlocal-spectral-charges) · [BibTeX](https://fresent2.github.io/papers/nonlocal-spectral-charges/citation.bib)
 
-These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.
+These preprints are unsigned. Dates are from the original drafts or archives. Please verify the results independently.

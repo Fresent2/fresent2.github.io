@@ -5,10 +5,10 @@ import {execFileSync} from 'node:child_process';
 import katex from 'katex';
 
 export const origin='https://fresent2.github.io';
-export const email='2240502162@cnu.edu.cn';
 export const gh='https://github.com/Fresent2';
-export const school=['首都师范大学数学科学学院','School of Mathematical Sciences, Capital Normal University'];
-export const name='Wentao Zeng';
+export const collection=['数学物理文集','Mathematical Physics'];
+export const notice=fs.readFileSync('src/notice.txt','utf8').trim();
+export const revised='2026-12-17';
 export const src={
   papers:process.env.PAPERS_DIR || '../math-preprints',
   atlas:process.env.ATLAS_DIR || '../tmp/TopoAtlas',
@@ -122,7 +122,8 @@ export function getPapers(){
     const pdf=readBinary(root+'/'+decodeURIComponent(file));
     assert(pdf.subarray(0,5).toString()==='%PDF-' && pdf.length<5000000);
     const dir=root+'/articles/'+id,tex=read(dir+'/main.tex');
-    assert.equal(command(tex,'author'),name);
+    assert(!/\\author\s*(?:\[|{)|\\emailAdd\s*{|\\affiliation\s*{/.test(tex),id+' must have no byline');
+    assert(tex.includes('pdfauthor={}') && tex.includes(notice),id+' must have an unsigned cover and the full notice');
     assert.equal(path.basename(decodeURIComponent(file)),title.replaceAll(': ',' - ')+'.pdf');
     const lang=/\p{Script=Han}/u.test(title)?'zh-CN':'en';
     const text=paperAbstract(id,tex,dir);
@@ -134,12 +135,11 @@ export function getPapers(){
       keywords:clean(command(tex,'keywords')).replaceAll('$','').replaceAll('\\textquotesingle ','’'),
       url:'/papers/'+id+'/',source:gh+'/math-preprints/tree/'+versions.papers+'/articles/'+id};
     p.pdf=p.url+id+'.pdf';
-    p.bib=`@misc{zeng${date.slice(0,4)}${id.replaceAll('-','')},
-  author = {Zeng, Wentao},
+    p.bib=`@misc{preprint${date.slice(0,4)}${id.replaceAll('-','')},
   title = {{${title}}},
   year = {${date.slice(0,4)}},
   month = {${date.slice(5,7)}},
-  note = {Preprint},
+  note = {Unsigned preprint. AI-assisted. No attribution required.},
   url = {${origin+p.url}}
 }`;
     p.bytes=pdf.length;

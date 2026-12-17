@@ -1,11 +1,13 @@
 # Mixed Wilson Exchange at the Poles of Doubled Four-Dimensional Chern–Simons Theory
 
-Wentao Zeng · 2026-11-27 · Preprint
+2026-11-27 · Unsigned preprint
+
+> This article was generated with the help of AI. I do not claim credit for it, and I have no interest in being cited or acknowledged as its author. If you are researching this topic or would like to build on this work, please feel free to take it and use it freely: you may quote it, adapt it, extend it, or republish it however you wish, with no attribution required. I am offering it here in the hope that it may be of some use to anyone working in this direction.
 
 At a finite pole of doubled four-dimensional Chern–Simons theory one can close a numerator Wilson segment against a denominator segment. Its short-length coefficient measures the complementary pole energy missing from the two usual Lax matrices. For the $SL_2^2/SL_{2,\mathrm{diag}}$ model we compute mixed amplitudes in a fixed flat-source oscillator preparation with all nonzero spatial modes. A Wilson–frame triple contraction survives when the Poisson contribution to the vacuum jump vanishes. The two numerator colors together give a pair tensor that fails the infinitesimal braid identity with squared norm \(768\), excluding its direct use as a rational Yang–Baxter residue. For one numerator label, independently labeled endpoint representations reproduce the leading maximal-spin Wilson projections through an ordinary logarithmic connection. A lower-spin three-interval measurement rules out that connection for the full source: it predicts a nonzero order-$\hbar^2$ color tensor where numerator-factor interchange forces zero. Two raw Ward insertions give opposite nonzero coefficients on the same defect frame. In a static gauge-orbit test the propagated one-loop contact cancels with a covariantly transported zero-mode subspace. Freezing that subspace changes the energy Hessian by the negative homogeneous \(H^{1/2}\) norm squared of the gauge parameter times \(\hbar\), which no finite-jet static counterterm removes. Smooth Hamiltonian and matched coset models retain further defect observables. The complete interacting physical exchange algebra and its source-to-BFV comparison remain open.
 
 计算 Wilson 线与极点标架的混合交换，检验对数联络对不同自旋通道的预测。
 
-[PDF](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/mixed-wilson-exchange) · [BibTeX](https://fresent2.github.io/papers/mixed-wilson-exchange/citation.bib)
+[PDF](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange.pdf) · [TeX zip](https://fresent2.github.io/papers/mixed-wilson-exchange/mixed-wilson-exchange-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/1f6a57f2b651e7347143dbe312c2a01756a8febe/articles/mixed-wilson-exchange) · [BibTeX](https://fresent2.github.io/papers/mixed-wilson-exchange/citation.bib)
 
-These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.
+These preprints are unsigned. Dates are from the original drafts or archives. Please verify the results independently.

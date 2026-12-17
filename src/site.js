@@ -10,7 +10,7 @@
       const dark=root.dataset.theme!=='dark';
       root.dataset.theme=dark?'dark':'light';
       toggle.setAttribute('aria-pressed',String(dark));
-      try{localStorage.setItem('wz-theme',root.dataset.theme)}catch{}
+      try{localStorage.setItem('collection-theme',root.dataset.theme)}catch{}
     });
   }
   const menu=$('#hamburger'),nav=$('#menu');
@@ -43,7 +43,7 @@
         range.selectNodeContents(pre);
         const sel=getSelection();
         sel.removeAllRanges();sel.addRange(range);
-        message.textContent=en?'Citation selected. Use your copy shortcut.':'已选中引用，请按复制快捷键。';
+        message.textContent=en?'BibTeX selected. Use your copy shortcut.':'已选中书目，请按复制快捷键。';
       }
     });
   }

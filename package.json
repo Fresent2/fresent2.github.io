@@ -1,7 +1,7 @@
 {
   "name": "fresent2.github.io",
   "version": "1.0.0",
-  "description": "Academic homepage of Wentao Zeng",
+  "description": "An anonymous collection of mathematical physics preprints and project readings",
   "scripts": {
     "test": "node scripts/test.mjs",
     "build": "node scripts/build.mjs",
@@ -9,7 +9,6 @@
     "art": "node scripts/wave.mjs"
   },
   "keywords": [],
-  "author": "Wentao Zeng",
   "license": "UNLICENSED",
   "type": "module",
   "devDependencies": {

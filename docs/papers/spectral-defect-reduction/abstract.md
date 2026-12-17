@@ -1,11 +1,13 @@
 # Spectral Incompleteness and Covariant Defect Reduction in Doubled Chern–Simons Theory
 
-Wentao Zeng · 2026-11-27 · Preprint
+2026-11-27 · Unsigned preprint
+
+> This article was generated with the help of AI. I do not claim credit for it, and I have no interest in being cited or acknowledged as its author. If you are researching this topic or would like to build on this work, please feel free to take it and use it freely: you may quote it, adapt it, extend it, or republish it however you wish, with no attribution required. I am offering it here in the hope that it may be of some use to anyone working in this direction.
 
 We study the missing defect information in the three-pole doubled $SL_2^2/SL_{2,\mathrm{diag}}$ Chern–Simons model. In a specified canonical gauged-WZW realization we prove exact quantum non-generation by the traditional spectral currents, including an infinite family of spectrally indistinguishable physical states. Quantized WZW Wilson operators distinguish full defect primaries from the complete current algebra and give explicit nonzero mixed relations. Independently, we construct an associative, covariant, all-mode formal graph algebra and a flat quantum reduction of a genuine subalgebra of the magnetic defect phase space. Its degree-zero algebra contains nontrivial defect observables on the zero-Lax locus. A filtered Virasoro theorem shows that the pole Gaudin quartic is incompatible with every higher Virasoro KdV local integral, with a complete positive-integer compatibility dichotomy and a faithful upgrade to canonical circle operators. We also compute a transported BFV contact, the complete second cohomology of an actual evaluation pole-ghost jet algebra, and analytic Gaussian endpoint and non-Abelian line-coefficient obstructions. An original-field line example exhibits a nonzero homogeneous first Ward-lifting freedom. The canonical operator algebra, the formal intrinsic reduction and the original four-dimensional source theory are kept distinct: a complete source-selected quantum defect algebra and its finite mixed Wilson amplitude are not established.
 
 在指定的 gauged-WZW 表示中刻画谱流无法区分的物理态，并研究磁缺陷相空间的量子约化。
 
-[PDF](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction.pdf) · [TeX zip](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/spectral-defect-reduction) · [BibTeX](https://fresent2.github.io/papers/spectral-defect-reduction/citation.bib)
+[PDF](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction.pdf) · [TeX zip](https://fresent2.github.io/papers/spectral-defect-reduction/spectral-defect-reduction-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/1f6a57f2b651e7347143dbe312c2a01756a8febe/articles/spectral-defect-reduction) · [BibTeX](https://fresent2.github.io/papers/spectral-defect-reduction/citation.bib)
 
-These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.
+These preprints are unsigned. Dates are from the original drafts or archives. Please verify the results independently.

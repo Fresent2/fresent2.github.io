@@ -1,12 +1,16 @@
-# Wentao Zeng
+# Mathematical Physics · Anonymous Collection
 
-> 首都师范大学数学科学学院 · School of Mathematical Sciences, Capital Normal University. Quantum integrable systems, four-dimensional Chern–Simons theory and quantum algebra. 量子可积系统、四维 Chern–Simons 理论与量子代数。
+> This article was generated with the help of AI. I do not claim credit for it, and I have no interest in being cited or acknowledged as its author. If you are researching this topic or would like to build on this work, please feel free to take it and use it freely: you may quote it, adapt it, extend it, or republish it however you wish, with no attribution required. I am offering it here in the hope that it may be of some use to anyone working in this direction.
 
-[中文主页](https://fresent2.github.io/) · [English homepage](https://fresent2.github.io/en/) · [GitHub](https://github.com/Fresent2)
+The articles are unsigned. No personal credit is requested. Topics include quantum integrable systems, four-dimensional Chern–Simons theory and quantum algebra.
+
+数学物理匿名文集。文章由 AI 辅助生成，可自由使用，无需署名。主题包括量子可积系统、四维 Chern–Simons 理论与量子代数。
+
+[中文文集](https://fresent2.github.io/) · [English collection](https://fresent2.github.io/en/) · [Source archive](https://github.com/Fresent2/math-preprints)
 
 ## Preprints
 
-These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives. Full PDF files, TeX source and BibTeX are linked from each page. [Metadata and abstracts](https://fresent2.github.io/preprints.json) · [All abstracts in Markdown](https://fresent2.github.io/llms-full.txt)
+These preprints are unsigned. Dates are from the original drafts or archives. Please verify the results independently. Each page links to the PDF, TeX source and an unsigned bibliographic record. [Metadata and abstracts](https://fresent2.github.io/preprints.json) · [All abstracts in Markdown](https://fresent2.github.io/llms-full.txt)
 
 - [Spectral separation for the WZNW spin-three integral](https://fresent2.github.io/papers/wznw-spin-three/) (2026-12-14) — The spin-three integral separates all neutral partitions at fixed charged word. Different words are separated for charged grade d and relative charge q with d − ∣q∣ ≤ 42.
 - [Kondo eigenvalues from affine Bethe vectors](https://fresent2.github.io/papers/kondo-bethe-vectors/) (2026-12-14) — For distinct on-shell Bethe roots, a multisite vector identity gives the Kondo eigenvalue. The same analysis identifies the denominator of the critical vacuum response.

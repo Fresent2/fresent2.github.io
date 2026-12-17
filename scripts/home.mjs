@@ -1,7 +1,6 @@
-import {name,gh,school,email,origin,topics,esc,maths,formula,save} from './data.mjs';
-import {head,header,footer,person,dialog,cite,icon,search,disclosure} from './layout.mjs';
+import {collection,gh,notice,revised,origin,topics,esc,maths,formula,save} from './data.mjs';
+import {head,header,footer,reuse,dialog,cite,icon,search,disclosure} from './layout.mjs';
 
-const navText=['研究量子可积系统与量子代数，关注四维 Chern–Simons 理论中的边界条件、量子对称性与守恒荷。','I study quantum integrable systems and quantum algebra, with a focus on boundary conditions, quantum symmetries and conserved charges in four-dimensional Chern–Simons theory.'];
 const projectInfo=[
   ['TopoAtlas','代数拓扑知识图志','Algebraic topology atlas','从图谱中的一个定义出发，沿着定理和证明之间的依赖关系阅读六卷讲义，对照 Lean 形式化代码。','Explore the links between definitions, theorems and proofs across six volumes, with Lean source code.','图谱','Concept graph','#/graph'],
   ['KnotLab','纽结理论实验室','Knot theory laboratory','画一张纽结图，改变交叉点的上下关系，比较 Jones 和 Alexander 多项式。','Draw a knot, change a crossing and compare the resulting Jones and Alexander polynomials.','绘图实验','Drawing lab','#draw']
@@ -31,24 +30,24 @@ function preprintRow(p,en){
   </article>`;
 }
 export function home(papers,books,en){
-  const i=+en,url=en?'/en/':'/',title=en?'Wentao Zeng | Mathematical Physics · Capital Normal University':'Wentao Zeng | 首都师范大学数学科学学院 · 个人学术主页';
-  const description=en?`Wentao Zeng, ${school[1]}. Preprints in quantum algebra, integrable systems and boundary field theory, with PDFs and LaTeX sources.`:`Wentao Zeng，${school[0]}。${navText[0]}浏览预印本、计算检验和开源项目。`;
-  const structured={'@graph':[{'@type':'ProfilePage','@id':origin+url,url:origin+url,name:title,inLanguage:en?'en':'zh-CN',mainEntity:{'@id':person['@id']}},person,
-    {'@type':'ItemList',name:en?'Preprints':'预印本',itemListElement:papers.map((p,n)=>({'@type':'ListItem',position:n+1,url:origin+p.url,name:p.title}))}]};
+  const i=+en,url=en?'/en/':'/',title=en?'Mathematical Physics · An Anonymous Collection':'数学物理文集 · 未署名预印本与讲义';
+  const description=en?'An anonymous collection of AI-assisted preprints and lectures on quantum integrable systems, four-dimensional Chern–Simons theory and quantum algebra. Free to reuse without attribution.':'匿名数学物理文集，收录量子可积系统、四维 Chern–Simons 理论与量子代数等方向的预印本、讲义和文章。由 AI 辅助生成，可自由使用，无需署名。';
+  const structured={'@type':'CollectionPage','@id':origin+url,url:origin+url,name:title,inLanguage:en?'en':'zh-CN',description,
+    isAccessibleForFree:true,usageInfo:origin+url+'#notice',dateModified:revised,
+    mainEntity:{'@type':'ItemList',name:en?'Preprints':'预印本',numberOfItems:papers.length,
+      itemListElement:papers.map((p,n)=>({'@type':'ListItem',position:n+1,url:origin+p.url,name:p.title}))}};
   const groups=[['all','全部','All'],...topics];
   return `${head({en,url,title,description,structured,alternate:['/','/en/'],hero:true,math:true})}
 <body id="top" class="home">
 ${header(en)}
 <main id="main">
-<section class="intro" id="home" aria-labelledby="name"><div class="shell intro-inner">
-  <div class="bio">
-    <p class="kicker" lang="en">Mathematics &amp; Mathematical Physics</p>
-    <h1 id="name">Wentao Zeng</h1>
-    <p class="school">${icon('campus')}<span>${school[i]}</span></p>
-    <p class="blurb">${(en?navText[1]:'我'+navText[0]).replace(/Chern–Simons(?: 理论)?/,'<span style="white-space:nowrap">$&</span>')}</p>
+<section class="intro" id="home" aria-labelledby="statement-title"><div class="shell intro-inner">
+  <div class="statement">
+    <h1 class="kicker" id="statement-title"><span>${en?'Anonymous<span class="long-label"> collection</span> · No attribution required':'匿名文集 · AI 辅助生成 · 无需署名'}</span></h1>
+    <p class="declaration" id="notice" lang="en">${esc(notice)}</p>
     <div class="actions">
-      <a class="btn primary" href="mailto:${email}">${icon('mail')}${email}</a>
-      <a class="btn" href="${gh}">${icon('github')}GitHub</a>
+      <a class="btn primary" href="#papers">${en?'Browse preprints':'浏览预印本'}${icon('down')}</a>
+      <a class="btn" href="${gh}/math-preprints">${icon('github')}<span>GitHub<span class="archive-label">${en?' archive':' 文集'}</span></span></a>
     </div>
   </div>
   ${figure()}
@@ -70,7 +69,7 @@ ${header(en)}
   <div id="results">${papers.map(p=>preprintRow(p,en)).join('\n')}</div>
   <div class="empty" hidden><p>${en?'No matching preprints.':'没有找到匹配的预印本。'}</p><button data-reset>${en?'Clear filters':'清除筛选'}</button></div>
   <div class="expand js-only"><button id="expand" class="btn">${en?'Show all preprints':'展开全部预印本'}${icon('down')}</button></div>
-  <p class="note">${disclosure[i]} <a href="${gh}/math-preprints">${en?'Source archive':'原始仓库'}</a> <span>·</span> <a href="/preprints.bib" download>${en?'All citations':'下载全部引用'} (BibTeX)</a></p>
+  <p class="note">${disclosure[i]} <a href="${gh}/math-preprints">${en?'Source archive':'原始仓库'}</a> <span>·</span> <a href="/preprints.bib" download>${en?'All records':'下载全部书目'} (BibTeX)</a></p>
 </section>
 <section id="projects" class="projects" aria-labelledby="project-title"><div class="shell">
   <div class="heading" id="reading">
@@ -94,18 +93,18 @@ export function writePaper(p,papers){
   const en=p.lang==='en',i=+en,abstract=p.text.split('\n\n').map(t=>`<p>${maths(t)}</p>`).join('');
   const url=p.url,desc=en?p.en:p.zh;
   const zip=p.url+p.id+'-source.zip';
-  const citations={title:p.title,author:name,publication_date:p.published.replaceAll('-','/'),language:en?'en':'zh',pdf_url:origin+p.pdf,abstract_html_url:origin+url};
+  const citations={title:p.title,publication_date:p.published.replaceAll('-','/'),language:en?'en':'zh',pdf_url:origin+p.pdf,abstract_html_url:origin+url};
   const extra=Object.entries(citations).map(([k,v])=>`<meta name="citation_${k}" content="${esc(v)}">`).join('\n')+`
 <meta name="DC.type" content="Text"><meta name="DC.title" content="${esc(p.title)}">
-<meta name="DC.creator" content="Wentao Zeng"><meta name="DC.date" content="${p.published}">
+<meta name="DC.rights" content="No attribution required."><meta name="DC.date" content="${p.published}">
 <link rel="alternate" type="application/pdf" href="${origin+p.pdf}">
 <link rel="alternate" type="text/markdown" href="${origin+url}abstract.md">`;
   const structured={'@type':'ScholarlyArticle','@id':origin+url+'#preprint',url:origin+url,headline:p.title,name:p.title,
-    author:{'@type':'Person','@id':person['@id'],name,url:origin+'/'},inLanguage:p.lang,dateCreated:p.date,datePublished:p.published,
+    usageInfo:origin+url+'#notice',dateModified:revised,inLanguage:p.lang,dateCreated:p.date,datePublished:p.published,
     creativeWorkStatus:'Preprint',genre:'Preprint',abstract:p.text,description:desc,keywords:p.keywords||p.topic[2],isAccessibleForFree:true,
     encoding:{'@type':'MediaObject',encodingFormat:'application/pdf',contentUrl:origin+p.pdf,contentSize:p.bytes+' bytes'}};
   const related=p.related?p.related.map(id=>papers.find(o=>o.id===id)):papers.filter(o=>o.id!==p.id && o.topic[0]===p.topic[0]).slice(0,3);
-  const title=p.title+' | Wentao Zeng';
+  const title=p.title+' | '+collection[i];
   save(url,`${head({en,url,title,description:desc,structured,extra,math:true})}
 <body id="top" class="detail">
 ${header(en,'papers',en?'/#papers':'/en/#papers')}
@@ -113,10 +112,11 @@ ${header(en,'papers',en?'/#papers':'/en/#papers')}
 <article>
   <p class="crumbs"><a href="${en?'/en/':'/'}#papers">${en?'Preprints':'预印本'}</a> <span>/</span> <a href="${en?'/en/':'/'}?topic=${p.topic[0]}#papers">${p.topic[1+i]}</a></p>
   <h1>${esc(p.title)}</h1>
-  <div class="byline"><a href="${en?'/en/':'/'}">Wentao Zeng</a><time datetime="${p.date}">${p.date}</time><span>${en?'Preprint':'预印本'}${p.kind?' · '+esc(p.kind):''}</span></div>
+  <div class="byline"><time datetime="${p.date}">${p.date}</time><span>${en?'Unsigned preprint':'未署名预印本'}${p.kind?' · '+esc(p.kind):''}</span></div>
   <div class="actions detail-actions"><a class="btn primary" href="${p.pdf}">${icon('doc')}${en?'Read PDF':'阅读全文 PDF'}</a>
     <a class="btn" href="${zip}" download>${icon('code')}LaTeX .zip</a>${cite(p,en)}</div>
   <p class="source-line"><a href="${p.source}">${icon('github')}${en?'Browse source on GitHub':'在 GitHub 查看源码'}</a>${p.checks?`<a href="${p.checks}">${icon('code')}Computations and data</a>`:''}</p>
+  ${reuse(en)}
   <section class="prose abstract"><h2>${en?'Abstract':'摘要'}</h2>${abstract}</section>
   ${p.keywords?`<p class="keywords"><strong>${en?'Keywords':'关键词'}</strong> ${esc(p.keywords)}</p>`:''}
   <p lang="${en?'zh-CN':'en'}" class="summary">${en?esc(p.zh):`<strong>${esc(p.translated||p.title)}</strong><br>${esc(p.en)}`}</p>
@@ -127,5 +127,5 @@ ${header(en,'papers',en?'/#papers':'/en/#papers')}
 ${related.map(o=>`<a href="${o.url}" lang="${o.lang}">${esc(o.title)}</a>`).join('')}</section>
 </main>
 ${dialog(en)}${footer(en)}</body></html>`);
-  save(url+'abstract.md',`# ${p.title}\n\nWentao Zeng · ${p.date} · Preprint\n\n${p.text}\n\n${en?p.zh:p.en}${p.context?'\n\n'+p.context:''}\n\n[PDF](${origin+p.pdf}) · [TeX zip](${origin+zip}) · [Source](${p.source})${p.checks?' · [Computations and data]('+p.checks+')':''} · [BibTeX](${origin+url}citation.bib)\n\n${disclosure[1]}\n`);
+  save(url+'abstract.md',`# ${p.title}\n\n${p.date} · Unsigned preprint\n\n> ${notice}\n\n${p.text}\n\n${en?p.zh:p.en}${p.context?'\n\n'+p.context:''}\n\n[PDF](${origin+p.pdf}) · [TeX zip](${origin+zip}) · [Source](${p.source})${p.checks?' · [Computations and data]('+p.checks+')':''} · [BibTeX](${origin+url}citation.bib)\n\n${disclosure[1]}\n`);
 }

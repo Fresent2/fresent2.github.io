@@ -1,6 +1,8 @@
 # Extensions at Yangian resonances
 
-Wentao Zeng · 2026-12-12 · Preprint
+2026-12-12 · Unsigned preprint
+
+> This article was generated with the help of AI. I do not claim credit for it, and I have no interest in being cited or acknowledged as its author. If you are researching this topic or would like to build on this work, please feel free to take it and use it freely: you may quote it, adapt it, extend it, or republish it however you wish, with no attribution required. I am offering it here in the hope that it may be of some use to anyone working in this direction.
 
 Which extension classes occur when a Yangian intertwiner loses rank? We give a finite linear test for the full first extension group between two finite-dimensional simple modules of the type A Yangian at a fixed central character. A mixed RTT coefficient recovers the entire off-diagonal series from its second mode, modulo scalar normalization. In the tensor square of the eight-dimensional $(2,1,0)$ evaluation module at separation one we compute the first extension matrix on all five constituents. Their sixteen arrows have fifty-four composable pairs whose Yoneda products span a space of dimension eighteen. The three paths from head to socle have exactly one relation. We determine what the opposite action in a Smith basis recovers, and construct two generically simple families with identical primitive intertwiners and different special fibres. A separate naturality argument gives uniqueness of the interchange at every parameter when one factor is an irreducible evaluation module.
 
@@ -8,6 +10,6 @@ Which extension classes occur when a Yangian intertwiner loses rank? We give a f
 
 The product image computed here is 18-dimensional. The second-extension paper computes the full 20-dimensional group for these endpoints.
 
-[PDF](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-resonances) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/b6811e4990b215690bb546c912d415310c566199/articles/yangian-resonances#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-resonances/citation.bib)
+[PDF](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances.pdf) · [TeX zip](https://fresent2.github.io/papers/yangian-resonances/yangian-resonances-source.zip) · [Source](https://github.com/Fresent2/math-preprints/tree/1f6a57f2b651e7347143dbe312c2a01756a8febe/articles/yangian-resonances) · [Computations and data](https://github.com/Fresent2/math-preprints/tree/1f6a57f2b651e7347143dbe312c2a01756a8febe/articles/yangian-resonances#checks) · [BibTeX](https://fresent2.github.io/papers/yangian-resonances/citation.bib)
 
-These preprints were prepared with generative AI assistance. Dates refer to the manuscripts or their source archives.
+These preprints are unsigned. Dates are from the original drafts or archives. Please verify the results independently.

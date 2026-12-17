@@ -5,6 +5,11 @@ const origin='https://fresent2.github.io';
 const read=file=>fs.readFileSync('docs/'+file,'utf8');
 const content=url=>decodeURIComponent(url.pathname.slice(1))+(url.pathname.endsWith('/')?'index.html':'');
 const links=new Set(),files=new Set(fs.readdirSync('docs',{recursive:true,withFileTypes:true}).filter(e=>e.isFile()).map(e=>(e.parentPath.replaceAll('\\','/').slice(4)+'/'+e.name).slice(1)));
+const notice=fs.readFileSync('src/notice.txt','utf8').trim();
+assert(notice.startsWith('This article was generated with the help of AI.') && notice.endsWith('anyone working in this direction.'));
+for(const f of ['llms.txt','llms-full.txt','feed.xml'])assert(read(f).includes(notice),f);
+assert(!/\bauthor\s*=/i.test(read('preprints.bib')));
+assert.equal(read('feed.xml').match(/<author>.*?<\/author>/g)?.join(''),'<author><name>Anonymous</name></author>');
 const papers=JSON.parse(read('preprints.json'));
 const listed=new Set(papers.map(p=>p.id));
 assert.equal(listed.size,papers.length);
@@ -28,16 +33,29 @@ for(const line of sitemap){
   assert.equal(q('link[rel="canonical"]').href,line);
   const json=JSON.parse(q('script[type="application/ld+json"]').textContent);
   assert.equal(json['@context'],'https://schema.org');
+  assert(!q('meta[name="author"],meta[name="citation_author"],meta[name="DC.creator"],a[href^="mailto:"]'),file);
+  assert(!/"(?:author|creator|givenName|familyName|affiliation|email)"\s*:|"(?:Person|ProfilePage)"|mailto:/i.test(raw),file);
+  assert.equal(q('meta[property="og:image"]').content || q('meta[property="og:image"]').getAttribute('content'),origin+'/assets/collection.png');
+  if(q('article') && q('main.article-shell')){
+    assert.equal(q('#notice p')?.textContent,notice,file);
+    assert.equal(json.usageInfo,line+'#notice');
+  }
   if(q('meta[name=citation_title]')){
     assert.equal(json['@type'],'ScholarlyArticle');
     const field=k=>q('meta[name="citation_'+k+'"]').getAttribute('content');
-    assert.equal(field('author'),'Wentao Zeng');
+    assert(!('author' in json));
     assert.equal(field('title'),q('h1').textContent);
     assert.equal(field('pdf_url'),json.encoding.contentUrl);
     assert(json.abstract.length>100);
     index.set(line,json);
   }
-  if(url.pathname==='/'||url.pathname==='/en/')assert.equal(d.querySelectorAll('.paper-row').length,papers.length);
+  if(url.pathname==='/'||url.pathname==='/en/'){
+    assert.equal(d.querySelectorAll('.paper-row').length,papers.length);
+    assert.equal(q('main > section:first-child #notice')?.textContent,notice);
+    assert.equal(q('#notice').getAttribute('lang'),'en');
+    assert.equal(json['@type'],'CollectionPage');
+    assert.equal(json.mainEntity.numberOfItems,papers.length);
+  }
   ids.set(file,new Set(Array.from(d.querySelectorAll('[id]'),x=>x.id)));
   for(const tag of d.querySelectorAll('a[href], link[href], img[src], script[src]')){
     const target=new URL(tag.getAttribute('href')||tag.getAttribute('src'),url);
@@ -56,6 +74,9 @@ const src=JSON.parse(fs.readFileSync('sources.json','utf8'));
 const all=read('preprints.bib');
 for(const p of papers){
   assert.equal(index.get(p.url).headline,p.title);
+  assert(!('author' in p));
+  assert.equal(p.disclosure,notice);
+  assert(read(content(new URL(p.url+'abstract.md'))).includes(notice));
   assert(p.source.endsWith('/'+src.papers+'/articles/'+p.id));
   assert(links.has(p.pdf)&&links.has(p.url)&&links.has(p.citation)&&links.has(p.sourceZip),p.title);
   if(series.papers[p.id]){
@@ -74,6 +95,7 @@ for(const p of papers){
   if(fs.existsSync(repo))assert(pdf.equals(fs.readFileSync(repo+'/articles/'+p.id+'/'+p.title.replaceAll(': ',' - ')+'.pdf')),p.title);
   const citation=read(content(new URL(p.citation)));
   assert(citation.includes(p.title)&&all.includes(citation));
+  assert(citation.startsWith('@misc{preprint')&&citation.includes('No attribution required.')&&!/\bauthor\s*=/i.test(citation));
 }
 assert(![...files].find(f=>f.endsWith('index.html')&&!ids.has(f)),'Stale page outside sitemap');
 console.log(sitemap.length+' sitemap URLs, '+links.size+' unique internal links, '+index.size+' preprints. '+problems.size+' errors.');

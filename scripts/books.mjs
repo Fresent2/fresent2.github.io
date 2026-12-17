@@ -1,5 +1,5 @@
-import {src,read,readData,esc,formula,maths,origin,save} from './data.mjs';
-import {head,header,footer,search,icon} from './layout.mjs';
+import {src,collection,read,readData,esc,formula,maths,origin,save} from './data.mjs';
+import {head,header,footer,reuse,search,icon} from './layout.mjs';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 
@@ -67,12 +67,12 @@ export function booksData(){
 }
 
 function article(b,e,i){
-  const title=e.title+' | '+b.title[0]+' · Wentao Zeng',description=e.description;
+  const title=e.title+' | '+b.title[0]+' · '+collection[0],description=e.description;
   const nav=(entry,label)=>entry?`<a href="${entry.url}"><span>${label}</span>${esc(entry.title)}</a>`:'<span></span>';
   const structured={'@type':b.from==='TopoAtlas'||b.url.endsWith('course/')?'LearningResource':'Article',
     name:e.title,headline:e.title,url:origin+e.url,inLanguage:'zh-CN',description,
     isPartOf:{'@type':'CreativeWorkSeries',name:b.title[0],url:origin+b.url},
-    isBasedOn:origin+e.original,isAccessibleForFree:true};
+    isBasedOn:origin+e.original,isAccessibleForFree:true,usageInfo:origin+e.url+'#notice'};
   return `${head({url:e.url,title,description,math:b.url!='/reading/history/',structured})}
 <body id="top" class="detail reading-detail">${header(false,'projects',b.url+'en/')}
 <main id="main" class="article-shell">
@@ -82,6 +82,7 @@ function article(b,e,i){
     <div class="byline"><span>${esc(e.group)}</span>${b.url.includes('history')?`<span>${esc(e.en)}</span>`:''}<a href="${e.original}">${b.from} 原版</a></div>
     <div class="prose">${e.body}</div>
     <p class="note"><a href="${e.original}">${b.from==='KnotLab'?'在 KnotLab 中查看配图与互动内容':'在 TopoAtlas 中阅读全卷'}</a></p>
+    ${reuse(false)}
   </article>
   <nav class="chapters" aria-label="翻页">${nav(b.items[i-1],'上一篇')}${nav(b.items[i+1],'下一篇')}</nav>
 </main>${footer()}</body></html>`;
@@ -96,7 +97,7 @@ function directory(books,en,selected){
   const structured={'@type':'CollectionPage',name:t,url:origin+url,description:desc,mainEntity:{'@type':'ItemList',numberOfItems:entries.length,
     itemListElement:entries.map((x,i)=>({'@type':'ListItem',name:x.title,position:i+1,url:origin+x.url}))}};
   const links=[{url:'/reading/',title:['全部','All']},...books];
-  return `${head({url,en,title:t+' | Wentao Zeng',description:desc,alternate:[prefix,prefix+'en/'],structured})}
+  return `${head({url,en,title:t+' | '+collection[lang],description:desc,alternate:[prefix,prefix+'en/'],structured})}
 <body id="top" class="detail directory">${header(en,'projects',prefix+(en?'':'en/'))}
 <main id="main" class="shell">
   <p class="crumbs"><a href="${en?'/en/':'/'}#projects">${en?'Projects':'开源项目'}</a><span>/</span>${selected?`<a href="${en?'/en/':'/'}#${selected.from.toLowerCase()}">${selected.from}</a>`:label}</p>
