@@ -1,5 +1,7 @@
 # 数学物理文集 · Anonymous collection
 
+> 本文是在人工智能（AI）的帮助下生成的。我不为此居功，也不希望你在引用本文时将我列为作者，或在致谢中提及我。如果你正在研究这一课题，或想在此基础上继续探索，欢迎自由使用本文。你可以随意引用、改写、扩展或重新发表，无需署名。我在这里分享这篇文章，希望它能给从事相关研究的人带来一点帮助。
+
 > This article was generated with the help of AI. I do not claim credit for it, and I have no interest in being cited or acknowledged as its author. If you are researching this topic or would like to build on this work, please feel free to take it and use it freely: you may quote it, adapt it, extend it, or republish it however you wish, with no attribution required. I am offering it here in the hope that it may be of some use to anyone working in this direction.
 
 [匿名文集](https://fresent2.github.io/) · [English](https://fresent2.github.io/en/) · [预印本](https://fresent2.github.io/#papers) · [项目资料总目录](https://fresent2.github.io/reading/)
@@ -30,7 +32,7 @@ npm test
 npm run preview
 ```
 
-英文声明保存在 [src/notice.txt](src/notice.txt)。预印本需在编译前将相同的声明置于封面，并清空作者栏与 PDF 作者信息。构建时会核对源稿、声明与书目，防止重新发布署名版本。
+网站按页面语言显示[中文译文](src/notice.zh-CN.txt)或[英文原文](src/notice.txt)。预印本封面保留英文原文，作者栏与 PDF 作者信息留空。构建和测试会核对源稿、声明的语言与内容，以及无署名书目。
 
 预览地址为 `http://127.0.0.1:4173/`。发布前检查站点地图、摘要、引用和 PDF。程序会逐个比较论文 PDF 和源包中的每个文件。预印本的 LaTeX 编译以及论文数学内容的审读在站点构建之前完成。首屏波形插图可以用 `npm run art` 重新生成。
 

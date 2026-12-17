@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {randomBytes} from 'node:crypto';
 import sharp from 'sharp';
-import {getPapers,save,origin,read,versions,notice,revised,esc,gh} from './data.mjs';
+import {getPapers,save,origin,read,versions,notices,revised,esc,gh} from './data.mjs';
 import {mark,disclosure} from './layout.mjs';
 import {booksData,writeBooks} from './books.mjs';
 import {writePaper,home} from './home.mjs';
@@ -73,11 +73,13 @@ save('/'+key+'.txt',key);
 save('/preprints.bib',papers.map(p=>p.bib).join('\n\n')+'\n');
 save('/preprints.json',JSON.stringify(papers.map(({id,title,lang,date,topic,zh,en,text,keywords,url,pdf,source,published,checks,related,kind,context})=>({
   id,title,language:lang,type:'Preprint',originalDate:date,datePublished:published,dateModified:published>revised?published:revised,topic:topic.slice(1),kind,context,checks,related:related?.map(k=>origin+'/papers/'+k+'/'),
-  summary:{zh,en},abstract:text,keywords,url:origin+url,pdf:origin+pdf,source,sourceZip:origin+url+id+'-source.zip',citation:origin+url+'citation.bib',disclosure:notice
+  summary:{zh,en},abstract:text,keywords,url:origin+url,pdf:origin+pdf,source,sourceZip:origin+url+id+'-source.zip',citation:origin+url+'citation.bib',disclosure:notices[lang]
 })),null,2));
 const about=`# Mathematical Physics · Anonymous Collection
 
-> ${notice}
+> ${notices.en}
+
+> ${notices['zh-CN']}
 
 The articles are unsigned. No personal credit is requested. Topics include quantum integrable systems, four-dimensional Chern–Simons theory and quantum algebra.
 
@@ -94,7 +96,7 @@ save('/llms.txt',about+papers.map(p=>`- [${p.title}](${origin+p.url}) (${p.date}
 save('/llms-full.txt',about+papers.map(p=>`## ${p.title}\n\n${p.date} · [Article](${origin+p.url}) · [PDF](${origin+p.pdf})\n\n${p.zh}\n\n${p.text}`).join('\n\n'));
 save('/feed.xml',`<?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom"><title>Mathematical Physics · Unsigned Preprints</title>
-  <subtitle>${esc(notice)}</subtitle>
+  <subtitle>${esc(notices.en)}</subtitle>
   <id>${origin}/feed.xml</id><link rel="self" href="${origin}/feed.xml"/><link href="${origin}/"/>
   <author><name>Anonymous</name></author><updated>${updated}T00:00:00Z</updated>
   ${papers.map(p=>`<entry><id>${origin+p.url}</id><title>${esc(p.title)}</title><link href="${origin+p.url}"/><link rel="enclosure" type="application/pdf" length="${p.bytes}" href="${origin+p.pdf}"/><published>${p.published}T00:00:00Z</published><updated>${p.published>revised?p.published:revised}T00:00:00Z</updated><summary>${esc(p.text)}</summary></entry>`).join('\n')}

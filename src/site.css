@@ -59,6 +59,7 @@ html[lang=en] .kicker{font-size:.765rem;text-transform:uppercase;letter-spacing:
 .kicker:before{content:"";width:2.1rem;height:2px;background:currentColor;flex:none}
 h1,h2,h3{text-wrap:pretty}
 .declaration{margin:1.32rem 0 0 -.025em;font:450 clamp(1.38rem,1.96vw,1.72rem)/1.34 var(--serif);letter-spacing:-.012em;font-optical-sizing:auto;text-wrap:pretty}
+.declaration:lang(zh-CN){font:400 clamp(1.15rem,1.61vw,1.38rem)/1.8 var(--sans);letter-spacing:.02em;text-align:justify;line-break:strict}
 .actions{gap:.94rem;flex-wrap:wrap}
 .statement .actions{margin-top:1.7rem}
 .btn,.pdf,.cite{justify-content:center;gap:.52rem;font-weight:520;line-height:1.3;border-radius:.54rem;white-space:nowrap;transition:background .16s,color .16s,border-color .16s}

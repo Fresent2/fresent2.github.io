@@ -7,7 +7,10 @@ import katex from 'katex';
 export const origin='https://fresent2.github.io';
 export const gh='https://github.com/Fresent2';
 export const collection=['数学物理文集','Mathematical Physics'];
-export const notice=fs.readFileSync('src/notice.txt','utf8').trim();
+export const notices={
+  'zh-CN':fs.readFileSync('src/notice.zh-CN.txt','utf8').trim(),
+  en:fs.readFileSync('src/notice.txt','utf8').trim()
+};
 export const revised='2026-12-17';
 export const src={
   papers:process.env.PAPERS_DIR || '../math-preprints',
@@ -123,7 +126,7 @@ export function getPapers(){
     assert(pdf.subarray(0,5).toString()==='%PDF-' && pdf.length<5000000);
     const dir=root+'/articles/'+id,tex=read(dir+'/main.tex');
     assert(!/\\author\s*(?:\[|{)|\\emailAdd\s*{|\\affiliation\s*{/.test(tex),id+' must have no byline');
-    assert(tex.includes('pdfauthor={}') && tex.includes(notice),id+' must have an unsigned cover and the full notice');
+    assert(tex.includes('pdfauthor={}') && tex.includes(notices.en),id+' must have an unsigned cover and the full notice');
     assert.equal(path.basename(decodeURIComponent(file)),title.replaceAll(': ',' - ')+'.pdf');
     const lang=/\p{Script=Han}/u.test(title)?'zh-CN':'en';
     const text=paperAbstract(id,tex,dir);

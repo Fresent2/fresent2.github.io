@@ -6,7 +6,11 @@ const read=file=>fs.readFileSync('docs/'+file,'utf8');
 const content=url=>decodeURIComponent(url.pathname.slice(1))+(url.pathname.endsWith('/')?'index.html':'');
 const links=new Set(),files=new Set(fs.readdirSync('docs',{recursive:true,withFileTypes:true}).filter(e=>e.isFile()).map(e=>(e.parentPath.replaceAll('\\','/').slice(4)+'/'+e.name).slice(1)));
 const notice=fs.readFileSync('src/notice.txt','utf8').trim();
+const noticeZh=fs.readFileSync('src/notice.zh-CN.txt','utf8').trim();
+const notices={en:notice,'zh-CN':noticeZh};
 assert(notice.startsWith('This article was generated with the help of AI.') && notice.endsWith('anyone working in this direction.'));
+for(const phrase of ['人工智能','作者','致谢','引用','改写','扩展','重新发表','无需署名'])assert(noticeZh.includes(phrase),phrase);
+for(const f of ['llms.txt','llms-full.txt'])assert(read(f).includes(noticeZh),f);
 for(const f of ['llms.txt','llms-full.txt','feed.xml'])assert(read(f).includes(notice),f);
 assert(!/\bauthor\s*=/i.test(read('preprints.bib')));
 assert.equal(read('feed.xml').match(/<author>.*?<\/author>/g)?.join(''),'<author><name>Anonymous</name></author>');
@@ -29,6 +33,14 @@ for(const line of sitemap){
   assert(!/localhost|127\.0\.0\.1|katex-error|>undefined<|>null<|file:\/\/\//.test(raw),file);
   const {document:d}=parseHTML(raw);
   const q=s=>d.querySelector(s);
+  const lang=d.documentElement.getAttribute('lang');
+  assert(Object.hasOwn(notices,lang),file);
+  const verifyNotice=el=>{
+    assert.equal(d.querySelectorAll('#notice').length,1,file);
+    assert.equal(el?.getAttribute('lang'),lang,file);
+    assert.equal(el.textContent,notices[lang],file);
+    assert(!raw.includes(lang==='en'?noticeZh:notice),file);
+  };
   assert(q('title')?.textContent.length>5 && q('h1')?.textContent && q('meta[name="description"]')?.getAttribute('content'),file);
   assert.equal(q('link[rel="canonical"]').href,line);
   const json=JSON.parse(q('script[type="application/ld+json"]').textContent);
@@ -37,7 +49,7 @@ for(const line of sitemap){
   assert(!/"(?:author|creator|givenName|familyName|affiliation|email)"\s*:|"(?:Person|ProfilePage)"|mailto:/i.test(raw),file);
   assert.equal(q('meta[property="og:image"]').content || q('meta[property="og:image"]').getAttribute('content'),origin+'/assets/collection.png');
   if(q('article') && q('main.article-shell')){
-    assert.equal(q('#notice p')?.textContent,notice,file);
+    verifyNotice(q('#notice p'));
     assert.equal(json.usageInfo,line+'#notice');
   }
   if(q('meta[name=citation_title]')){
@@ -51,8 +63,8 @@ for(const line of sitemap){
   }
   if(url.pathname==='/'||url.pathname==='/en/'){
     assert.equal(d.querySelectorAll('.paper-row').length,papers.length);
-    assert.equal(q('main > section:first-child #notice')?.textContent,notice);
-    assert.equal(q('#notice').getAttribute('lang'),'en');
+    assert.equal(lang,url.pathname==='/'?'zh-CN':'en');
+    verifyNotice(q('main > section:first-child #notice'));
     assert.equal(json['@type'],'CollectionPage');
     assert.equal(json.mainEntity.numberOfItems,papers.length);
   }
@@ -75,8 +87,9 @@ const all=read('preprints.bib');
 for(const p of papers){
   assert.equal(index.get(p.url).headline,p.title);
   assert(!('author' in p));
-  assert.equal(p.disclosure,notice);
-  assert(read(content(new URL(p.url+'abstract.md'))).includes(notice));
+  assert.equal(p.disclosure,notices[p.language]);
+  assert.equal(index.get(p.url).inLanguage,p.language);
+  assert(read(content(new URL(p.url+'abstract.md'))).includes('> '+notices[p.language]));
   assert(p.source.endsWith('/'+src.papers+'/articles/'+p.id));
   assert(links.has(p.pdf)&&links.has(p.url)&&links.has(p.citation)&&links.has(p.sourceZip),p.title);
   if(series.papers[p.id]){

@@ -1,4 +1,4 @@
-import { collection, gh, origin, notice, revised, esc } from './data.mjs';
+import { collection, gh, origin, notices, revised, esc } from './data.mjs';
 import octicons from '@primer/octicons';
 
 const shapes={
@@ -34,9 +34,13 @@ export const disclosure=[
   '预印本均未署名。日期取自原稿或研究包，使用前请独立核查结论。',
   'These preprints are unsigned. Dates are from the original drafts or archives. Please verify the results independently.'
 ];
+export function noticeParagraph(en,hero=false){
+  const lang=en?'en':'zh-CN';
+  return `<p${hero?' class="declaration" id="notice"':''} lang="${lang}">${esc(notices[lang])}</p>`;
+}
 export function reuse(en){
   const title=en?'AI assistance and reuse':'AI 辅助生成与使用声明';
-  return `<aside class="reuse" aria-label="${title}" id="notice"><h2>${title}</h2><p lang="en">${esc(notice)}</p></aside>`;
+  return `<aside class="reuse" aria-label="${title}" id="notice"><h2>${title}</h2>${noticeParagraph(en)}</aside>`;
 }
 export function head({en=false,url,title,description,structured,math=false,extra='',alternate,lang,hero=false}){
   return `<!doctype html>
@@ -63,7 +67,7 @@ ${extra}
 ${structured?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org',...structured}).replaceAll('<','\\u003c')}</script>`:''}
 <script>try{if(localStorage.getItem('collection-theme')==='dark')document.documentElement.dataset.theme='dark'}catch{}document.documentElement.classList.add('js')</script>
 ${math?'<link rel="stylesheet" href="/assets/katex/katex.min.css">':''}
-<link rel="stylesheet" href="/assets/site.css?v=${revised}">
+<link rel="stylesheet" href="/assets/site.css?v=${revised}.2">
 <script defer src="/assets/site.js?v=${revised}"></script>
 </head>`;
 }

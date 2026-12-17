@@ -1,5 +1,5 @@
-import {collection,gh,notice,revised,origin,topics,esc,maths,formula,save} from './data.mjs';
-import {head,header,footer,reuse,dialog,cite,icon,search,disclosure} from './layout.mjs';
+import {collection,gh,notices,revised,origin,topics,esc,maths,formula,save} from './data.mjs';
+import {head,header,footer,noticeParagraph,reuse,dialog,cite,icon,search,disclosure} from './layout.mjs';
 
 const projectInfo=[
   ['TopoAtlas','代数拓扑知识图志','Algebraic topology atlas','从图谱中的一个定义出发，沿着定理和证明之间的依赖关系阅读六卷讲义，对照 Lean 形式化代码。','Explore the links between definitions, theorems and proofs across six volumes, with Lean source code.','图谱','Concept graph','#/graph'],
@@ -44,7 +44,7 @@ ${header(en)}
 <section class="intro" id="home" aria-labelledby="statement-title"><div class="shell intro-inner">
   <div class="statement">
     <h1 class="kicker" id="statement-title"><span>${en?'Anonymous<span class="long-label"> collection</span> · No attribution required':'匿名文集 · AI 辅助生成 · 无需署名'}</span></h1>
-    <p class="declaration" id="notice" lang="en">${esc(notice)}</p>
+    ${noticeParagraph(en,true)}
     <div class="actions">
       <a class="btn primary" href="#papers">${en?'Browse preprints':'浏览预印本'}${icon('down')}</a>
       <a class="btn" href="${gh}/math-preprints">${icon('github')}<span>GitHub<span class="archive-label">${en?' archive':' 文集'}</span></span></a>
@@ -127,5 +127,5 @@ ${header(en,'papers',en?'/#papers':'/en/#papers')}
 ${related.map(o=>`<a href="${o.url}" lang="${o.lang}">${esc(o.title)}</a>`).join('')}</section>
 </main>
 ${dialog(en)}${footer(en)}</body></html>`);
-  save(url+'abstract.md',`# ${p.title}\n\n${p.date} · Unsigned preprint\n\n> ${notice}\n\n${p.text}\n\n${en?p.zh:p.en}${p.context?'\n\n'+p.context:''}\n\n[PDF](${origin+p.pdf}) · [TeX zip](${origin+zip}) · [Source](${p.source})${p.checks?' · [Computations and data]('+p.checks+')':''} · [BibTeX](${origin+url}citation.bib)\n\n${disclosure[1]}\n`);
+  save(url+'abstract.md',`# ${p.title}\n\n${p.date} · ${en?'Unsigned preprint':'未署名预印本'}\n\n> ${notices[p.lang]}\n\n${p.text}\n\n${en?p.zh:p.en}${p.context?'\n\n'+p.context:''}\n\n[PDF](${origin+p.pdf}) · [TeX zip](${origin+zip}) · [${en?'Source':'源码'}](${p.source})${p.checks?' · [Computations and data]('+p.checks+')':''} · [BibTeX](${origin+url}citation.bib)\n\n${disclosure[i]}\n`);
 }
